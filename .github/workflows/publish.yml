@@ -21,8 +21,9 @@ jobs:
       - name: Publish due posts
         env:
           IG_ILM_CHASHMALARI_TOKEN: ${{ secrets.IG_ILM_CHASHMALARI_TOKEN }}
-          TG_NOTIFY_TOKEN: ${{ secrets.TG_NOTIFY_TOKEN }}
-          TG_NOTIFY_CHAT: ${{ secrets.TG_NOTIFY_CHAT }}
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_NOTIFY_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_NOTIFY_CHAT: ${{ vars.TG_NOTIFY_CHAT }}
         run: python run.py
       - name: Save queue status
         run: |

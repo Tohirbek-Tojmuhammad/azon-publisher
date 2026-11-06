@@ -5,6 +5,11 @@
       "token_secret": "IG_ILM_CHASHMALARI_TOKEN"
     }
   },
-  "telegram": {},
+  "telegram": {
+    "tohirbek": {
+      "chat_id": "",
+      "token_secret": "TG_BOT_TOKEN"
+    }
+  },
   "youtube": {}
 }

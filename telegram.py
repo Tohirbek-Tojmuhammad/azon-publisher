@@ -1,0 +1,99 @@
+"""Telegram Bot API: tayyor postni (video + matn) belgilangan chatga yuboradi.
+
+Video 25 MB dan katta bo'lsa, compress.py orqali sifatini saqlab kichraytiriladi.
+Telegram'da video izohi 1024 belgigacha; uzunroq matn videodan keyin
+alohida xabar bo'lib keladi (4096 belgigacha).
+"""
+import json
+import os
+import shutil
+import subprocess
+
+import requests
+
+CAPTION_LIMIT = 1024
+TEXT_LIMIT = 4096
+
+
+class TelegramError(Exception):
+    pass
+
+
+def _check(r):
+    data = r.json()
+    if not data.get("ok"):
+        raise TelegramError(f"{data.get('description')} (code {data.get('error_code')})")
+    return data["result"]
+
+
+def _ensure_ffmpeg():
+    if shutil.which("ffmpeg"):
+        return
+    subprocess.run("sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
+                   shell=True, check=True)
+
+
+def _probe(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0",
+                          "-show_entries", "stream=width,height:format=duration",
+                          "-of", "json", path], capture_output=True, text=True, check=True)
+    info = json.loads(out.stdout)
+    s = info["streams"][0]
+    return int(s["width"]), int(s["height"]), int(float(info["format"]["duration"]))
+
+
+def _chunks(text, size):
+    while text:
+        if len(text) <= size:
+            yield text
+            return
+        cut = text.rfind("\n", 0, size)
+        cut = cut if cut > size // 2 else size
+        yield text[:cut]
+        text = text[cut:].lstrip("\n")
+
+
+class Telegram:
+    def __init__(self, token, chat_id):
+        self.api = f"https://api.telegram.org/bot{token}"
+        self.chat_id = chat_id
+
+    def send_text(self, text):
+        last = None
+        for part in _chunks(text, TEXT_LIMIT):
+            last = _check(requests.post(f"{self.api}/sendMessage", data={
+                "chat_id": self.chat_id, "text": part,
+                "disable_web_page_preview": "true"}, timeout=60))
+        return last
+
+    def send_video(self, path, caption=""):
+        _ensure_ffmpeg()
+        from compress import for_telegram
+        video = for_telegram(path)
+        w, h, dur = _probe(video)
+        short = caption if len(caption) <= CAPTION_LIMIT else ""
+        with open(video, "rb") as f:
+            msg = _check(requests.post(f"{self.api}/sendVideo", data={
+                "chat_id": self.chat_id, "caption": short, "width": w, "height": h,
+                "duration": dur, "supports_streaming": "true"},
+                files={"video": (os.path.basename(path), f, "video/mp4")}, timeout=600))
+        if caption and not short:
+            self.send_text(caption)
+        size_mb = os.path.getsize(video) / 1024 / 1024
+        if video != path:
+            os.remove(video)
+        return msg["message_id"], round(size_mb, 1)
+
+    def send_photo(self, path_or_url, caption=""):
+        short = caption if len(caption) <= CAPTION_LIMIT else ""
+        if path_or_url.startswith("http"):
+            msg = _check(requests.post(f"{self.api}/sendPhoto", data={
+                "chat_id": self.chat_id, "photo": path_or_url, "caption": short}, timeout=60))
+        else:
+            with open(path_or_url, "rb") as f:
+                msg = _check(requests.post(f"{self.api}/sendPhoto", data={
+                    "chat_id": self.chat_id, "caption": short},
+                    files={"photo": f}, timeout=120))
+        if caption and not short:
+            self.send_text(caption)
+        return msg["message_id"]

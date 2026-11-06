@@ -21,6 +21,7 @@ import traceback
 
 sys.path.insert(0, os.path.dirname(__file__))
 from instagram import Instagram  # noqa: E402
+from telegram import Telegram  # noqa: E402
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 QUEUE = os.path.join(ROOT, "queue.json")
@@ -64,7 +65,24 @@ def publish_instagram(item, acc):
     raise ValueError(f"Noma'lum tur: {kind}")
 
 
-HANDLERS = {"instagram": publish_instagram}
+def publish_telegram(item, acc):
+    """Tayyor postni Tohirbek'ning chatiga bot orqali yuboradi (kanalga u o'zi uzatadi)."""
+    tg = Telegram(secret(acc["token_secret"]), acc["chat_id"])
+    kind = item.get("type", "video")
+    caption = item.get("caption", "")
+    if kind in ("video", "reel"):
+        msg_id, mb = tg.send_video(os.path.join(ROOT, item["media"]), caption)
+        return str(msg_id), f"bot chatiga yuborildi ({mb} MB)"
+    if kind == "image":
+        media = item["media"]
+        src = media if media.startswith("http") else os.path.join(ROOT, media)
+        return str(tg.send_photo(src, caption)), "bot chatiga yuborildi"
+    if kind == "text":
+        return str(tg.send_text(caption)["message_id"]), "bot chatiga yuborildi"
+    raise ValueError(f"Noma'lum tur: {kind}")
+
+
+HANDLERS = {"instagram": publish_instagram, "telegram": publish_telegram}
 
 
 def cleanup_media(items, done_item):
