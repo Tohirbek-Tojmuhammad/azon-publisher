@@ -56,22 +56,32 @@ class Instagram:
                 params["cover_url"] = cover_url
             if thumb_offset_ms is not None:
                 params["thumb_offset"] = str(int(thumb_offset_ms))
-        return self._post(f"{self.user_id}/media", **params)["id"]
+        res = self._post(f"{self.user_id}/media", **params)
+        return res["id"], res.get("uri") or f"{RUPLOAD}/{res['id']}"
 
-    def _upload_file(self, container_id, path):
-        size = os.path.getsize(path)
+    def _upload_file(self, upload_uri, path, attempts=3):
+        """Videoni butun holida (bayt sifatida) yuklaydi; ba'zan birinchi urinish
+        rad etiladi, shuning uchun bir necha marta qayta urinadi."""
         with open(path, "rb") as f:
+            data = f.read()
+        last = None
+        for i in range(attempts):
             r = requests.post(
-                f"{RUPLOAD}/{container_id}",
+                upload_uri,
                 headers={
                     "Authorization": f"OAuth {self.token}",
                     "offset": "0",
-                    "file_size": str(size),
+                    "file_size": str(len(data)),
                 },
-                data=f,
+                data=data,
                 timeout=600,
             )
-        _check(r)
+            try:
+                return _check(r)
+            except InstagramError as e:
+                last = e
+                time.sleep(5 * (i + 1))
+        raise last
 
     def _wait_ready(self, container_id, timeout_s=900):
         start = time.time()
@@ -93,15 +103,15 @@ class Instagram:
 
     def publish_reel(self, video_path, caption="", share_to_feed=True,
                      cover_url=None, thumb_offset_ms=None):
-        cid = self._video_container("REELS", caption, share_to_feed,
-                                    cover_url, thumb_offset_ms)
-        self._upload_file(cid, video_path)
+        cid, uri = self._video_container("REELS", caption, share_to_feed,
+                                         cover_url, thumb_offset_ms)
+        self._upload_file(uri, video_path)
         self._wait_ready(cid)
         return self._publish(cid)
 
     def publish_video_story(self, video_path):
-        cid = self._video_container("STORIES")
-        self._upload_file(cid, video_path)
+        cid, uri = self._video_container("STORIES")
+        self._upload_file(uri, video_path)
         self._wait_ready(cid)
         return self._publish(cid)
 
