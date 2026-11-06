@@ -42,6 +42,24 @@ def _probe(path):
     return int(s["width"]), int(s["height"]), int(float(info["format"]["duration"]))
 
 
+def _make_thumb(video, out, at=1.0, width=320):
+    """Telegram uchun muqova: 1-soniyadagi kadr, JPEG, 200 KB dan kichik."""
+    for q in (3, 5, 8, 12):
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(at), "-i", video,
+                        "-frames:v", "1", "-vf", f"scale={width}:-2", "-q:v", str(q), out],
+                       check=True)
+        if os.path.getsize(out) < 200 * 1024:
+            return out
+    return out
+
+
+def _make_cover(video, out, at=1.0):
+    """To'liq o'lchamli muqova (Telegram'da video ustida ko'rinadi)."""
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(at), "-i", video,
+                    "-frames:v", "1", "-q:v", "2", out], check=True)
+    return out
+
+
 def _chunks(text, size):
     while text:
         if len(text) <= size:
@@ -71,12 +89,20 @@ class Telegram:
         from compress import for_telegram
         video = for_telegram(path)
         w, h, dur = _probe(video)
+        at = min(1.0, dur / 2)
+        thumb = _make_thumb(video, video + ".thumb.jpg", at)
+        cover = _make_cover(video, video + ".cover.jpg", at)
         short = caption if len(caption) <= CAPTION_LIMIT else ""
-        with open(video, "rb") as f:
+        with open(video, "rb") as f, open(thumb, "rb") as t, open(cover, "rb") as c:
             msg = _check(requests.post(f"{self.api}/sendVideo", data={
                 "chat_id": self.chat_id, "caption": short, "width": w, "height": h,
-                "duration": dur, "supports_streaming": "true"},
-                files={"video": (os.path.basename(path), f, "video/mp4")}, timeout=600))
+                "duration": dur, "supports_streaming": "true",
+                "thumbnail": "attach://thumb", "cover": "attach://cover"},
+                files={"video": (os.path.basename(path), f, "video/mp4"),
+                       "thumb": ("thumb.jpg", t, "image/jpeg"),
+                       "cover": ("cover.jpg", c, "image/jpeg")}, timeout=600))
+        for extra in (thumb, cover):
+            os.remove(extra)
         if caption and not short:
             self.send_text(caption)
         size_mb = os.path.getsize(video) / 1024 / 1024
