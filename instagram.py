@@ -1,0 +1,136 @@
+"""Instagram Content Publishing (Instagram API with Instagram Login).
+
+Reels va Story videolar fayldan to'g'ridan-to'g'ri yuklanadi (resumable upload),
+shuning uchun videoni internetga ochiq joyga qo'yish shart emas.
+Rasm va karusel uchun Meta ochiq havola (image_url) talab qiladi.
+"""
+import os
+import time
+import requests
+
+API_VERSION = "v25.0"
+RUPLOAD = f"https://rupload.facebook.com/ig-api-upload/{API_VERSION}"
+
+
+class InstagramError(Exception):
+    pass
+
+
+def _check(r):
+    try:
+        data = r.json()
+    except ValueError:
+        raise InstagramError(f"HTTP {r.status_code}: {r.text[:300]}")
+    if r.status_code >= 400 or "error" in data:
+        err = data.get("error", data)
+        raise InstagramError(f"{err.get('message', err)} (code {err.get('code')})")
+    return data
+
+
+class Instagram:
+    def __init__(self, user_id: str, token: str):
+        self.user_id = user_id
+        self.token = token
+        # "IG..." tokenlar Instagram Login, qolganlari (EAA..., system-user)
+        # Facebook Graph orqali ishlaydi
+        host = "graph.instagram.com" if token.startswith("IG") else "graph.facebook.com"
+        self.graph = f"https://{host}/{API_VERSION}"
+
+    def _post(self, path, **params):
+        params["access_token"] = self.token
+        return _check(requests.post(f"{self.graph}/{path}", data=params, timeout=120))
+
+    def _get(self, path, **params):
+        params["access_token"] = self.token
+        return _check(requests.get(f"{self.graph}/{path}", params=params, timeout=60))
+
+    # --- video (Reels / Story) -------------------------------------------
+    def _video_container(self, media_type, caption=None, share_to_feed=True,
+                         cover_url=None, thumb_offset_ms=None):
+        params = {"media_type": media_type, "upload_type": "resumable"}
+        if caption and media_type == "REELS":
+            params["caption"] = caption
+        if media_type == "REELS":
+            params["share_to_feed"] = "true" if share_to_feed else "false"
+            if cover_url:
+                params["cover_url"] = cover_url
+            if thumb_offset_ms is not None:
+                params["thumb_offset"] = str(int(thumb_offset_ms))
+        return self._post(f"{self.user_id}/media", **params)["id"]
+
+    def _upload_file(self, container_id, path):
+        size = os.path.getsize(path)
+        with open(path, "rb") as f:
+            r = requests.post(
+                f"{RUPLOAD}/{container_id}",
+                headers={
+                    "Authorization": f"OAuth {self.token}",
+                    "offset": "0",
+                    "file_size": str(size),
+                },
+                data=f,
+                timeout=600,
+            )
+        _check(r)
+
+    def _wait_ready(self, container_id, timeout_s=900):
+        start = time.time()
+        while time.time() - start < timeout_s:
+            st = self._get(container_id, fields="status_code,status")
+            code = st.get("status_code")
+            if code == "FINISHED":
+                return
+            if code in ("ERROR", "EXPIRED"):
+                raise InstagramError(f"Video qayta ishlanmadi: {st.get('status')}")
+            time.sleep(10)
+        raise InstagramError("Video qayta ishlash vaqti tugadi (15 daqiqa)")
+
+    def _publish(self, container_id):
+        media_id = self._post(f"{self.user_id}/media_publish",
+                              creation_id=container_id)["id"]
+        link = self._get(media_id, fields="permalink").get("permalink")
+        return media_id, link
+
+    def publish_reel(self, video_path, caption="", share_to_feed=True,
+                     cover_url=None, thumb_offset_ms=None):
+        cid = self._video_container("REELS", caption, share_to_feed,
+                                    cover_url, thumb_offset_ms)
+        self._upload_file(cid, video_path)
+        self._wait_ready(cid)
+        return self._publish(cid)
+
+    def publish_video_story(self, video_path):
+        cid = self._video_container("STORIES")
+        self._upload_file(cid, video_path)
+        self._wait_ready(cid)
+        return self._publish(cid)
+
+    # --- rasm (ochiq URL kerak) -------------------------------------------
+    def publish_image(self, image_url, caption=""):
+        cid = self._post(f"{self.user_id}/media", image_url=image_url,
+                         caption=caption)["id"]
+        self._wait_ready(cid, timeout_s=120)
+        return self._publish(cid)
+
+    def publish_carousel(self, image_urls, caption=""):
+        children = [
+            self._post(f"{self.user_id}/media", image_url=u,
+                       is_carousel_item="true")["id"]
+            for u in image_urls
+        ]
+        for c in children:
+            self._wait_ready(c, timeout_s=120)
+        cid = self._post(f"{self.user_id}/media", media_type="CAROUSEL",
+                         children=",".join(children), caption=caption)["id"]
+        self._wait_ready(cid, timeout_s=180)
+        return self._publish(cid)
+
+    # --- token ------------------------------------------------------------
+    @staticmethod
+    def refresh_token(token):
+        r = requests.get(
+            "https://graph.instagram.com/refresh_access_token",
+            params={"grant_type": "ig_refresh_token", "access_token": token},
+            timeout=60,
+        )
+        return _check(r)["access_token"]
