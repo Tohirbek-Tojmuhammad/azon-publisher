@@ -49,7 +49,7 @@ def for_telegram(src, dst=None):
         # vertikal video: balandlik 1280, kenglik nisbat bo'yicha
         vf = ["-vf", "scale='if(gt(iw,ih),1280,-2)':'if(gt(iw,ih),-2,1280)':flags=lanczos"]
 
-    common = ["-c:v", "libx264", "-preset", "slow", "-b:v", f"{v_kbps}k",
+    common = ["-c:v", "libx264", "-preset", "medium", "-b:v", f"{v_kbps}k",
               "-maxrate", f"{int(v_kbps * 1.5)}k", "-bufsize", f"{v_kbps * 2}k",
               "-pix_fmt", "yuv420p", "-profile:v", "high"] + vf
     with tempfile.TemporaryDirectory() as tmp:

@@ -11,7 +11,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +24,7 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_NOTIFY_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_NOTIFY_CHAT: ${{ vars.TG_NOTIFY_CHAT }}
-        run: python run.py
+        run: python -u run.py
       - name: Save queue status
         run: |
           git config user.name "azon-publisher"
