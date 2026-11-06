@@ -107,6 +107,12 @@ class Telegram:
             os.remove(video)
         return msg["message_id"], round(size_mb, 1)
 
+    def edit_caption(self, message_id, caption):
+        _check(requests.post(f"{self.api}/editMessageCaption", data={
+            "chat_id": self.chat_id, "message_id": int(message_id),
+            "caption": caption[:CAPTION_LIMIT]}, timeout=60))
+        return message_id
+
     def send_photo(self, path_or_url, caption=""):
         short = caption if len(caption) <= CAPTION_LIMIT else ""
         if path_or_url.startswith("http"):
