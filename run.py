@@ -1,0 +1,144 @@
+"""Navbatdagi vaqti kelgan postlarni joylaydi.
+
+queue.json dagi har bir yozuv:
+{
+  "id": "2026-11-07-ilm-reel-01",
+  "at": "2026-11-07T19:00:00+03:00",   # vaqt zonasi bilan
+  "platform": "instagram",             # instagram | telegram | youtube
+  "account": "ilm_chashmalari",        # accounts.json dagi kalit
+  "type": "reel",                      # reel | story | image | carousel
+  "media": "media/ilm-reel-01.mp4",    # yoki URL ro'yxati (rasm/karusel)
+  "caption": "...",
+  "status": "pending"                  # pending | done | error
+}
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+import traceback
+
+sys.path.insert(0, os.path.dirname(__file__))
+from instagram import Instagram  # noqa: E402
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+QUEUE = os.path.join(ROOT, "queue.json")
+ACCOUNTS = os.path.join(ROOT, "accounts.json")
+MAX_RETRIES = 3
+
+
+def load(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_queue(items):
+    with open(QUEUE, "w", encoding="utf-8") as f:
+        json.dump(items, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def secret(name):
+    val = os.environ.get(name)
+    if not val:
+        raise RuntimeError(f"Secret topilmadi: {name}")
+    return val
+
+
+def publish_instagram(item, acc):
+    ig = Instagram(acc["user_id"], secret(acc["token_secret"]))
+    kind = item.get("type", "reel")
+    media = item["media"]
+    caption = item.get("caption", "")
+    if kind == "reel":
+        return ig.publish_reel(os.path.join(ROOT, media), caption,
+                               share_to_feed=item.get("share_to_feed", True),
+                               thumb_offset_ms=item.get("cover_ms"))
+    if kind == "story":
+        return ig.publish_video_story(os.path.join(ROOT, media))
+    if kind == "image":
+        return ig.publish_image(media, caption)
+    if kind == "carousel":
+        return ig.publish_carousel(media, caption)
+    raise ValueError(f"Noma'lum tur: {kind}")
+
+
+HANDLERS = {"instagram": publish_instagram}
+
+
+def cleanup_media(items, done_item):
+    """Boshqa kutilayotgan post ishlatmasa, joylangan videoni repodan o'chiradi."""
+    media = done_item.get("media")
+    if not isinstance(media, str) or media.startswith("http"):
+        return
+    still_needed = any(i is not done_item and i.get("status", "pending") == "pending"
+                       and i.get("media") == media for i in items)
+    path = os.path.join(ROOT, media)
+    if not still_needed and os.path.exists(path):
+        os.remove(path)
+
+
+def notify(text):
+    """Telegram orqali xabar (TG_NOTIFY_TOKEN va TG_NOTIFY_CHAT bo'lsa)."""
+    token, chat = os.environ.get("TG_NOTIFY_TOKEN"), os.environ.get("TG_NOTIFY_CHAT")
+    if not (token and chat):
+        print("[xabar]", text)
+        return
+    import requests
+    requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
+                  data={"chat_id": chat, "text": text,
+                        "disable_web_page_preview": "true"}, timeout=30)
+
+
+def due(items, now):
+    for it in items:
+        if it.get("status", "pending") != "pending":
+            continue
+        if dt.datetime.fromisoformat(it["at"]) <= now:
+            yield it
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--now", help="sinov uchun vaqt (ISO)")
+    args = ap.parse_args()
+
+    now = (dt.datetime.fromisoformat(args.now) if args.now
+           else dt.datetime.now(dt.timezone.utc))
+    items, accounts = load(QUEUE), load(ACCOUNTS)
+    # tartib: avval vaqti ertaroq, keyin navbatdagi o'rni
+    todo = sorted(due(items, now), key=lambda i: dt.datetime.fromisoformat(i["at"]))
+    if not todo:
+        print("Vaqti kelgan post yo'q.")
+        return
+
+    for it in todo:
+        label = f"{it['platform']}/{it['account']} · {it['id']}"
+        handler = HANDLERS.get(it["platform"])
+        if handler is None:
+            print(f"Hozircha ulanmagan tarmoq, kutib turadi: {label}")
+            continue
+        if args.dry_run:
+            print(f"[dry-run] joylanardi: {label}")
+            continue
+        try:
+            acc = accounts[it["platform"]][it["account"]]
+            media_id, link = handler(it, acc)
+            it.update(status="done", media_id=media_id, link=link,
+                      published_at=dt.datetime.now(dt.timezone.utc).isoformat())
+            cleanup_media(items, it)
+            notify(f"✅ Joylandi: {label}\n{link or ''}")
+        except Exception as e:  # noqa: BLE001
+            traceback.print_exc()
+            it["retries"] = it.get("retries", 0) + 1
+            it["last_error"] = str(e)[:500]
+            if it["retries"] >= MAX_RETRIES:
+                it["status"] = "error"
+                notify(f"❌ Joylanmadi ({MAX_RETRIES} urinish): {label}\n{e}")
+        save_queue(items)
+
+
+if __name__ == "__main__":
+    main()
