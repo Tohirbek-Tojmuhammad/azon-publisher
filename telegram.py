@@ -89,7 +89,7 @@ class Telegram:
         from compress import for_telegram
         video = for_telegram(path)
         w, h, dur = _probe(video)
-        at = min(1.0, dur / 2)
+        at = 0  # 0-kadr = oblojka
         thumb = _make_thumb(video, video + ".thumb.jpg", at)
         short = caption if len(caption) <= CAPTION_LIMIT else ""
         with open(video, "rb") as f, open(thumb, "rb") as t:
