@@ -3,6 +3,10 @@
     "ilm_chashmalari": {
       "user_id": "17841446535963366",
       "token_secret": "IG_ILM_CHASHMALARI_TOKEN"
+    },
+    "registon": {
+      "user_id": "TODO",
+      "token_secret": "IG_REGISTON_TOKEN"
     }
   },
   "telegram": {

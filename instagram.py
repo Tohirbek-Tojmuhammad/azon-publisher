@@ -4,6 +4,7 @@ Reels va Story videolar fayldan to'g'ridan-to'g'ri yuklanadi (resumable upload),
 shuning uchun videoni internetga ochiq joyga qo'yish shart emas.
 Rasm va karusel uchun Meta ochiq havola (image_url) talab qiladi.
 """
+import json
 import os
 import time
 import requests
@@ -46,7 +47,7 @@ class Instagram:
 
     # --- video (Reels / Story) -------------------------------------------
     def _video_container(self, media_type, caption=None, share_to_feed=True,
-                         cover_url=None, thumb_offset_ms=None):
+                         cover_url=None, thumb_offset_ms=None, trial=None):
         params = {"media_type": media_type, "upload_type": "resumable"}
         if caption and media_type == "REELS":
             params["caption"] = caption
@@ -56,6 +57,11 @@ class Instagram:
                 params["cover_url"] = cover_url
             if thumb_offset_ms is not None:
                 params["thumb_offset"] = str(int(thumb_offset_ms))
+            if trial:
+                # Sinov (trial) reels: faqat obunachi bo'lmaganlarga ko'rsatiladi.
+                # MANUAL — profilga o'zi qo'lda o'tkazadi; SS_PERFORMANCE — Instagram natijaga qarab o'tkazadi
+                strategy = trial if isinstance(trial, str) else "MANUAL"
+                params["trial_params"] = json.dumps({"graduation_strategy": strategy})
         res = self._post(f"{self.user_id}/media", **params)
         return res["id"], res.get("uri") or f"{RUPLOAD}/{res['id']}"
 
@@ -102,9 +108,9 @@ class Instagram:
         return media_id, link
 
     def publish_reel(self, video_path, caption="", share_to_feed=True,
-                     cover_url=None, thumb_offset_ms=None):
+                     cover_url=None, thumb_offset_ms=None, trial=None):
         cid, uri = self._video_container("REELS", caption, share_to_feed,
-                                         cover_url, thumb_offset_ms)
+                                         cover_url, thumb_offset_ms, trial)
         self._upload_file(uri, video_path)
         self._wait_ready(cid)
         return self._publish(cid)

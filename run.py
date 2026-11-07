@@ -9,7 +9,8 @@ queue.json dagi har bir yozuv:
   "type": "reel",                      # reel | story | image | carousel
   "media": "media/ilm-reel-01.mp4",    # yoki URL ro'yxati (rasm/karusel)
   "caption": "...",
-  "status": "pending"                  # pending | done | error
+  "status": "pending",                 # pending | done | error
+  "trial": "MANUAL"                    # ixtiyoriy: sinov (trial) reels
 }
 """
 import argparse
@@ -55,7 +56,8 @@ def publish_instagram(item, acc):
     if kind == "reel":
         return ig.publish_reel(os.path.join(ROOT, media), caption,
                                share_to_feed=item.get("share_to_feed", True),
-                               thumb_offset_ms=item.get("cover_ms"))
+                               thumb_offset_ms=item.get("cover_ms"),
+                               trial=item.get("trial"))
     if kind == "story":
         return ig.publish_video_story(os.path.join(ROOT, media))
     if kind == "image":

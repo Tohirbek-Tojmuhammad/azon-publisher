@@ -13,4 +13,5 @@ jobs:
       - name: Check tokens
         env:
           IG_ILM_CHASHMALARI_TOKEN: ${{ secrets.IG_ILM_CHASHMALARI_TOKEN }}
+          IG_REGISTON_TOKEN: ${{ secrets.IG_REGISTON_TOKEN }}
         run: python check.py

@@ -15,6 +15,10 @@ for key, acc in accounts["instagram"].items():
         continue
     ig = Instagram(acc["user_id"], token)
     try:
+        who = ig._get("me", fields="user_id,username")
+        if acc["user_id"] != who.get("user_id"):
+            print(f"[{key}] user_id accounts.json'da {acc['user_id']}, token esa {who.get('user_id')} (@{who.get('username')})")
+            ig.user_id = acc["user_id"] = who.get("user_id")
         me = ig._get(acc["user_id"], fields="username,media_count")
         lim = ig._get(f"{acc['user_id']}/content_publishing_limit",
                       fields="quota_usage,config")
