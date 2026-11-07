@@ -45,8 +45,32 @@ except Exception as e:  # noqa: BLE001
 ig = requests.get(f"{GRAPH}/me/assigned_instagram_accounts",
                   params={"fields": "id,username", "access_token": token}, timeout=60).json()
 print("Ulangan Instagram akkauntlar:", [(a.get("username"), a.get("id")) for a in ig.get("data", [])], ig.get("error", ""))
-ids = [a.get("id") for a in ig.get("data", [])]
-if ids and acc["user_id"] not in ids:
+found = [(a.get("username"), a.get("id")) for a in ig.get("data", [])]
+
+# Facebook Login (sahifa admini orqali): sahifalarga ulangan Instagram akkauntlar
+pages = requests.get(f"{GRAPH}/me/accounts", params={
+    "fields": "name,instagram_business_account{id,username}", "access_token": token}, timeout=60).json()
+for p in pages.get("data", []):
+    iba = p.get("instagram_business_account")
+    if iba:
+        print(f"Sahifa: {p.get('name')} -> @{iba.get('username')} ({iba.get('id')})")
+        found.append((iba.get("username"), iba.get("id")))
+if pages.get("error"):
+    print("Sahifalar ro'yxatida xato:", pages["error"])
+
+ids = [i for _, i in found]
+if not acc.get("user_id"):
+    want = (acc.get("username") or "").lower()
+    match = [i for u, i in found if (u or "").lower() == want] or (ids if len(set(ids)) == 1 else [])
+    if not match:
+        print("Instagram akkaunt aniqlanmadi:", found)
+        sys.exit(1)
+    acc["user_id"] = match[0]
+    with open(os.path.join(tokenstore.ROOT, "accounts.json"), "w", encoding="utf-8") as f:
+        json.dump(accounts, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+    print("accounts.json'ga user_id yozildi:", match[0])
+elif ids and acc["user_id"] not in ids:
     print(f"OGOHLANTIRISH: accounts.json'dagi {acc['user_id']} ro'yxatda yo'q")
 
 tokenstore.save(acc["token_secret"], token)

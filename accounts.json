@@ -7,6 +7,11 @@
     "registon": {
       "user_id": "17841455727640593",
       "token_secret": "IG_REGISTON_TOKEN"
+    },
+    "mezana": {
+      "user_id": "",
+      "username": "mezanaakademiyasi",
+      "token_secret": "IG_MEZANA_TOKEN"
     }
   },
   "telegram": {
