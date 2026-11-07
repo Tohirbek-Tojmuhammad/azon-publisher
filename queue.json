@@ -579,7 +579,10 @@
     "message_id": 12,
     "parse_mode": "HTML",
     "caption": "🌄 Meni Örta Osiyo çaqirardi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "12",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:25.900295+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-reel-03",
@@ -590,7 +593,10 @@
     "message_id": 13,
     "parse_mode": "HTML",
     "caption": "🤝 Özingizni hech qaçon past olmang\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "13",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:26.458028+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-reel-04",
@@ -601,7 +607,10 @@
     "message_id": 14,
     "parse_mode": "HTML",
     "caption": "📜 Islom Örta Osiyoga majburan kirganmi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "14",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:27.026830+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-reel-05",
@@ -612,7 +621,10 @@
     "message_id": 15,
     "parse_mode": "HTML",
     "caption": "🏹 \"Özbek\" nomi qayerdan kelgan?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "15",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:27.653256+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-reel-06",
@@ -623,7 +635,10 @@
     "message_id": 16,
     "parse_mode": "HTML",
     "caption": "📚 Yevropa zulmatda, Buxoro ilmda\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "16",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:28.248806+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-reel-07",
@@ -634,7 +649,10 @@
     "message_id": 17,
     "parse_mode": "HTML",
     "caption": "✨ Özbekistonda meni titratgan duo\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:28.791194+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-reel-08",
@@ -645,7 +663,10 @@
     "message_id": 18,
     "parse_mode": "HTML",
     "caption": "🎒 Nega bolalarim Toşkentda öqiydi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:29.332470+00:00"
   },
   {
     "id": "2026-11-07-tg-edit-registon-allohga-album",
@@ -656,6 +677,9 @@
     "message_id": 19,
     "parse_mode": "HTML",
     "caption": "Allohga qanday yaqinlaşaman?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "19",
+    "link": "izoh yangilandi",
+    "published_at": "2026-11-07T11:02:29.865556+00:00"
   }
 ]
