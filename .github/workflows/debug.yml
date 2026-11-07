@@ -1,0 +1,14 @@
+name: debug
+on: workflow_dispatch
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: python debug_upload.py
