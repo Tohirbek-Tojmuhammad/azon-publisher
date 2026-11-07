@@ -86,22 +86,36 @@ class Telegram:
 
     parse_mode = None  # "HTML" bo'lsa izohdagi <a href> havolalar ishlaydi
 
-    def send_video(self, path, caption="", cover_s=0):
+    def send_video(self, path, caption="", cover_s=0, cover_image=None):
+        """cover_image berilsa (tayyor muqova rasmi), u video oblojkasi bo'ladi;
+        aks holda cover_s soniyadagi kadr olinadi."""
         _ensure_ffmpeg()
         from compress import for_telegram
         video = for_telegram(path)
         w, h, dur = _probe(video)
-        at = cover_s  # oblojka kadri (soniya)
-        thumb = _make_thumb(video, video + ".thumb.jpg", at)
+        thumb = video + ".thumb.jpg"
+        if cover_image:
+            _make_thumb(cover_image, thumb, at=0)
+        else:
+            _make_thumb(video, thumb, cover_s)
         short = caption if len(caption) <= CAPTION_LIMIT else ""
-        with open(video, "rb") as f, open(thumb, "rb") as t:
-            msg = _check(requests.post(f"{self.api}/sendVideo", data={
-                "chat_id": self.chat_id, "caption": short, "width": w, "height": h,
+        data = {"chat_id": self.chat_id, "caption": short, "width": w, "height": h,
                 **({"parse_mode": self.parse_mode} if self.parse_mode else {}),
                 "duration": dur, "supports_streaming": "true",
-                "thumbnail": "attach://thumb"},
-                files={"video": (os.path.basename(path), f, "video/mp4"),
-                       "thumb": ("thumb.jpg", t, "image/jpeg")}, timeout=(30, 300)))
+                "thumbnail": "attach://thumb"}
+        handles = [open(video, "rb"), open(thumb, "rb")]
+        files = {"video": (os.path.basename(path), handles[0], "video/mp4"),
+                 "thumb": ("thumb.jpg", handles[1], "image/jpeg")}
+        if cover_image:
+            data["cover"] = "attach://cover"
+            handles.append(open(cover_image, "rb"))
+            files["cover"] = ("cover.jpg", handles[2], "image/jpeg")
+        try:
+            msg = _check(requests.post(f"{self.api}/sendVideo", data=data,
+                                       files=files, timeout=(30, 300)))
+        finally:
+            for fh in handles:
+                fh.close()
         os.remove(thumb)
         if caption and not short:
             self.send_text(caption)

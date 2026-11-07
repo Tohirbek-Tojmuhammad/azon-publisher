@@ -89,8 +89,10 @@ def publish_telegram(item, acc):
         tg.edit_caption(item["message_id"], caption, item.get("parse_mode"))
         return str(item["message_id"]), "izoh yangilandi"
     if kind in ("video", "reel"):
+        cover = item.get("cover")
         msg_id, mb = tg.send_video(os.path.join(ROOT, item["media"]), caption,
-                                   cover_s=(item.get("cover_ms") or 0) / 1000)
+                                   cover_s=(item.get("cover_ms") or 0) / 1000,
+                                   cover_image=os.path.join(ROOT, cover) if cover else None)
         return str(msg_id), f"bot chatiga yuborildi ({mb} MB)"
     if kind == "image":
         media = item["media"]
