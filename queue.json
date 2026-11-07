@@ -524,7 +524,10 @@
       "media/registon-allohga/06_45.jpg"
     ],
     "caption": "Allohga qanday yaqinlaşaman?\n\n@registon.tv",
-    "status": "pending",
-    "retries": 0
+    "status": "done",
+    "retries": 0,
+    "media_id": "18221892241351274",
+    "link": "https://www.instagram.com/p/Dfb_ZtID4OS/",
+    "published_at": "2026-11-07T10:41:35.319861+00:00"
   }
 ]
