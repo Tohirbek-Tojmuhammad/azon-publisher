@@ -52,9 +52,14 @@ def publish_instagram(item, acc):
     media = item["media"]
     caption = item.get("caption", "")
     if kind == "reel":
+        cover = item.get("cover")  # muqova rasmi: repodagi fayl yoki ochiq URL
+        if cover and not cover.startswith("http"):
+            from instagram import host_public
+            cover = host_public(os.path.join(ROOT, cover))
         return ig.publish_reel(os.path.join(ROOT, media), caption,
                                share_to_feed=item.get("share_to_feed", True),
-                               thumb_offset_ms=item.get("cover_ms"),
+                               cover_url=cover,
+                               thumb_offset_ms=None if cover else item.get("cover_ms"),
                                trial=item.get("trial"))
     if kind == "story":
         return ig.publish_video_story(os.path.join(ROOT, media))

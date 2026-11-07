@@ -681,5 +681,26 @@
     "media_id": "19",
     "link": "izoh yangilandi",
     "published_at": "2026-11-07T11:02:29.865556+00:00"
+  },
+  {
+    "id": "2026-11-07-tg-mezana-ibn-abbos-cover",
+    "at": "2026-11-07T14:20:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/mezana-ibn-abbos/cover.jpg",
+    "caption": "Ibn Abbos ilmni shunday olgan edi\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-08-ig-mezana-ibn-abbos-reel",
+    "at": "2026-11-08T18:00:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "reel",
+    "media": "media/mezana-ibn-abbos/reel.mp4",
+    "cover": "media/mezana-ibn-abbos/cover.jpg",
+    "caption": "Ibn Abbos ilmni shunday olgan edi\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
