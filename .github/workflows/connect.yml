@@ -1,0 +1,31 @@
+name: connect
+on:
+  workflow_dispatch:
+    inputs:
+      account:
+        description: "accounts.json dagi Instagram kaliti (masalan, registon)"
+        required: true
+      code:
+        description: "Instagram login'dan keyingi manzildagi code"
+        required: true
+permissions:
+  contents: write
+jobs:
+  connect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Exchange code for token
+        env:
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: python connect.py "${{ inputs.account }}" "${{ inputs.code }}"
+      - name: Save encrypted token
+        run: |
+          git config user.name "azon-publisher"
+          git config user.email "publisher@users.noreply.github.com"
+          git add tokens
+          git diff --cached --quiet || (git commit -m "token: ${{ inputs.account }} ulandi" && git push)

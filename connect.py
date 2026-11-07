@@ -1,0 +1,52 @@
+"""Unified Login (Instagram login, Facebook sahifasiz) orqali olingan `code`ni
+tokenga almashtiradi va tokens/<token_secret>.enc ga shifrlab yozadi.
+
+GitHub Actions'da: connect.yml -> inputs: account, code
+"""
+import json
+import os
+import sys
+
+import requests
+
+import tokenstore
+
+APP_ID = "1591508138964629"
+REDIRECT = "https://github.com/Tohirbek-Tojmuhammad/azon-publisher"
+GRAPH = "https://graph.facebook.com/v25.0"
+
+account, code = sys.argv[1], sys.argv[2].strip()
+code = code.split("code=")[-1].split("&")[0].split("#")[0]
+accounts = json.load(open(os.path.join(tokenstore.ROOT, "accounts.json")))
+acc = accounts["instagram"][account]
+secret = os.environ["META_APP_SECRET"]
+
+r = requests.get(f"{GRAPH}/oauth/access_token", params={
+    "client_id": APP_ID, "client_secret": secret, "redirect_uri": REDIRECT, "code": code}, timeout=60)
+data = r.json()
+if "access_token" not in data:
+    print("Almashtirishda xato:", data.get("error", data))
+    sys.exit(1)
+token = data["access_token"]
+print("Token olindi, turi:", data.get("token_type"), "| muddati (s):", data.get("expires_in"))
+
+# Iloji bo'lsa uzoq muddatli tokenga almashtiramiz (Unified Login tokeni odatda muddatsiz)
+try:
+    ll = requests.get(f"{GRAPH}/oauth/access_token", params={
+        "grant_type": "fb_exchange_token", "client_id": APP_ID, "client_secret": secret,
+        "fb_exchange_token": token}, timeout=60).json()
+    if "access_token" in ll:
+        token = ll["access_token"]
+        print("Uzoq muddatli token, muddati (s):", ll.get("expires_in"))
+except Exception as e:  # noqa: BLE001
+    print("Uzoq muddatli almashtirish o'tkazib yuborildi:", e)
+
+ig = requests.get(f"{GRAPH}/me/assigned_instagram_accounts",
+                  params={"fields": "id,username", "access_token": token}, timeout=60).json()
+print("Ulangan Instagram akkauntlar:", [(a.get("username"), a.get("id")) for a in ig.get("data", [])], ig.get("error", ""))
+ids = [a.get("id") for a in ig.get("data", [])]
+if ids and acc["user_id"] not in ids:
+    print(f"OGOHLANTIRISH: accounts.json'dagi {acc['user_id']} ro'yxatda yo'q")
+
+tokenstore.save(acc["token_secret"], token)
+print(f"Saqlandi: tokens/{acc['token_secret']}.enc")

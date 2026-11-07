@@ -4,13 +4,15 @@ import os
 import requests
 
 from instagram import Instagram
+import tokenstore
 
 accounts = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "accounts.json")))
 ok = True
 for key, acc in accounts["instagram"].items():
-    token = os.environ.get(acc["token_secret"])
-    if not token:
-        print(f"[{key}] XATO: {acc['token_secret']} secret topilmadi")
+    try:
+        token = tokenstore.load(acc["token_secret"])
+    except Exception as e:  # noqa: BLE001
+        print(f"[{key}] XATO: {e}")
         ok = False
         continue
     ig = Instagram(acc["user_id"], token)

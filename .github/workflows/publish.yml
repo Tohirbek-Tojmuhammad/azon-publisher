@@ -22,6 +22,7 @@ jobs:
         env:
           IG_ILM_CHASHMALARI_TOKEN: ${{ secrets.IG_ILM_CHASHMALARI_TOKEN }}
           IG_REGISTON_TOKEN: ${{ secrets.IG_REGISTON_TOKEN }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_NOTIFY_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_NOTIFY_CHAT: ${{ vars.TG_NOTIFY_CHAT }}

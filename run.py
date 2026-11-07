@@ -42,10 +42,8 @@ def save_queue(items):
 
 
 def secret(name):
-    val = os.environ.get(name)
-    if not val:
-        raise RuntimeError(f"Secret topilmadi: {name}")
-    return val
+    import tokenstore
+    return tokenstore.load(name)
 
 
 def publish_instagram(item, acc):
