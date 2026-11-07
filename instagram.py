@@ -39,6 +39,40 @@ def _is_image(url):
         return False
 
 
+def host_public_video(path):
+    """Unified Login (EAA) tokenlarida rupload ishlamaydi (ProcessingFailedError),
+    shuning uchun video vaqtinchalik ochiq hostingga qo'yilib, video_url bilan beriladi
+    (2026-11-07, Registon sinovida tasdiqlandi)."""
+    data = open(path, "rb").read()
+    ua = {"User-Agent": "Mozilla/5.0 (azon-publisher)"}
+
+    def uguu():
+        return requests.post("https://uguu.se/upload", headers=ua, timeout=300,
+                             files={"files[]": ("video.mp4", data, "video/mp4")}).json()["files"][0]["url"]
+
+    def tmpfiles():
+        u = requests.post("https://tmpfiles.org/api/v1/upload", headers=ua, timeout=300,
+                          files={"file": ("video.mp4", data, "video/mp4")}).json()["data"]["url"]
+        return u.replace("tmpfiles.org/", "tmpfiles.org/dl/", 1).replace("http://", "https://")
+
+    def catbox():
+        return requests.post("https://catbox.moe/user/api.php", data={"reqtype": "fileupload"},
+                             headers=ua, timeout=300,
+                             files={"fileToUpload": ("video.mp4", data, "video/mp4")}).text.strip()
+
+    for fn in (uguu, tmpfiles, catbox):
+        try:
+            url = fn()
+            h = requests.head(url, timeout=60, allow_redirects=True,
+                              headers={"User-Agent": "facebookexternalhit/1.1"})
+            print(f"  {fn.__name__}: {url} -> {h.status_code} {h.headers.get('content-type')}")
+            if str(url).startswith("http") and h.ok and "video" in h.headers.get("content-type", ""):
+                return url
+        except Exception as e:  # noqa: BLE001
+            print(f"  {fn.__name__} xato: {str(e)[:120]}")
+    raise InstagramError("Videoni ochiq hostingga qo'yib bo'lmadi")
+
+
 def host_public(path):
     """Repo yopiq, Meta esa rasmni ochiq URL orqali oladi. Tohirbek ruxsati bilan
     (2026-11-07) karusel rasmlari catbox.moe'ga (bo'lmasa litterbox, 24 soat) qo'yiladi
@@ -157,6 +191,20 @@ class Instagram:
 
     def publish_reel(self, video_path, caption="", share_to_feed=True,
                      cover_url=None, thumb_offset_ms=None, trial=None):
+        if not self.token.startswith("IG"):
+            # Unified Login tokeni: video_url orqali
+            params = {"media_type": "REELS", "video_url": host_public_video(video_path),
+                      "share_to_feed": "true" if share_to_feed else "false"}
+            if caption:
+                params["caption"] = caption
+            if thumb_offset_ms is not None:
+                params["thumb_offset"] = str(int(thumb_offset_ms))
+            if trial:
+                params["trial_params"] = json.dumps(
+                    {"graduation_strategy": trial if isinstance(trial, str) else "MANUAL"})
+            cid = self._post(f"{self.user_id}/media", **params)["id"]
+            self._wait_ready(cid)
+            return self._publish(cid)
         cid, uri = self._video_container("REELS", caption, share_to_feed,
                                          cover_url, thumb_offset_ms, trial)
         self._upload_file(uri, video_path)
