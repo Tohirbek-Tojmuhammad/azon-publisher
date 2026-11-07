@@ -45,7 +45,8 @@ def _probe(path):
 def _make_thumb(video, out, at=1.0, width=320):
     """Telegram uchun muqova: 1-soniyadagi kadr, JPEG, 200 KB dan kichik."""
     for q in (3, 5, 8, 12):
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(at), "-i", video,
+        seek = [] if at is None else ["-ss", str(at)]  # rasm uchun at=None
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *seek, "-i", video,
                         "-frames:v", "1", "-vf", f"scale={width}:-2", "-q:v", str(q), out],
                        check=True)
         if os.path.getsize(out) < 200 * 1024:
@@ -95,7 +96,7 @@ class Telegram:
         w, h, dur = _probe(video)
         thumb = video + ".thumb.jpg"
         if cover_image:
-            _make_thumb(cover_image, thumb, at=0)
+            _make_thumb(cover_image, thumb, at=None)
         else:
             _make_thumb(video, thumb, cover_s)
         short = caption if len(caption) <= CAPTION_LIMIT else ""

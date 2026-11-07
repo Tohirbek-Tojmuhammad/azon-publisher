@@ -716,7 +716,6 @@
     "cover": "media/mezana-ibn-abbos/cover.jpg",
     "caption": "Ibn Abbos ilmni shunday olgan edi\n\n@mezanauz",
     "status": "pending",
-    "retries": 2,
-    "last_error": "[Errno 2] No such file or directory: '/home/runner/work/azon-publisher/azon-publisher/media/mezana-ibn-abbos/reel.tg.mp4.thumb.jpg'"
+    "retries": 0
   }
 ]
