@@ -392,7 +392,10 @@
     "media": "media/registon-01.mp4",
     "caption": "🌄 Meni Örta Osiyo çaqirardi\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "12",
+    "link": "bot chatiga yuborildi (16.9 MB)",
+    "published_at": "2026-11-07T10:25:20.350806+00:00"
   },
   {
     "id": "2026-11-07-tg-registon-reel-03",
@@ -403,7 +406,10 @@
     "media": "media/registon-03.mp4",
     "caption": "🤝 Özingizni hech qaçon past olmang\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "13",
+    "link": "bot chatiga yuborildi (14.1 MB)",
+    "published_at": "2026-11-07T10:25:23.055315+00:00"
   },
   {
     "id": "2026-11-07-tg-registon-reel-04",
@@ -414,7 +420,10 @@
     "media": "media/registon-04.mp4",
     "caption": "📜 Islom Örta Osiyoga majburan kirganmi?\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "14",
+    "link": "bot chatiga yuborildi (18.3 MB)",
+    "published_at": "2026-11-07T10:25:25.685052+00:00"
   },
   {
     "id": "2026-11-07-tg-registon-reel-05",
@@ -425,7 +434,10 @@
     "media": "media/registon-05.mp4",
     "caption": "🏹 \"Özbek\" nomi qayerdan kelgan?\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "15",
+    "link": "bot chatiga yuborildi (17.0 MB)",
+    "published_at": "2026-11-07T10:25:28.090400+00:00"
   },
   {
     "id": "2026-11-07-tg-registon-reel-06",
@@ -436,7 +448,10 @@
     "media": "media/registon-06.mp4",
     "caption": "📚 Yevropa zulmatda, Buxoro ilmda\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "16",
+    "link": "bot chatiga yuborildi (14.4 MB)",
+    "published_at": "2026-11-07T10:25:30.534548+00:00"
   },
   {
     "id": "2026-11-07-tg-registon-reel-07",
@@ -447,7 +462,10 @@
     "media": "media/registon-07.mp4",
     "caption": "✨ Özbekistonda meni titratgan duo\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "17",
+    "link": "bot chatiga yuborildi (17.0 MB)",
+    "published_at": "2026-11-07T10:25:33.215575+00:00"
   },
   {
     "id": "2026-11-07-tg-registon-reel-08",
@@ -458,6 +476,9 @@
     "media": "media/registon-08.mp4",
     "caption": "🎒 Nega bolalarim Toşkentda öqiydi?\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
-    "status": "pending"
+    "status": "done",
+    "media_id": "18",
+    "link": "bot chatiga yuborildi (17.3 MB)",
+    "published_at": "2026-11-07T10:25:35.848680+00:00"
   }
 ]
