@@ -525,6 +525,7 @@
     ],
     "caption": "Allohga qanday yaqinlaşaman?\n\n@registon.tv",
     "status": "pending",
-    "retries": 0
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 01.jpg"
   }
 ]
