@@ -28,10 +28,39 @@ def _check(r):
     return data
 
 
+def _is_image(url):
+    try:
+        r = requests.get(url, timeout=60, headers={"User-Agent": "facebookexternalhit/1.1"})
+        ct = r.headers.get("content-type", "")
+        print(f"  host tekshiruv: {url} -> {r.status_code} {ct} {len(r.content)} bayt")
+        return r.ok and ct.startswith("image/") and r.content[:2] == b"\xff\xd8"
+    except requests.RequestException as e:
+        print("  host xato:", e)
+        return False
+
+
 def host_public(path):
-    """Repo yopiq, Meta esa rasmni ochiq URL orqali oladi. Uchinchi tomon hostingiga
-    yuklash Tohirbek ruxsatisiz o'chirilgan: karusel uchun ochiq image URL bering."""
-    raise InstagramError(f"Ochiq URL yo'q: {os.path.basename(path)} (hosting tanlanmagan)")
+    """Repo yopiq, Meta esa rasmni ochiq URL orqali oladi. Tohirbek ruxsati bilan
+    (2026-11-07) karusel rasmlari catbox.moe'ga (bo'lmasa litterbox, 24 soat) qo'yiladi
+    va haqiqatan JPEG qaytarayotgani tekshiriladi."""
+    name = os.path.basename(path)
+    data = open(path, "rb").read()
+    tries = [
+        ("https://catbox.moe/user/api.php", {"reqtype": "fileupload"}),
+        ("https://litterbox.catbox.moe/resources/internals/api.php",
+         {"reqtype": "fileupload", "time": "24h"}),
+    ]
+    for api, form in tries:
+        try:
+            r = requests.post(api, data=form, timeout=120,
+                              files={"fileToUpload": (name, data, "image/jpeg")})
+            url = r.text.strip()
+            print(f"  yuklandi: {api} -> {url[:80]}")
+            if r.ok and url.startswith("https://") and _is_image(url):
+                return url
+        except requests.RequestException as e:
+            print("  yuklash xato:", api, e)
+    raise InstagramError(f"Rasmni ochiq hostingga qo'yib bo'lmadi: {name}")
 
 
 class Instagram:

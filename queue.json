@@ -524,8 +524,7 @@
       "media/registon-allohga/06_45.jpg"
     ],
     "caption": "Allohga qanday yaqinlaşaman?\n\n@registon.tv",
-    "status": "paused",
-    "retries": 1,
-    "last_error": "The image format is not supported. (code 36001)"
+    "status": "pending",
+    "retries": 0
   }
 ]
