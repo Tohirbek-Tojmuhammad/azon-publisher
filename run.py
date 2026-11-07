@@ -46,6 +46,14 @@ def secret(name):
     return tokenstore.load(name)
 
 
+def safe_video(path):
+    """Story'ga ham ulashsa bo'ladigan formatga keltiradi (audio 48 kHz stereo, BT.709)."""
+    from normalize import story_safe
+    from telegram import _ensure_ffmpeg
+    _ensure_ffmpeg()
+    return story_safe(path)
+
+
 def publish_instagram(item, acc):
     ig = Instagram(acc["user_id"], secret(acc["token_secret"]))
     kind = item.get("type", "reel")
@@ -56,13 +64,13 @@ def publish_instagram(item, acc):
         if cover and not cover.startswith("http"):
             from instagram import host_public
             cover = host_public(os.path.join(ROOT, cover))
-        return ig.publish_reel(os.path.join(ROOT, media), caption,
+        return ig.publish_reel(safe_video(os.path.join(ROOT, media)), caption,
                                share_to_feed=item.get("share_to_feed", True),
                                cover_url=cover,
                                thumb_offset_ms=None if cover else item.get("cover_ms"),
                                trial=item.get("trial"))
     if kind == "story":
-        return ig.publish_video_story(os.path.join(ROOT, media))
+        return ig.publish_video_story(safe_video(os.path.join(ROOT, media)))
     if kind == "image":
         return ig.publish_image(media, caption)
     if kind == "carousel":
@@ -90,7 +98,7 @@ def publish_telegram(item, acc):
         return str(item["message_id"]), "izoh yangilandi"
     if kind in ("video", "reel"):
         cover = item.get("cover")
-        msg_id, mb = tg.send_video(os.path.join(ROOT, item["media"]), caption,
+        msg_id, mb = tg.send_video(safe_video(os.path.join(ROOT, item["media"])), caption,
                                    cover_s=(item.get("cover_ms") or 0) / 1000,
                                    cover_image=os.path.join(ROOT, cover) if cover else None)
         return str(msg_id), f"bot chatiga yuborildi ({mb} MB)"
