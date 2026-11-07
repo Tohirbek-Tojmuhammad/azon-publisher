@@ -15,7 +15,7 @@ DIR = os.path.join(ROOT, "tokens")
 
 
 def _fernet():
-    secret = os.environ.get("META_APP_SECRET")
+    secret = (os.environ.get("META_APP_SECRET") or "").strip()
     if not secret:
         raise RuntimeError("Secret topilmadi: META_APP_SECRET")
     key = base64.urlsafe_b64encode(hashlib.sha256(("azon-publisher:" + secret).encode()).digest())

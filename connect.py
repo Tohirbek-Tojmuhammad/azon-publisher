@@ -19,7 +19,8 @@ account, code = sys.argv[1], sys.argv[2].strip()
 code = code.split("code=")[-1].split("&")[0].split("#")[0]
 accounts = json.load(open(os.path.join(tokenstore.ROOT, "accounts.json")))
 acc = accounts["instagram"][account]
-secret = os.environ["META_APP_SECRET"]
+secret = os.environ["META_APP_SECRET"].strip()
+print("Secret uzunligi:", len(secret), "| faqat hex:", all(c in "0123456789abcdef" for c in secret))
 
 r = requests.get(f"{GRAPH}/oauth/access_token", params={
     "client_id": APP_ID, "client_secret": secret, "redirect_uri": REDIRECT, "code": code}, timeout=60)
