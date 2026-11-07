@@ -716,7 +716,7 @@
     "cover": "media/mezana-ibn-abbos/cover.jpg",
     "caption": "Ibn Abbos ilmni shunday olgan edi\n\n@mezanauz",
     "status": "pending",
-    "retries": 1,
-    "last_error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0', '-i', '/home/runner/work/azon-publisher/azon-publisher/media/mezana-ibn-abbos/cover.jpg', '-frames:v', '1', '-vf', 'scale=320:-2', '-q:v', '3', '/home/runner/work/azon-publisher/azon-publisher/media/mezana-ibn-abbos/reel.tg.mp4.thumb.jpg']' returned non-zero exit status 254."
+    "retries": 2,
+    "last_error": "[Errno 2] No such file or directory: '/home/runner/work/azon-publisher/azon-publisher/media/mezana-ibn-abbos/reel.tg.mp4.thumb.jpg'"
   }
 ]
