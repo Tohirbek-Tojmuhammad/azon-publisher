@@ -77,10 +77,11 @@ def publish_instagram(item, acc):
 def publish_telegram(item, acc):
     """Tayyor postni Tohirbek'ning chatiga bot orqali yuboradi (kanalga u o'zi uzatadi)."""
     tg = Telegram(secret(acc["token_secret"]), acc["chat_id"])
+    tg.parse_mode = item.get("parse_mode")
     kind = item.get("type", "video")
     caption = item.get("caption", "")
     if kind == "edit":
-        tg.edit_caption(item["message_id"], caption)
+        tg.edit_caption(item["message_id"], caption, item.get("parse_mode"))
         return str(item["message_id"]), "izoh yangilandi"
     if kind in ("video", "reel"):
         msg_id, mb = tg.send_video(os.path.join(ROOT, item["media"]), caption,

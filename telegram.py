@@ -84,6 +84,8 @@ class Telegram:
                 "disable_web_page_preview": "true"}, timeout=60))
         return last
 
+    parse_mode = None  # "HTML" bo'lsa izohdagi <a href> havolalar ishlaydi
+
     def send_video(self, path, caption="", cover_s=0):
         _ensure_ffmpeg()
         from compress import for_telegram
@@ -95,6 +97,7 @@ class Telegram:
         with open(video, "rb") as f, open(thumb, "rb") as t:
             msg = _check(requests.post(f"{self.api}/sendVideo", data={
                 "chat_id": self.chat_id, "caption": short, "width": w, "height": h,
+                **({"parse_mode": self.parse_mode} if self.parse_mode else {}),
                 "duration": dur, "supports_streaming": "true",
                 "thumbnail": "attach://thumb"},
                 files={"video": (os.path.basename(path), f, "video/mp4"),
@@ -107,10 +110,12 @@ class Telegram:
             os.remove(video)
         return msg["message_id"], round(size_mb, 1)
 
-    def edit_caption(self, message_id, caption):
-        _check(requests.post(f"{self.api}/editMessageCaption", data={
-            "chat_id": self.chat_id, "message_id": int(message_id),
-            "caption": caption[:CAPTION_LIMIT]}, timeout=60))
+    def edit_caption(self, message_id, caption, parse_mode=None):
+        data = {"chat_id": self.chat_id, "message_id": int(message_id),
+                "caption": caption[:CAPTION_LIMIT]}
+        if parse_mode:
+            data["parse_mode"] = parse_mode
+        _check(requests.post(f"{self.api}/editMessageCaption", data=data, timeout=60))
         return message_id
 
     def send_album(self, paths, caption=""):
@@ -123,6 +128,8 @@ class Telegram:
             item = {"type": "photo", "media": f"attach://{key}"}
             if i == 0 and short:
                 item["caption"] = short
+                if self.parse_mode:
+                    item["parse_mode"] = self.parse_mode
             media.append(item)
             fh = open(p, "rb"); handles.append(fh)
             files[key] = (os.path.basename(p), fh, "image/jpeg")
