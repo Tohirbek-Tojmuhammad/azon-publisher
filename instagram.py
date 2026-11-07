@@ -45,21 +45,34 @@ def host_public(path):
     va haqiqatan JPEG qaytarayotgani tekshiriladi."""
     name = os.path.basename(path)
     data = open(path, "rb").read()
-    tries = [
-        ("https://catbox.moe/user/api.php", {"reqtype": "fileupload"}),
-        ("https://litterbox.catbox.moe/resources/internals/api.php",
-         {"reqtype": "fileupload", "time": "24h"}),
-    ]
-    for api, form in tries:
+    ua = {"User-Agent": "Mozilla/5.0 (azon-publisher)"}
+
+    def uguu():
+        r = requests.post("https://uguu.se/upload", headers=ua, timeout=120,
+                          files={"files[]": (name, data, "image/jpeg")})
+        return r.json()["files"][0]["url"]
+
+    def tmpfiles():
+        r = requests.post("https://tmpfiles.org/api/v1/upload", headers=ua, timeout=120,
+                          files={"file": (name, data, "image/jpeg")})
+        u = r.json()["data"]["url"].replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
+        return u.replace("http://", "https://")
+
+    def litterbox():
+        r = requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
+                          data={"reqtype": "fileupload", "time": "24h"}, headers=ua,
+                          timeout=120, files={"fileToUpload": (name, data, "image/jpeg")})
+        return r.text.strip()
+
+    # Tohirbek ruxsat bergan xizmatlar (2026-11-07): uguu.se, tmpfiles.org, catbox/litterbox
+    for fn in (uguu, tmpfiles, litterbox):
         try:
-            r = requests.post(api, data=form, timeout=120,
-                              files={"fileToUpload": (name, data, "image/jpeg")})
-            url = r.text.strip()
-            print(f"  yuklandi: {api} -> {url[:80]}")
-            if r.ok and url.startswith("https://") and _is_image(url):
+            url = fn()
+            print(f"  {fn.__name__}: {str(url)[:90]}")
+            if str(url).startswith("http") and _is_image(url):
                 return url
-        except requests.RequestException as e:
-            print("  yuklash xato:", api, e)
+        except Exception as e:  # noqa: BLE001
+            print(f"  {fn.__name__} xato: {str(e)[:120]}")
     raise InstagramError(f"Rasmni ochiq hostingga qo'yib bo'lmadi: {name}")
 
 
