@@ -690,7 +690,10 @@
     "type": "image",
     "media": "media/mezana-ibn-abbos/cover.jpg",
     "caption": "Ibn Abbos ilmni shunday olgan edi\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "31",
+    "link": "bot chatiga yuborildi",
+    "published_at": "2026-11-07T11:23:49.374098+00:00"
   },
   {
     "id": "2026-11-08-ig-mezana-ibn-abbos-reel",
