@@ -29,24 +29,9 @@ def _check(r):
 
 
 def host_public(path):
-    """Meta rasmni URL orqali oladi, repo esa yopiq. Shuning uchun rasm qisqa muddatli
-    ochiq hostingga (litterbox, 12 soat) qo'yiladi; bo'lmasa tmpfiles.org."""
-    name = os.path.basename(path)
-    try:
-        with open(path, "rb") as f:
-            r = requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
-                              data={"reqtype": "fileupload", "time": "12h"},
-                              files={"fileToUpload": (name, f, "image/jpeg")}, timeout=120)
-        url = r.text.strip()
-        if r.ok and url.startswith("https://"):
-            return url
-    except requests.RequestException:
-        pass
-    with open(path, "rb") as f:
-        r = requests.post("https://tmpfiles.org/api/v1/upload",
-                          files={"file": (name, f, "image/jpeg")}, timeout=120)
-    url = r.json()["data"]["url"].replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
-    return url.replace("http://", "https://")
+    """Repo yopiq, Meta esa rasmni ochiq URL orqali oladi. Uchinchi tomon hostingiga
+    yuklash Tohirbek ruxsatisiz o'chirilgan: karusel uchun ochiq image URL bering."""
+    raise InstagramError(f"Ochiq URL yo'q: {os.path.basename(path)} (hosting tanlanmagan)")
 
 
 class Instagram:
