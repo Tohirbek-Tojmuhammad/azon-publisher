@@ -298,5 +298,89 @@
     "media_id": "11",
     "link": "izoh yangilandi",
     "published_at": "2026-11-06T16:21:06.768834+00:00"
+  },
+  {
+    "id": "2026-11-07-registon-reel-01",
+    "at": "2026-11-07T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-01.mp4",
+    "caption": "🌄 Meni Örta Osiyo çaqirardi\n\nTurkiyalik özbekşunos olim Erkan Avcı bir paytlar ichidan \"Örta Osiyodan kel, bizga kel\" degan ovozni eşitgan. Keyin Özbekistondan uylandi, özbek töyida esa tökin dasturxonga hayron qoldi.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-08-registon-reel-03",
+    "at": "2026-11-08T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-03.mp4",
+    "caption": "🤝 Özingizni hech qaçon past olmang\n\nErkan Avcı Turkiyada yaşayotgan özbeklarga murojaat qildi: turkiylar ming yil oldin ota yurtdan ona yurtga kelgan, bu yöl hali ham davom etyapti. Istanbuldagi özbek madrasalari ham şunga guvoh.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-09-registon-reel-04",
+    "at": "2026-11-09T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-04.mp4",
+    "caption": "📜 Islom Örta Osiyoga majburan kirganmi?\n\nTurkiyada keng tarqalgan bir fikr bor: Qutayba qiliç bilan musulmon qilgan. Özbekşunos olim Erkan Avcı buni maʼlumot emas, fikr deydi va sababini tarixiy misollar bilan tuşuntiradi.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-10-registon-reel-05",
+    "at": "2026-11-10T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-05.mp4",
+    "caption": "🏹 \"Özbek\" nomi qayerdan kelgan?\n\nVIII asrda bu nom hali yöq edi. Oltin Örda, Özbekxon va qozoqlar bilan ajralgan nuqta haqida turkiyalik olim Erkan Avcı qisqa hamda qiziqarli hikoya qiladi.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-11-registon-reel-06",
+    "at": "2026-11-11T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-06.mp4",
+    "caption": "📚 Yevropa zulmatda, Buxoro ilmda\n\nXV–XVI asrlarda Yevropada xurofot hukm surgan bir paytda Samarqand va Buxoroda har mahallada madrasa bor edi. Erkan Avcı buni körganida hayratda qolganini aytadi.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-12-registon-reel-07",
+    "at": "2026-11-12T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-07.mp4",
+    "caption": "✨ Özbekistonda meni titratgan duo\n\nErkan Avcı Özbekistonda \"ötirsa ham duo, tursa ham duo\" degan manzarani körgan. Imom Buxoriy maqbarasida bir keksa onaxonning duosi esa uning qalbida çuqur iz qoldirdi.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-13-registon-reel-08",
+    "at": "2026-11-13T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-08.mp4",
+    "caption": "🎒 Nega bolalarim Toşkentda öqiydi?\n\nTurkiyalik olim farzandlarini nega Özbekistonda tarbiyalayotganini aytdi: 7 yaşli bolaning maktabga özi borişi, \"siz\" deb murojaat qiliş madaniyati va özbekona hurmat.\n\nTöliq suhbat Registon TV YouTube kanalida 🎙\n\n#registontv #özbekiston #tarix #erkanavci",
+    "cover_ms": 1500,
+    "trial": "MANUAL",
+    "status": "pending"
   }
 ]
