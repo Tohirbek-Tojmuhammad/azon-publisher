@@ -117,7 +117,7 @@ def cleanup_media(items, done_item):
     if not isinstance(media, str) or media.startswith("http"):
         return
     still_needed = any(i is not done_item and i.get("status", "pending") == "pending"
-                       and i.get("media") == media for i in items)
+                       and media in (i.get("media"), i.get("cover")) for i in items)
     path = os.path.join(ROOT, media)
     if not still_needed and os.path.exists(path):
         os.remove(path)
