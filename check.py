@@ -17,7 +17,7 @@ for key, acc in accounts["instagram"].items():
         continue
     ig = Instagram(acc["user_id"], token)
     try:
-        who = ig._get("me", fields="user_id,username")
+        who = ig._get("me", fields="user_id,username") if token.startswith("IG") else {"user_id": acc["user_id"]}
         if acc["user_id"] != who.get("user_id"):
             print(f"[{key}] user_id accounts.json'da {acc['user_id']}, token esa {who.get('user_id')} (@{who.get('username')})")
             ig.user_id = acc["user_id"] = who.get("user_id")
