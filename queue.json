@@ -66,8 +66,8 @@
     "published_at": "2026-11-07T17:05:50.425882+00:00"
   },
   {
-    "id": "2026-11-08-ilm-rus-tili",
-    "at": "2026-11-08T19:00:00+05:00",
+    "id": "2026-11-12-ilm-rus-tili",
+    "at": "2026-11-12T19:00:00+05:00",
     "platform": "instagram",
     "account": "ilm_chashmalari",
     "type": "reel",
@@ -789,5 +789,25 @@
     "media_id": "45",
     "link": "bot chatiga yuborildi (15.6 MB)",
     "published_at": "2026-11-07T17:46:53.417214+00:00"
+  },
+  {
+    "id": "2026-11-08-ilm-challenge",
+    "at": "2026-11-08T19:00:00+05:00",
+    "platform": "instagram",
+    "account": "ilm_chashmalari",
+    "type": "reel",
+    "media": "media/challenge-reels-v1.mp4",
+    "caption": "🏆 Bilimingizni sinab ko'rishga tayyormisiz?\n\n14-noyabr kuni \"Ilm Chashmalari\"da test sinovi o'tkaziladi. Bu shunchaki imtihon emas, o'z kuchingizni baholash va yutuq qozonish uchun haqiqiy imkoniyat.\n\nHar bir yo'nalish bo'yicha eng yuqori natija ko'rsatgan o'n nafar ishtirokchi o'qish uchun 50 foizlik chegirmaga ega bo'ladi. Demak, tayyorgarlikka sarflangan har bir soat o'z samarasini beradi.\n\nKuchingizga ishonsangiz, ro'yxatdan o'tishga shoshiling. O'rinlar cheklangan, shu bois ishtirok etmoqchi bo'lganlar ko'proq kutib o'tirmasin 🎯\n\nRo'yxatdan o'tish uchun administratorga murojaat qiling 📞\n\n#ilmchashmalari_lc #challenge #test #chegirma #margilon #qoqon\n\n@ilmchashmalari_lc",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-07-tg-challenge",
+    "at": "2026-11-07T22:45:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/challenge-reels-v1.mp4",
+    "caption": "🏆 Bilimingizni sinab ko'rishga tayyormisiz?\n\n14-noyabr kuni \"Ilm Chashmalari\"da test sinovi o'tkaziladi. Bu shunchaki imtihon emas, o'z kuchingizni baholash va yutuq qozonish uchun haqiqiy imkoniyat.\n\nHar bir yo'nalish bo'yicha eng yuqori natija ko'rsatgan o'n nafar ishtirokchi o'qish uchun 50 foizlik chegirmaga ega bo'ladi. Demak, tayyorgarlikka sarflangan har bir soat o'z samarasini beradi.\n\nKuchingizga ishonsangiz, ro'yxatdan o'tishga shoshiling. O'rinlar cheklangan, shu bois ishtirok etmoqchi bo'lganlar ko'proq kutib o'tirmasin 🎯\n\nRo'yxatdan o'tish uchun administratorga murojaat qiling 📞\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+    "status": "pending"
   }
 ]
