@@ -84,12 +84,12 @@ class Telegram:
                 "disable_web_page_preview": "true"}, timeout=60))
         return last
 
-    def send_video(self, path, caption=""):
+    def send_video(self, path, caption="", cover_s=0):
         _ensure_ffmpeg()
         from compress import for_telegram
         video = for_telegram(path)
         w, h, dur = _probe(video)
-        at = 0  # 0-kadr = oblojka
+        at = cover_s  # oblojka kadri (soniya)
         thumb = _make_thumb(video, video + ".thumb.jpg", at)
         short = caption if len(caption) <= CAPTION_LIMIT else ""
         with open(video, "rb") as f, open(thumb, "rb") as t:
