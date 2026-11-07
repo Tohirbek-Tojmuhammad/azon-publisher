@@ -529,5 +529,22 @@
     "media_id": "18221892241351274",
     "link": "https://www.instagram.com/p/Dfb_ZtID4OS/",
     "published_at": "2026-11-07T10:41:35.319861+00:00"
+  },
+  {
+    "id": "2026-11-07-tg-mezana-tort-toifa-album",
+    "at": "2026-11-07T13:45:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-tort-toifa/1.jpg",
+      "media/mezana-tort-toifa/2.jpg",
+      "media/mezana-tort-toifa/3.jpg",
+      "media/mezana-tort-toifa/4.jpg",
+      "media/mezana-tort-toifa/5.jpg",
+      "media/mezana-tort-toifa/6.jpg"
+    ],
+    "caption": "Odamlar to‘rt toifadir\n\n@mezanauz",
+    "status": "pending"
   }
 ]
