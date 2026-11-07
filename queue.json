@@ -59,8 +59,11 @@
     "type": "reel",
     "media": "media/hamshiralik-reels-v2.mp4",
     "caption": "🩺 Bemorning eng og'ir damida yonida turish qanchalik katta mas'uliyat?\n\nShifokor davolaydi, hamshira esa bemorning yonida bo'lib, dardiga mehr bilan malham bo'ladi. Bu kasb chinakam mehr va fidoyilik talab qiladi, shuning uchun har bir oila uchun juda qadrli.\n\nAgar siz ham shu yo'lni tanlashni o'ylayotgan bo'lsangiz, \"Ilm Chashmalari\"da buning uchun kurslar bor. Unda bemorga g'amxo'rlik qilish, birinchi tibbiy yordam, ukol qo'yish asoslari va tibbiyot etikasi o'rgatiladi. Yangi guruhlarga qabul ochiq.\n\nBirinchi qadamni tashlash uchun administratorga murojaat qiling 📋\n\n#ilmchashmalari_lc #hamshiralik #margilon #qoqon\n\n@ilmchashmalari_lc",
-    "status": "pending",
-    "retries": 0
+    "status": "done",
+    "retries": 0,
+    "media_id": "18099862622394032",
+    "link": "https://www.instagram.com/reel/DfcrTTcl3mH/",
+    "published_at": "2026-11-07T17:05:50.425882+00:00"
   },
   {
     "id": "2026-11-08-ilm-rus-tili",
@@ -310,7 +313,9 @@
     "caption": "🌄 Meni Örta Osiyo çaqirardi\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "{'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} (code None)"
   },
   {
     "id": "2026-11-08-registon-reel-03",
@@ -737,7 +742,10 @@
       "media/mezana-imom-molik/6.jpg"
     ],
     "caption": "Imom Molikning dunyodan jamg‘argan 3 eng yaxshi narsasi\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "39",
+    "link": "bot chatiga albom yuborildi (6 ta rasm)",
+    "published_at": "2026-11-07T17:07:40.593442+00:00"
   },
   {
     "id": "2026-11-09-ig-mezana-imom-molik-carousel",
