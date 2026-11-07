@@ -1,0 +1,15 @@
+name: tmp-transcribe
+on: push
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper
+      - run: |
+          python - <<'PY'
+          from faster_whisper import WhisperModel
+          m=WhisperModel('large-v3',device='cpu',compute_type='int8')
+          segs,_=m.transcribe('a.ogg',language='uz',beam_size=5)
+          for s in segs: print(f'SEG [{s.start:.0f}] {s.text}', flush=True)
+          PY
