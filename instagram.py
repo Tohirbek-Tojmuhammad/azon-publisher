@@ -28,6 +28,27 @@ def _check(r):
     return data
 
 
+def host_public(path):
+    """Meta rasmni URL orqali oladi, repo esa yopiq. Shuning uchun rasm qisqa muddatli
+    ochiq hostingga (litterbox, 12 soat) qo'yiladi; bo'lmasa tmpfiles.org."""
+    name = os.path.basename(path)
+    try:
+        with open(path, "rb") as f:
+            r = requests.post("https://litterbox.catbox.moe/resources/internals/api.php",
+                              data={"reqtype": "fileupload", "time": "12h"},
+                              files={"fileToUpload": (name, f, "image/jpeg")}, timeout=120)
+        url = r.text.strip()
+        if r.ok and url.startswith("https://"):
+            return url
+    except requests.RequestException:
+        pass
+    with open(path, "rb") as f:
+        r = requests.post("https://tmpfiles.org/api/v1/upload",
+                          files={"file": (name, f, "image/jpeg")}, timeout=120)
+    url = r.json()["data"]["url"].replace("tmpfiles.org/", "tmpfiles.org/dl/", 1)
+    return url.replace("http://", "https://")
+
+
 class Instagram:
     def __init__(self, user_id: str, token: str):
         self.user_id = user_id
@@ -129,6 +150,8 @@ class Instagram:
         return self._publish(cid)
 
     def publish_carousel(self, image_urls, caption=""):
+        """image_urls: ochiq URL'lar yoki repodagi fayl yo'llari (tartib saqlanadi)."""
+        image_urls = [u if u.startswith("http") else host_public(u) for u in image_urls]
         children = [
             self._post(f"{self.user_id}/media", image_url=u,
                        is_carousel_item="true")["id"]

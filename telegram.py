@@ -113,6 +113,30 @@ class Telegram:
             "caption": caption[:CAPTION_LIMIT]}, timeout=60))
         return message_id
 
+    def send_album(self, paths, caption=""):
+        """Rasmlarni bitta albom qilib, berilgan tartibda yuboradi (2-10 ta).
+        Izoh birinchi rasmga yoziladi."""
+        short = caption if len(caption) <= CAPTION_LIMIT else ""
+        media, files, handles = [], {}, []
+        for i, p in enumerate(paths):
+            key = f"p{i}"
+            item = {"type": "photo", "media": f"attach://{key}"}
+            if i == 0 and short:
+                item["caption"] = short
+            media.append(item)
+            fh = open(p, "rb"); handles.append(fh)
+            files[key] = (os.path.basename(p), fh, "image/jpeg")
+        try:
+            msgs = _check(requests.post(f"{self.api}/sendMediaGroup", data={
+                "chat_id": self.chat_id, "media": json.dumps(media)},
+                files=files, timeout=300))
+        finally:
+            for fh in handles:
+                fh.close()
+        if caption and not short:
+            self.send_text(caption)
+        return msgs[0]["message_id"]
+
     def send_photo(self, path_or_url, caption=""):
         short = caption if len(caption) <= CAPTION_LIMIT else ""
         if path_or_url.startswith("http"):

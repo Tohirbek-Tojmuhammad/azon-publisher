@@ -61,7 +61,16 @@ def publish_instagram(item, acc):
     if kind == "image":
         return ig.publish_image(media, caption)
     if kind == "carousel":
-        return ig.publish_carousel(media, caption)
+        paths = [m if m.startswith("http") else os.path.join(ROOT, m) for m in media]
+        try:
+            return ig.publish_carousel(paths, caption)
+        except Exception as e:  # noqa: BLE001
+            # 3:4 qabul qilinmasa, tayyor 4:5 (1080x1350) nusxalari bilan qayta urinadi
+            fb = item.get("media_45")
+            if not fb or "aspect" not in str(e).lower() and "36003" not in str(e):
+                raise
+            print("3:4 qabul qilinmadi, 4:5 nusxasi bilan qayta urinilmoqda:", e)
+            return ig.publish_carousel([os.path.join(ROOT, m) for m in fb], caption)
     raise ValueError(f"Noma'lum tur: {kind}")
 
 
@@ -81,6 +90,9 @@ def publish_telegram(item, acc):
         media = item["media"]
         src = media if media.startswith("http") else os.path.join(ROOT, media)
         return str(tg.send_photo(src, caption)), "bot chatiga yuborildi"
+    if kind in ("album", "carousel"):
+        paths = [os.path.join(ROOT, m) for m in item["media"]]
+        return str(tg.send_album(paths, caption)), f"bot chatiga albom yuborildi ({len(paths)} ta rasm)"
     if kind == "text":
         return str(tg.send_text(caption)["message_id"]), "bot chatiga yuborildi"
     raise ValueError(f"Noma'lum tur: {kind}")
@@ -92,6 +104,8 @@ HANDLERS = {"instagram": publish_instagram, "telegram": publish_telegram}
 def cleanup_media(items, done_item):
     """Boshqa kutilayotgan post ishlatmasa, joylangan videoni repodan o'chiradi."""
     media = done_item.get("media")
+    if isinstance(media, list):
+        return  # albom/karusel rasmlari kichik, boshqa post ham ishlatishi mumkin
     if not isinstance(media, str) or media.startswith("http"):
         return
     still_needed = any(i is not done_item and i.get("status", "pending") == "pending"

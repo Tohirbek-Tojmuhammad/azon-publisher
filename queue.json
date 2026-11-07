@@ -480,5 +480,47 @@
     "media_id": "18",
     "link": "bot chatiga yuborildi (17.3 MB)",
     "published_at": "2026-11-07T10:25:35.848680+00:00"
+  },
+  {
+    "id": "2026-11-07-tg-registon-allohga-album",
+    "at": "2026-11-07T13:30:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-allohga/01.jpg",
+      "media/registon-allohga/02.jpg",
+      "media/registon-allohga/03.jpg",
+      "media/registon-allohga/04.jpg",
+      "media/registon-allohga/05.jpg",
+      "media/registon-allohga/06.jpg"
+    ],
+    "caption": "Allohga qanday yaqinlaşaman?\n\n@registon.tv",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-07-ig-registon-allohga-carousel",
+    "at": "2026-11-07T13:30:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-allohga/01.jpg",
+      "media/registon-allohga/02.jpg",
+      "media/registon-allohga/03.jpg",
+      "media/registon-allohga/04.jpg",
+      "media/registon-allohga/05.jpg",
+      "media/registon-allohga/06.jpg"
+    ],
+    "media_45": [
+      "media/registon-allohga/01_45.jpg",
+      "media/registon-allohga/02_45.jpg",
+      "media/registon-allohga/03_45.jpg",
+      "media/registon-allohga/04_45.jpg",
+      "media/registon-allohga/05_45.jpg",
+      "media/registon-allohga/06_45.jpg"
+    ],
+    "caption": "Allohga qanday yaqinlaşaman?\n\n@registon.tv",
+    "status": "pending"
   }
 ]
