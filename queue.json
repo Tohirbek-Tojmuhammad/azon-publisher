@@ -313,9 +313,12 @@
     "caption": "🌄 Meni Örta Osiyo çaqirardi\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
     "trial": "MANUAL",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "{'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} (code None)"
+    "last_error": "{'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} (code None)",
+    "media_id": "18434083813151144",
+    "link": "https://www.instagram.com/reel/DfcsV7CCD7M/",
+    "published_at": "2026-11-07T17:15:24.622955+00:00"
   },
   {
     "id": "2026-11-08-registon-reel-03",
