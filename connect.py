@@ -58,6 +58,17 @@ for p in pages.get("data", []):
 if pages.get("error"):
     print("Sahifalar ro'yxatida xato:", pages["error"])
 
+# Facebook Login for Business: ruxsat berilgan akkauntlar debug_token'da (granular_scopes)
+dbg = requests.get(f"{GRAPH}/debug_token", params={
+    "input_token": token, "access_token": f"{APP_ID}|{secret}"}, timeout=60).json()
+for g in dbg.get("data", {}).get("granular_scopes", []):
+    if g.get("scope", "").startswith("instagram"):
+        for tid in g.get("target_ids", []):
+            u = requests.get(f"{GRAPH}/{tid}", params={"fields": "username",
+                             "access_token": token}, timeout=60).json()
+            print(f"Ruxsat berilgan akkaunt: @{u.get('username')} ({tid})", u.get("error", ""))
+            found.append((u.get("username"), tid))
+
 ids = [i for _, i in found]
 if not acc.get("user_id"):
     want = (acc.get("username") or "").lower()
