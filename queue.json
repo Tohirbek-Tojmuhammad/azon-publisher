@@ -715,6 +715,8 @@
     "media": "media/mezana-ibn-abbos/reel.mp4",
     "cover": "media/mezana-ibn-abbos/cover.jpg",
     "caption": "Ibn Abbos ilmni shunday olgan edi\n\n@mezanauz",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0', '-i', '/home/runner/work/azon-publisher/azon-publisher/media/mezana-ibn-abbos/cover.jpg', '-frames:v', '1', '-vf', 'scale=320:-2', '-q:v', '3', '/home/runner/work/azon-publisher/azon-publisher/media/mezana-ibn-abbos/reel.tg.mp4.thumb.jpg']' returned non-zero exit status 254."
   }
 ]
