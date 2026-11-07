@@ -59,8 +59,8 @@
     "type": "reel",
     "media": "media/hamshiralik-reels-v2.mp4",
     "caption": "🩺 Bemorning eng og'ir damida yonida turish qanchalik katta mas'uliyat?\n\nShifokor davolaydi, hamshira esa bemorning yonida bo'lib, dardiga mehr bilan malham bo'ladi. Bu kasb chinakam mehr va fidoyilik talab qiladi, shuning uchun har bir oila uchun juda qadrli.\n\nAgar siz ham shu yo'lni tanlashni o'ylayotgan bo'lsangiz, \"Ilm Chashmalari\"da buning uchun kurslar bor. Unda bemorga g'amxo'rlik qilish, birinchi tibbiy yordam, ukol qo'yish asoslari va tibbiyot etikasi o'rgatiladi. Yangi guruhlarga qabul ochiq.\n\nBirinchi qadamni tashlash uchun administratorga murojaat qiling 📋\n\n#ilmchashmalari_lc #hamshiralik #margilon #qoqon\n\n@ilmchashmalari_lc",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "{'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}} (code None)"
   },
   {
