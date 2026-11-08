@@ -827,7 +827,10 @@
     "type": "document",
     "media": "media/ilm-challenge/cover.jpg",
     "caption": "Ilm Chashmalari — Test Challenge reels muqovasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "47",
+    "link": "fayl yuborildi",
+    "published_at": "2026-11-08T16:04:21.369690+00:00"
   },
   {
     "id": "2026-11-08-tg-cover-mezana-ibn-abbos",
@@ -837,6 +840,9 @@
     "type": "document",
     "media": "media/mezana-ibn-abbos/cover.jpg",
     "caption": "Mezana — Ibn Abbos reels muqovasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "48",
+    "link": "fayl yuborildi",
+    "published_at": "2026-11-08T16:04:22.729843+00:00"
   }
 ]
