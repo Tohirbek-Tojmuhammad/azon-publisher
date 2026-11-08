@@ -197,7 +197,9 @@ class Instagram:
                       "share_to_feed": "true" if share_to_feed else "false"}
             if caption:
                 params["caption"] = caption
-            if thumb_offset_ms is not None:
+            if cover_url:
+                params["cover_url"] = cover_url
+            elif thumb_offset_ms is not None:
                 params["thumb_offset"] = str(int(thumb_offset_ms))
             if trial:
                 params["trial_params"] = json.dumps(

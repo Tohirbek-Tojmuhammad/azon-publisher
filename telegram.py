@@ -172,3 +172,12 @@ class Telegram:
         if caption and not short:
             self.send_text(caption)
         return msg["message_id"]
+
+    def send_document(self, path, caption=""):
+        """Faylni siqmasdan (asl sifatda) yuboradi."""
+        with open(path, "rb") as f:
+            msg = _check(requests.post(f"{self.api}/sendDocument", data={
+                "chat_id": self.chat_id, "caption": caption[:CAPTION_LIMIT]},
+                files={"document": (os.path.basename(os.path.dirname(path)) + "-" + os.path.basename(path), f)},
+                timeout=(30, 300)))
+        return msg["message_id"]

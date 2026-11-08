@@ -818,5 +818,25 @@
     "media_id": "46",
     "link": "bot chatiga yuborildi (23.5 MB)",
     "published_at": "2026-11-07T19:49:31.131356+00:00"
+  },
+  {
+    "id": "2026-11-08-tg-cover-ilm-challenge",
+    "at": "2026-11-08T19:00:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "document",
+    "media": "media/ilm-challenge/cover.jpg",
+    "caption": "Ilm Chashmalari — Test Challenge reels muqovasi",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-08-tg-cover-mezana-ibn-abbos",
+    "at": "2026-11-08T19:00:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "document",
+    "media": "media/mezana-ibn-abbos/cover.jpg",
+    "caption": "Mezana — Ibn Abbos reels muqovasi",
+    "status": "pending"
   }
 ]

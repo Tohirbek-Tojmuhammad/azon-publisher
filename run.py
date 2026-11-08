@@ -67,7 +67,8 @@ def publish_instagram(item, acc):
         return ig.publish_reel(safe_video(os.path.join(ROOT, media)), caption,
                                share_to_feed=item.get("share_to_feed", True),
                                cover_url=cover,
-                               thumb_offset_ms=None if cover else item.get("cover_ms"),
+                               # muqova berilmasa ham qora/tasodifiy kadr chiqmasin
+                               thumb_offset_ms=None if cover else item.get("cover_ms", 1500),
                                trial=item.get("trial"))
     if kind == "story":
         return ig.publish_video_story(safe_video(os.path.join(ROOT, media)))
@@ -111,6 +112,8 @@ def publish_telegram(item, acc):
         return str(tg.send_album(paths, caption)), f"bot chatiga albom yuborildi ({len(paths)} ta rasm)"
     if kind == "text":
         return str(tg.send_text(caption)["message_id"]), "bot chatiga yuborildi"
+    if kind == "document":
+        return str(tg.send_document(os.path.join(ROOT, item["media"]), caption)), "fayl yuborildi"
     raise ValueError(f"Noma'lum tur: {kind}")
 
 
