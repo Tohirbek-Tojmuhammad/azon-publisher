@@ -844,5 +844,15 @@
     "media_id": "48",
     "link": "fayl yuborildi",
     "published_at": "2026-11-08T16:04:22.729843+00:00"
+  },
+  {
+    "id": "2026-11-08-tg-cover-ilm-challenge-v2",
+    "at": "2026-11-08T19:00:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "document",
+    "media": "media/ilm-challenge/cover.jpg",
+    "caption": "Ilm Chashmalari — Test Challenge reels muqovasi (v2)",
+    "status": "pending"
   }
 ]
