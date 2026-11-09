@@ -83,7 +83,10 @@
     "type": "reel",
     "media": "media/mental-arifmetika-reels-v1.mp4",
     "caption": "🧮 37 + 48 nechchi? Farzandingiz javobni bir zumda xayolida topa olsa-chi?\n\nMental arifmetikada bolalar avval abakus, ya'ni hisob cho'tlari bilan ishlashni o'rganadi. Keyin cho'tni ko'z oldida gavdalantirib, murakkab sonlarni kalkulyatorsiz, soniyalar ichida xayolida hisoblashga o'tadi.\n\nBunday mashg'ulotlar diqqatni jamlashga, xotira va tasavvurni mashq qildirishga yordam beradi. Matematikaga qiziqish ortadi, bola esa o'ziga ishonchni his qiladi.\n\nFarzandingizda shu ko'nikmalar shakllanishini xohlasangiz, \"Ilm Chashmalari\"ning mental arifmetika kursiga yozdiring. Marg'ilon, Qo'qon va boshqa filiallarda darslar bor. Batafsil ma'lumot uchun administratorga murojaat qiling 🧠\n\n#ilmchashmalari_lc #mentalarifmetika #margilon #qoqon\n\n@ilmchashmalari_lc",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18102450167383189",
+    "link": "https://www.instagram.com/reel/DfhhVA6DK1G/",
+    "published_at": "2026-11-09T14:15:06.318863+00:00"
   },
   {
     "id": "2026-11-10-ilm-ingliz-tili",
@@ -873,6 +876,9 @@
     ],
     "parse_mode": "HTML",
     "caption": "Nasibsizlik nima?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "50",
+    "link": "bot chatiga albom yuborildi (2 ta rasm)",
+    "published_at": "2026-11-09T14:15:08.432367+00:00"
   }
 ]
