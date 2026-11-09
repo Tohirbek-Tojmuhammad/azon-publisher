@@ -156,28 +156,28 @@ def due(items, now):
             yield it
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--now", help="sinov uchun vaqt (ISO)")
-    args = ap.parse_args()
+# GitHub jadvali (cron) ishlarni ko'pincha 30-90 daqiqa kechiktiradi yoki tashlab ketadi.
+# Shuning uchun ishga tushgan run yaqin WAIT_MAX daqiqa ichida vaqti keladigan post
+# bo'lsa, o'sha vaqtgacha kutib, postni aniq vaqtida chiqaradi.
+WAIT_MAX_MIN = 50
 
-    now = (dt.datetime.fromisoformat(args.now) if args.now
-           else dt.datetime.now(dt.timezone.utc))
-    items, accounts = load(QUEUE), load(ACCOUNTS)
-    # tartib: avval vaqti ertaroq, keyin navbatdagi o'rni
+
+def next_upcoming(items, now):
+    times = [dt.datetime.fromisoformat(i["at"]) for i in items
+             if i.get("status", "pending") == "pending"
+             and dt.datetime.fromisoformat(i["at"]) > now]
+    return min(times) if times else None
+
+
+def publish_due(items, accounts, now, dry_run):
     todo = sorted(due(items, now), key=lambda i: dt.datetime.fromisoformat(i["at"]))
-    if not todo:
-        print("Vaqti kelgan post yo'q.")
-        return
-
     for it in todo:
         label = f"{it['platform']}/{it['account']} · {it['id']}"
         handler = HANDLERS.get(it["platform"])
         if handler is None:
             print(f"Hozircha ulanmagan tarmoq, kutib turadi: {label}")
             continue
-        if args.dry_run:
+        if dry_run:
             print(f"[dry-run] joylanardi: {label}")
             continue
         try:
@@ -195,6 +195,38 @@ def main():
                 it["status"] = "error"
                 notify(f"❌ Joylanmadi ({MAX_RETRIES} urinish): {label}\n{e}")
         save_queue(items)
+    return len(todo)
+
+
+def main():
+    import time
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--now", help="sinov uchun vaqt (ISO)")
+    ap.add_argument("--no-wait", action="store_true", help="yaqin postlarni kutmaslik")
+    args = ap.parse_args()
+
+    clock = (lambda: dt.datetime.fromisoformat(args.now)) if args.now \
+        else (lambda: dt.datetime.now(dt.timezone.utc))
+    items, accounts = load(QUEUE), load(ACCOUNTS)
+    started = clock()
+    done_any = publish_due(items, accounts, started, args.dry_run)
+
+    # yaqin orada vaqti keladigan postlarni kutib, aniq vaqtida chiqarish
+    while not (args.no_wait or args.dry_run or args.now):
+        now = clock()
+        nxt = next_upcoming(items, now)
+        if nxt is None or nxt - now > dt.timedelta(minutes=WAIT_MAX_MIN):
+            break
+        if now - started > dt.timedelta(minutes=WAIT_MAX_MIN):
+            break
+        wait = (nxt - now).total_seconds() + 5
+        print(f"Keyingi post {nxt.isoformat()} da — {int(wait // 60)} daqiqa kutyapman.", flush=True)
+        time.sleep(max(wait, 0))
+        done_any += publish_due(items, accounts, clock(), False)
+
+    if not done_any:
+        print("Vaqti kelgan post yo'q.")
 
 
 if __name__ == "__main__":

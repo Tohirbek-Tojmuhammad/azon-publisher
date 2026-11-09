@@ -1,7 +1,8 @@
 name: publish
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # :00 va :30 GitHub eng band paytlar — shu sabab boshqa daqiqalar
+    - cron: "13,43 * * * *"
   workflow_dispatch: {}
 concurrency:
   group: publish
@@ -11,7 +12,7 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
