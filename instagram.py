@@ -220,6 +220,14 @@ class Instagram:
         return self._publish(cid)
 
     # --- rasm (ochiq URL kerak) -------------------------------------------
+    def publish_image_story(self, image):
+        """Rasmli story: repodagi fayl (ochiq hostga qo'yiladi) yoki ochiq URL."""
+        url = image if image.startswith("http") else host_public(image)
+        cid = self._post(f"{self.user_id}/media", image_url=url,
+                         media_type="STORIES")["id"]
+        self._wait_ready(cid, timeout_s=120)
+        return self._publish(cid)
+
     def publish_image(self, image_url, caption=""):
         cid = self._post(f"{self.user_id}/media", image_url=image_url,
                          caption=caption)["id"]

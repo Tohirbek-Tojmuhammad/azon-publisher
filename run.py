@@ -71,6 +71,8 @@ def publish_instagram(item, acc):
                                thumb_offset_ms=None if cover else item.get("cover_ms", 1500),
                                trial=item.get("trial"))
     if kind == "story":
+        if media.lower().endswith((".jpg", ".jpeg", ".png")):
+            return ig.publish_image_story(media if media.startswith("http") else os.path.join(ROOT, media))
         return ig.publish_video_story(safe_video(os.path.join(ROOT, media)))
     if kind == "image":
         return ig.publish_image(media, caption)
