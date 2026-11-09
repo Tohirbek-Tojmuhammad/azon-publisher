@@ -860,5 +860,19 @@
     "media_id": "49",
     "link": "fayl yuborildi",
     "published_at": "2026-11-08T16:08:51.118530+00:00"
+  },
+  {
+    "id": "2026-11-09-tg-registon-nasib-album",
+    "at": "2026-11-09T17:10:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-nasib/01.jpg",
+      "media/registon-nasib/02.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Nasibsizlik nima?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
   }
 ]
