@@ -880,5 +880,22 @@
     "media_id": "50",
     "link": "bot chatiga albom yuborildi (2 ta rasm)",
     "published_at": "2026-11-09T14:15:08.432367+00:00"
+  },
+  {
+    "id": "2026-11-09-ig-registon-nasib-carousel",
+    "at": "2026-11-09T17:19:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-nasib/01.jpg",
+      "media/registon-nasib/02.jpg"
+    ],
+    "media_45": [
+      "media/registon-nasib/01_45.jpg",
+      "media/registon-nasib/02_45.jpg"
+    ],
+    "caption": "Nasibsizlik nima?\n\n@registon.tv",
+    "status": "pending"
   }
 ]
