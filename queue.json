@@ -918,5 +918,51 @@
     "media_id": "18139597603631805",
     "link": "https://www.instagram.com/stories/mezanaakademiyasi/4026681799631922540",
     "published_at": "2026-11-09T15:25:17.777430+00:00"
+  },
+  {
+    "id": "2026-11-10-tg-registon-giybat-album",
+    "at": "2026-11-10T13:17:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-giybat/01.jpg",
+      "media/registon-giybat/02.jpg",
+      "media/registon-giybat/03.jpg",
+      "media/registon-giybat/04.jpg",
+      "media/registon-giybat/05.jpg",
+      "media/registon-giybat/06.jpg",
+      "media/registon-giybat/07.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Ğiybatsiz hayotga ötiş qöllanmasi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-10-ig-registon-giybat-carousel",
+    "at": "2026-11-10T18:30:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-giybat/01.jpg",
+      "media/registon-giybat/02.jpg",
+      "media/registon-giybat/03.jpg",
+      "media/registon-giybat/04.jpg",
+      "media/registon-giybat/05.jpg",
+      "media/registon-giybat/06.jpg",
+      "media/registon-giybat/07.jpg"
+    ],
+    "media_45": [
+      "media/registon-giybat/01_45.jpg",
+      "media/registon-giybat/02_45.jpg",
+      "media/registon-giybat/03_45.jpg",
+      "media/registon-giybat/04_45.jpg",
+      "media/registon-giybat/05_45.jpg",
+      "media/registon-giybat/06_45.jpg",
+      "media/registon-giybat/07_45.jpg"
+    ],
+    "caption": "Ğiybatsiz hayotga ötiş qöllanmasi\n\n@registon.tv",
+    "status": "pending"
   }
 ]
