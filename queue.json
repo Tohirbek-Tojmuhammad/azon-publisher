@@ -1042,7 +1042,10 @@
       "media/mezana-tafsir/7.jpg"
     ],
     "caption": "O‘zbek tilida tafsir ilmini qay tartibda o‘qish kerak?\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "65",
+    "link": "bot chatiga albom yuborildi (7 ta rasm)",
+    "published_at": "2026-11-11T15:19:55.565467+00:00"
   },
   {
     "id": "2026-11-11-ig-mezana-tafsir-carousel",
