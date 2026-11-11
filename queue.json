@@ -1025,5 +1025,41 @@
     "media_id": "17874649623641126",
     "link": "https://www.instagram.com/p/DfmxailEmgt/",
     "published_at": "2026-11-11T15:11:02.813060+00:00"
+  },
+  {
+    "id": "2026-11-11-tg-mezana-tafsir-album",
+    "at": "2026-11-11T18:15:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-tafsir/1.jpg",
+      "media/mezana-tafsir/2.jpg",
+      "media/mezana-tafsir/3.jpg",
+      "media/mezana-tafsir/4.jpg",
+      "media/mezana-tafsir/5.jpg",
+      "media/mezana-tafsir/6.jpg",
+      "media/mezana-tafsir/7.jpg"
+    ],
+    "caption": "O‘zbek tilida tafsir ilmini qay tartibda o‘qish kerak?\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-11-ig-mezana-tafsir-carousel",
+    "at": "2026-11-11T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-tafsir/1.jpg",
+      "media/mezana-tafsir/2.jpg",
+      "media/mezana-tafsir/3.jpg",
+      "media/mezana-tafsir/4.jpg",
+      "media/mezana-tafsir/5.jpg",
+      "media/mezana-tafsir/6.jpg",
+      "media/mezana-tafsir/7.jpg"
+    ],
+    "caption": "O‘zbek tilida tafsir ilmini qay tartibda o‘qish kerak?\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
