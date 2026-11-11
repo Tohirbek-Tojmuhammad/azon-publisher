@@ -976,5 +976,48 @@
     "media_id": "17993089227067958",
     "link": "https://www.instagram.com/p/DfkMoVnF42w/",
     "published_at": "2026-11-10T15:11:14.975284+00:00"
+  },
+  {
+    "id": "2026-11-11-tg-registon-gazzoliy-album",
+    "at": "2026-11-11T16:59:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-gazzoliy/01.jpg",
+      "media/registon-gazzoliy/02.jpg",
+      "media/registon-gazzoliy/03.jpg",
+      "media/registon-gazzoliy/04.jpg",
+      "media/registon-gazzoliy/05.jpg",
+      "media/registon-gazzoliy/06.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Imom Ğazzoliyga köra inson nega bezovta böladi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-11-ig-registon-gazzoliy-carousel",
+    "at": "2026-11-11T18:10:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-gazzoliy/01.jpg",
+      "media/registon-gazzoliy/02.jpg",
+      "media/registon-gazzoliy/03.jpg",
+      "media/registon-gazzoliy/04.jpg",
+      "media/registon-gazzoliy/05.jpg",
+      "media/registon-gazzoliy/06.jpg"
+    ],
+    "media_45": [
+      "media/registon-gazzoliy/01_45.jpg",
+      "media/registon-gazzoliy/02_45.jpg",
+      "media/registon-gazzoliy/03_45.jpg",
+      "media/registon-gazzoliy/04_45.jpg",
+      "media/registon-gazzoliy/05_45.jpg",
+      "media/registon-gazzoliy/06_45.jpg"
+    ],
+    "caption": "Imom Ğazzoliyga köra inson nega bezovta böladi?\n\n@registon.tv",
+    "status": "pending"
   }
 ]
