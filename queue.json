@@ -796,7 +796,8 @@
     "type": "reel",
     "media": "media/koreys-tili-reels-v1.mp4",
     "caption": "🇰🇷 Koreys yozuvi nega o'ylaganingizdan ancha oson?\n\nKoreys alifbosi, ya'ni Hangul, atigi yigirma to'rtta harfdan iborat. Uni 1443-yilda podshoh Sejong boshchiligidagi olimlar oddiy xalq tez savod chiqarsin deb yaratgan. Harflarning shakli ham tasodifiy emas, ayrim undoshlar til yoki tomoq holatidan olingan deyiladi.\n\nBu til biz uchun begona ham emas. 1937-yilda 70 mingdan ortiq koreys O'zbekistonga ko'chirilgan edi, bugun ularning avlodlari bilan yonma-yon yashaymiz. Demak, til o'rganishni aynan shu tarixiy yozuvdan boshlash ham qiziqarli, ham oson.\n\nAgar siz ham koreys tilini o'zlashtirmoqchi bo'lsangiz, \"Ilm Chashmalari\" o'quv markazida u o'rgatiladi. Marg'ilon, Qo'qon va boshqa filiallarimizda sizni kutamiz.\n\nYozilish uchun administratorga murojaat qiling 📞\n\n#ilmchashmalari_lc #koreystili #hangul #margilon #qoqon\n\n@ilmchashmalari_lc",
-    "status": "pending"
+    "status": "paused",
+    "note": "upload qotib qoldi (2026-11-11), sababi tekshirilmoqda"
   },
   {
     "id": "2026-11-07-tg-koreys-tili",
@@ -993,7 +994,9 @@
     ],
     "parse_mode": "HTML",
     "caption": "Imom Ğazzoliyga köra inson nega bezovta böladi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "published_at": "2026-11-11T14:26:00+00:00",
+    "link": "bot chatiga albom yuborildi (6 ta rasm)"
   },
   {
     "id": "2026-11-11-ig-registon-gazzoliy-carousel",

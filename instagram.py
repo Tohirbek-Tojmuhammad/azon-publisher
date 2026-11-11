@@ -154,6 +154,7 @@ class Instagram:
             data = f.read()
         last = None
         for i in range(attempts):
+            print(f"  video yuklash urinishi {i+1}/{attempts}: {len(data)//1024} KB", flush=True)
             r = requests.post(
                 upload_uri,
                 headers={
@@ -162,7 +163,7 @@ class Instagram:
                     "file_size": str(len(data)),
                 },
                 data=data,
-                timeout=600,
+                timeout=(30, 180),
             )
             try:
                 return _check(r)

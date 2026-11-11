@@ -14,6 +14,7 @@ queue.json dagi har bir yozuv:
 }
 """
 import argparse
+import signal
 import datetime as dt
 import json
 import os
@@ -28,6 +29,15 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 QUEUE = os.path.join(ROOT, "queue.json")
 ACCOUNTS = os.path.join(ROOT, "accounts.json")
 MAX_RETRIES = 3
+ITEM_LIMIT_S = 20 * 60
+
+
+class ItemTimeout(Exception):
+    pass
+
+
+def _too_long(signum, frame):
+    raise ItemTimeout(f"post {ITEM_LIMIT_S // 60} daqiqada tugamadi, keyingisiga o'tildi")
 
 
 def load(path):
@@ -182,7 +192,12 @@ def publish_due(items, accounts, now, dry_run):
             continue
         try:
             acc = accounts[it["platform"]][it["account"]]
-            media_id, link = handler(it, acc)
+            signal.signal(signal.SIGALRM, _too_long)
+            signal.alarm(ITEM_LIMIT_S)  # bitta post butun navbatni to'sib qolmasin
+            try:
+                media_id, link = handler(it, acc)
+            finally:
+                signal.alarm(0)
             it.update(status="done", media_id=media_id, link=link,
                       published_at=dt.datetime.now(dt.timezone.utc).isoformat())
             cleanup_media(items, it)
