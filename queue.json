@@ -381,7 +381,10 @@
     "caption": "📚 Yevropa zulmatda, Buxoro ilmda\n\nTöliq körsatuv YouTubeʼda 🎙",
     "cover_ms": 1500,
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17997291942102080",
+    "link": "https://www.instagram.com/reel/Dfm-WJsDfPO/",
+    "published_at": "2026-11-11T17:04:59.990870+00:00"
   },
   {
     "id": "2026-11-12-registon-reel-07",
@@ -1063,6 +1066,9 @@
       "media/mezana-tafsir/7.jpg"
     ],
     "caption": "O‘zbek tilida tafsir ilmini qay tartibda o‘qish kerak?\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18141051937728191",
+    "link": "https://www.instagram.com/p/Dfm-mCkD9a2/",
+    "published_at": "2026-11-11T17:06:11.003200+00:00"
   }
 ]
