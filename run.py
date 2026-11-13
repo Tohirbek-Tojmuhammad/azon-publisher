@@ -179,6 +179,20 @@ def next_upcoming(items, now):
     return min(times) if times else None
 
 
+def already_done_remote(item_id):
+    """origin/main dagi navbatda bu post 'done' bo'lsa True (ikki run bir postni takrorlamasin)."""
+    import subprocess
+    try:
+        subprocess.run(["git", "fetch", "-q", "origin", "main"], cwd=ROOT, check=True, timeout=60,
+                       capture_output=True)
+        out = subprocess.run(["git", "show", "origin/main:queue.json"], cwd=ROOT, check=True,
+                             timeout=30, capture_output=True, text=True).stdout
+        return any(i["id"] == item_id and i.get("status") == "done" for i in json.loads(out))
+    except Exception as e:  # noqa: BLE001
+        print(f"origin tekshiruvi o'tkazib yuborildi: {e}")
+        return False
+
+
 def publish_due(items, accounts, now, dry_run):
     todo = sorted(due(items, now), key=lambda i: dt.datetime.fromisoformat(i["at"]))
     for it in todo:
@@ -189,6 +203,10 @@ def publish_due(items, accounts, now, dry_run):
             continue
         if dry_run:
             print(f"[dry-run] joylanardi: {label}")
+            continue
+        if already_done_remote(it["id"]):  # boshqa run allaqachon joylagan bo'lsa, takrorlamaymiz
+            it["status"] = "done"
+            print(f"Allaqachon joylangan (origin/main): {label}")
             continue
         try:
             acc = accounts[it["platform"]][it["account"]]

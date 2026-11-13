@@ -15,6 +15,8 @@ jobs:
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,8 +31,5 @@ jobs:
           TG_NOTIFY_CHAT: ${{ vars.TG_NOTIFY_CHAT }}
         run: python -u run.py
       - name: Save queue status
-        run: |
-          git config user.name "azon-publisher"
-          git config user.email "publisher@users.noreply.github.com"
-          git add -A queue.json media 2>/dev/null || git add -A queue.json
-          git diff --cached --quiet || (git commit -m "queue: status update" && git push)
+        if: always()
+        run: python tools/save_status.py
