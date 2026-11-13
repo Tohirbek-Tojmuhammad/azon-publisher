@@ -1247,9 +1247,12 @@
     ],
     "parse_mode": "HTML",
     "caption": "Inson osmonga qaraşi kerak. Nega deysizmi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "media_id": "72",
+    "link": "bot chatiga albom yuborildi (6 ta rasm)",
+    "published_at": "2026-11-13T11:13:50.023177+00:00"
   },
   {
     "id": "2026-11-13-ig-registon-osmon-carousel",
