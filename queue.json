@@ -1230,5 +1230,48 @@
     "cover": "media/fakt7-arab/cover.jpg",
     "caption": "🔢 Biz \"arab raqamlari\" deydigan belgilarni arablarning o'zi ishlatmaydi\n\nQohira yoki Bag'dod ko'chalarida mashina raqamlariga qarasangiz, butunlay boshqacha belgilarni ko'rasiz. Gap shundaki, bizning 1, 2, 3 raqamlari aslida Hindistonda paydo bo'lgan, arab olimlari orqali keng tarqalgan.\n\nItalyan matematigi Fibonachchi ularni Shimoliy Afrikada arab savdogarlaridan o'rganib, 1202-yilda yozgan kitobi bilan Yevropaga olib kirgan. Yevropaliklar arablardan olgani uchun \"arab raqamlari\" degan nom berishgan, arablarning o'zi esa ularni \"hind raqamlari\" deydi.\n\nArab tilini o'rgangan odam bunday nozik farqlarni birinchi kunlardanoq sezadi. Arab tili kurslariga yozilish uchun \"Ilm Chashmalari\"da administratorga murojaat qiling 📞\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
     "status": "pending"
+  },
+  {
+    "id": "2026-11-13-tg-registon-osmon-album",
+    "at": "2026-11-13T14:12:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-osmon/01.jpg",
+      "media/registon-osmon/02.jpg",
+      "media/registon-osmon/03.jpg",
+      "media/registon-osmon/04.jpg",
+      "media/registon-osmon/05.jpg",
+      "media/registon-osmon/06.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Inson osmonga qaraşi kerak. Nega deysizmi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-13-ig-registon-osmon-carousel",
+    "at": "2026-11-13T20:00:00+05:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-osmon/01.jpg",
+      "media/registon-osmon/02.jpg",
+      "media/registon-osmon/03.jpg",
+      "media/registon-osmon/04.jpg",
+      "media/registon-osmon/05.jpg",
+      "media/registon-osmon/06.jpg"
+    ],
+    "media_45": [
+      "media/registon-osmon/01_45.jpg",
+      "media/registon-osmon/02_45.jpg",
+      "media/registon-osmon/03_45.jpg",
+      "media/registon-osmon/04_45.jpg",
+      "media/registon-osmon/05_45.jpg",
+      "media/registon-osmon/06_45.jpg"
+    ],
+    "caption": "Inson osmonga qaraşi kerak. Nega deysizmi?\n\n@registon.tv",
+    "status": "pending"
   }
 ]
