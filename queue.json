@@ -1201,7 +1201,10 @@
     "media": "media/fakt5-fil/reel.mp4",
     "cover": "media/fakt5-fil/cover.jpg",
     "caption": "🕯 Qorong'i xonadagi fil: hamma haq, lekin hech kim to'liq haq emas\n\nHindistonlik savdogarlar shaharga fil olib kelishdi, uni esa hech kim ko'rmagan edi. Qorong'i xonada kimdir xartumini ushladi, kimdir qulog'ini, kimdir oyog'ini. Biri filni tarnovga, biri yelpig'ichga, yana biri ustunga o'xshatdi.\n\nUlar uzoq bahslashdi, ammo har biri haqiqatning faqat bir bo'lagini ko'rgan edi. Jaloliddin Rumiy \"Masnaviy\"da aytganidek, har birining qo'lida sham bo'lganida, tortishuv ham bo'lmasdi.\n\nBilim ana shu sham. Ilmga chanqoq har bir inson uchun \"Ilm Chashmalari\"ning eshigi ochiq, batafsil ma'lumot uchun administratorga murojaat qiling 📞\n\n#ilmchashmalari_lc #rumiy #masnaviy #hikmat #bilim #fargona\n\n@ilmchashmalari_lc",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17967378231234599",
+    "link": "https://www.instagram.com/reel/DfxDc4sEUoy/",
+    "published_at": "2026-11-15T15:01:54.227486+00:00"
   },
   {
     "id": "2026-11-15-tg-ilm-fakt5-fil",
@@ -1544,8 +1547,11 @@
     "media": "media/mezana-shorts/02.mp4",
     "cover": "media/mezana-shorts/02.jpg",
     "caption": "Alloh ilmni kimlarga beradi?\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "trial": "MANUAL"
+    "status": "done",
+    "trial": "MANUAL",
+    "media_id": "18096135470664433",
+    "link": "https://www.instagram.com/reel/DfxDmWrgUJ2/",
+    "published_at": "2026-11-15T15:02:57.046812+00:00"
   },
   {
     "id": "2026-11-13-tg-mezana-shorts-05",
