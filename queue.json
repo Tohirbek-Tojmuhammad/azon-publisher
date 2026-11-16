@@ -1257,7 +1257,10 @@
     "media": "media/fakt7-arab/reel.mp4",
     "cover": "media/fakt7-arab/cover.jpg",
     "caption": "🔢 Biz \"arab raqamlari\" deydigan belgilarni arablarning o'zi ishlatmaydi\n\nQohira yoki Bag'dod ko'chalarida mashina raqamlariga qarasangiz, butunlay boshqacha belgilarni ko'rasiz. Gap shundaki, bizning 1, 2, 3 raqamlari aslida Hindistonda paydo bo'lgan, arab olimlari orqali keng tarqalgan.\n\nItalyan matematigi Fibonachchi ularni Shimoliy Afrikada arab savdogarlaridan o'rganib, 1202-yilda yozgan kitobi bilan Yevropaga olib kirgan. Yevropaliklar arablardan olgani uchun \"arab raqamlari\" degan nom berishgan, arablarning o'zi esa ularni \"hind raqamlari\" deydi.\n\nArab tilini o'rgangan odam bunday nozik farqlarni birinchi kunlardanoq sezadi. Arab tili kurslariga yozilish uchun \"Ilm Chashmalari\"da administratorga murojaat qiling 📞\n\n#ilmchashmalari_lc #arabtili #raqamlar #fibonachchi #tilsirlari #fargona\n\n@ilmchashmalari_lc",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18103029641548119",
+    "link": "https://www.instagram.com/reel/DfztU1wmeMC/",
+    "published_at": "2026-11-16T15:46:15.498961+00:00"
   },
   {
     "id": "2026-11-16-tg-ilm-fakt7-arab",
@@ -1579,8 +1582,11 @@
     "media": "media/mezana-shorts/05.mp4",
     "cover": "media/mezana-shorts/05.jpg",
     "caption": "Alloh nazdida kim aziz?\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "trial": "MANUAL"
+    "status": "done",
+    "trial": "MANUAL",
+    "media_id": "18101961290650094",
+    "link": "https://www.instagram.com/reel/DfzteCHFfis/",
+    "published_at": "2026-11-16T15:47:29.284668+00:00"
   },
   {
     "id": "2026-11-13-tg-mezana-shorts-06",
@@ -1809,7 +1815,10 @@
     "cover": "media/registon-shorts2/17_nega_yiglaymiz.jpg",
     "caption": "💧 Jannatni eslasak nega yiğlaymiz?\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18101697611449641",
+    "link": "https://www.instagram.com/reel/DfztJY5gg58/",
+    "published_at": "2026-11-16T15:44:58.344877+00:00"
   },
   {
     "id": "2026-11-14-tg-registon-10_30_yillik_namoz",
