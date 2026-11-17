@@ -1364,7 +1364,10 @@
     "media": "media/fakt9-shliman1/reel.mp4",
     "cover": "media/fakt9-shliman1/cover.jpg",
     "caption": "📚 Yigirmaga yaqin tilni o'zi o'rgangan odam kim?\n\nNemis savdogari Genrix Shliman yoshligida oddiy xizmatchi bo'lgan. O'zining aytishicha, yangi tilni taxminan olti haftada o'rgangan.\n\nUsuli oddiy: har kuni bir soat shug'ullanish, tarjimasiz ovoz chiqarib o'qish, qisqa insho yozib, tuzatilgan matnni yodlab aytib berish. Demak, til minglab so'zni yodlash bilan emas, har kunlik mashq bilan o'rganiladi.\n\nTilni jiddiy o'rganmoqchi bo'lsangiz, \"Ilm Chashmalari\"da kurslarga yozilish uchun administratorga murojaat qiling 📞\n\n#ilmchashmalari_lc #tilorganish #shliman #ilmodamlari #xorijiytillar #fargona\n\n@ilmchashmalari_lc",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18182020615445384",
+    "link": "https://www.instagram.com/reel/Df2NIO2D9Lr/",
+    "published_at": "2026-11-17T15:02:45.482295+00:00"
   },
   {
     "id": "2026-11-17-tg-ilm-fakt9-shliman1",
@@ -1614,8 +1617,11 @@
     "media": "media/mezana-shorts/06.mp4",
     "cover": "media/mezana-shorts/06.jpg",
     "caption": "Bilolning oyoq tovushi jannatda eshitildi\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "trial": "MANUAL"
+    "status": "done",
+    "trial": "MANUAL",
+    "media_id": "18135702140491318",
+    "link": "https://www.instagram.com/reel/Df2NShrElGX/",
+    "published_at": "2026-11-17T15:04:00.400120+00:00"
   },
   {
     "id": "2026-11-13-tg-mezana-shorts-08",
