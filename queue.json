@@ -2096,7 +2096,10 @@
     ],
     "parse_mode": "HTML",
     "caption": "Tanamizdagi bu öxşaşlik tasodifmi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "126",
+    "link": "bot chatiga albom yuborildi (5 ta rasm)",
+    "published_at": "2026-11-17T17:10:06.912690+00:00"
   },
   {
     "id": "2026-11-17-ig-registon-tasodifmi-carousel",
@@ -2119,6 +2122,9 @@
       "media/registon-tasodifmi/05_45.jpg"
     ],
     "caption": "Tanamizdagi bu öxşaşlik tasodifmi?\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17993489637078556",
+    "link": "https://www.instagram.com/p/Df2b6S4jUPw/",
+    "published_at": "2026-11-17T17:10:57.060858+00:00"
   }
 ]
