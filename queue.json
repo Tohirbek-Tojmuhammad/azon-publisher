@@ -2080,5 +2080,45 @@
     "media_id": "125",
     "link": "bot chatiga yuborildi (18.0 MB)",
     "published_at": "2026-11-17T13:29:05.097347+00:00"
+  },
+  {
+    "id": "2026-11-17-tg-registon-tasodifmi-album",
+    "at": "2026-11-17T20:10:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-tasodifmi/01.jpg",
+      "media/registon-tasodifmi/02.jpg",
+      "media/registon-tasodifmi/03.jpg",
+      "media/registon-tasodifmi/04.jpg",
+      "media/registon-tasodifmi/05.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Tanamizdagi bu öxşaşlik tasodifmi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-ig-registon-tasodifmi-carousel",
+    "at": "2026-11-17T20:10:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-tasodifmi/01.jpg",
+      "media/registon-tasodifmi/02.jpg",
+      "media/registon-tasodifmi/03.jpg",
+      "media/registon-tasodifmi/04.jpg",
+      "media/registon-tasodifmi/05.jpg"
+    ],
+    "media_45": [
+      "media/registon-tasodifmi/01_45.jpg",
+      "media/registon-tasodifmi/02_45.jpg",
+      "media/registon-tasodifmi/03_45.jpg",
+      "media/registon-tasodifmi/04_45.jpg",
+      "media/registon-tasodifmi/05_45.jpg"
+    ],
+    "caption": "Tanamizdagi bu öxşaşlik tasodifmi?\n\n@registon.tv",
+    "status": "pending"
   }
 ]
