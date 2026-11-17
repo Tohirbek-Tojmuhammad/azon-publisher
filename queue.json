@@ -2056,5 +2056,17 @@
     "media_id": "124",
     "link": "bot chatiga yuborildi (20.4 MB)",
     "published_at": "2026-11-17T12:25:42.427751+00:00"
+  },
+  {
+    "id": "2026-11-17-tg-zubayr",
+    "at": "2026-11-17T13:26:06+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/zubayr/reel.mp4",
+    "cover": "media/zubayr/cover.jpg",
+    "parse_mode": "HTML",
+    "caption": "🏆 <b>Yaypan filialining eng yaxshi o'quvchisi — Zubayr Abduxalilov!</b>\n\nZubayr Yaypandagi 1-maktabning 3-sinf o'quvchisi. Ilm Chashmalariga keliboq 8 oy bo'ldi, shu muddatda u mehnatsevarligi va intizomi bilan hammaning e'tiborini tortdi. 🌟\n\nOrzusi osmonday keng: rus tili bo'yicha sertifikat olib, kelajakda uchuvchi bo'lish. ✈️\n\nZubayr, sizga ulkan omad tilaymiz! 👏\n\nFarzandingiz ham shunday natijalarga erishsin desangiz — administratorga murojaat qiling 👇\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n@IlmChashmalari_LC",
+    "status": "pending"
   }
 ]
