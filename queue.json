@@ -2126,5 +2126,88 @@
     "media_id": "17993489637078556",
     "link": "https://www.instagram.com/p/Df2b6S4jUPw/",
     "published_at": "2026-11-17T17:10:57.060858+00:00"
+  },
+  {
+    "id": "2026-11-17-tg-registon-1-dunyo-islom",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-yangi7/registon_p1_1.jpg",
+      "media/registon-yangi7/registon_p1_2.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Dunyo deydi, Islom deydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-tg-registon-2-duo",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-yangi7/registon_p2_1.jpg",
+      "media/registon-yangi7/registon_p2_2.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Duoyingiz javobsiz qolmaydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-tg-registon-3-imkonsiz",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/registon-yangi7/registon_p3.jpg",
+    "parse_mode": "HTML",
+    "caption": "\"Imkonsiz\" deganingiz Allohning bir \"Böl\" amriga boğliq\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-tg-registon-4-tavba",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/registon-yangi7/registon_p4.jpg",
+    "parse_mode": "HTML",
+    "caption": "Qaytişga hali ham keç emas\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-tg-registon-5-zamon",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/registon-yangi7/registon_p5.jpg",
+    "parse_mode": "HTML",
+    "caption": "Musulmon zamonning közi bilan Islomga emas, Islomning közi bilan zamonga qaraydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-tg-registon-6-gazzoliy",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/registon-yangi7/registon_p6.jpg",
+    "parse_mode": "HTML",
+    "caption": "Özingizni tanimoqçi bölsangiz, nima bilan maşğul ekaningizga qarang\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-17-tg-registon-7-taqdir",
+    "at": "2026-11-17T20:13:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/registon-yangi7/registon_p7.jpg",
+    "parse_mode": "HTML",
+    "caption": "Taqdir ğayratga oşiq\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
   }
 ]
