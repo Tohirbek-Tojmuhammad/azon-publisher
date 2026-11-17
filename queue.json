@@ -2230,5 +2230,22 @@
     "media_id": "139",
     "link": "bot chatiga yuborildi",
     "published_at": "2026-11-17T17:13:16.342216+00:00"
+  },
+  {
+    "id": "2026-11-17-tg-registon-dunyo-islom-album",
+    "at": "2026-11-17T21:00:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-dunyo-islom/01.jpg",
+      "media/registon-dunyo-islom/02.jpg",
+      "media/registon-dunyo-islom/03.jpg",
+      "media/registon-dunyo-islom/04.jpg",
+      "media/registon-dunyo-islom/05.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "Dunyo nima deydi, Islom nima deydi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
   }
 ]

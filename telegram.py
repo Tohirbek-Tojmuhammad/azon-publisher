@@ -163,11 +163,13 @@ class Telegram:
         short = caption if len(caption) <= CAPTION_LIMIT else ""
         if path_or_url.startswith("http"):
             msg = _check(requests.post(f"{self.api}/sendPhoto", data={
-                "chat_id": self.chat_id, "photo": path_or_url, "caption": short}, timeout=60))
+                "chat_id": self.chat_id, "photo": path_or_url, "caption": short,
+                **({"parse_mode": self.parse_mode} if self.parse_mode else {})}, timeout=60))
         else:
             with open(path_or_url, "rb") as f:
                 msg = _check(requests.post(f"{self.api}/sendPhoto", data={
-                    "chat_id": self.chat_id, "caption": short},
+                    "chat_id": self.chat_id, "caption": short,
+                    **({"parse_mode": self.parse_mode} if self.parse_mode else {})},
                     files={"photo": f}, timeout=120))
         if caption and not short:
             self.send_text(caption)
