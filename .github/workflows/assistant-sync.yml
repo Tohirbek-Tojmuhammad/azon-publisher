@@ -1,0 +1,29 @@
+name: assistant-sync
+on:
+  push:
+    branches: [main]
+    paths: ["assistant/ops/**"]
+  schedule:
+    # har soatda (band :00 dan qochib)
+    - cron: "7 * * * *"
+  workflow_dispatch: {}
+concurrency:
+  group: assistant-sync
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests
+      - name: Sync with bot
+        env:
+          ASSIST_BOT_TOKEN: ${{ secrets.ASSIST_BOT_TOKEN }}
+        run: |
+          if [ ! -f assistant/state/deploy.json ]; then echo "bot hali joylanmagan"; exit 0; fi
+          python assistant/sync.py
+      - name: Save
+        if: always()
+        run: bash assistant/commit.sh "assistant sync"
