@@ -2256,5 +2256,37 @@
     "media_id": "140",
     "link": "bot chatiga albom yuborildi (5 ta rasm)",
     "published_at": "2026-11-17T17:51:59.873631+00:00"
+  },
+  {
+    "id": "2026-11-18-tg-mezana-hikmat-album",
+    "at": "2026-11-18T16:20:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-hikmat/1.jpg",
+      "media/mezana-hikmat/2.jpg",
+      "media/mezana-hikmat/3.jpg",
+      "media/mezana-hikmat/4.jpg",
+      "media/mezana-hikmat/5.jpg"
+    ],
+    "caption": "Ilm va hikmat durdonalari\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-18-ig-mezana-hikmat-carousel",
+    "at": "2026-11-18T20:00:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-hikmat/1.jpg",
+      "media/mezana-hikmat/2.jpg",
+      "media/mezana-hikmat/3.jpg",
+      "media/mezana-hikmat/4.jpg",
+      "media/mezana-hikmat/5.jpg"
+    ],
+    "caption": "Ilm va hikmat durdonalari\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
