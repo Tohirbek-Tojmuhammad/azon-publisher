@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-18T12:06:02.991897+00:00",
+  "at": "2026-11-18T12:08:46.288784+00:00",
   "steps": [
     {
       "step": "subdomain",
@@ -13,8 +13,22 @@
     },
     {
       "step": "deploy",
-      "ok": false,
-      "info": "                                     Resource          \nenv.KV (790b042666df41d9b0943ebe881d7b94)      KV Namespace      \n\nUploaded tohirbek-yordamchi (1.27 sec)\n\nCloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md\n\n\u001b[31m✘ \u001b[41;31m[\u001b[41;97mERROR\u001b[41;31m]\u001b[0m \u001b[1mA request to the Cloudflare API (/accounts/dc08a97aff675649452ef5ea1c30dc4e/workers/scripts/tohirbek-yordamchi/subdomain) failed.\u001b[0m\n\n  This Worker does not exist on your account. [code: 10007]\n  \n  If you think this is a bug, please open an issue at: \u001b[4mhttps://github.com/cloudflare/workers-sdk/issues/new/choose\u001b[0m\n\n\n🪵  Logs were written to \"/home/runner/.config/.wrangler/logs/wrangler-2026-11-18_12-06-18_314.log\"\n"
+      "ok": true,
+      "info": "https://tohirbek-yordamchi.tbek4041.workers.dev"
+    },
+    {
+      "step": "secret",
+      "ok": true,
+      "info": "\n ⛅️ wrangler 4.86.0 (update available 4.164.0)\n──────────────────────────────────────────────\n🌀 Creating the secret for the Worker \"tohirbek-yordamchi\" \n✨ Success! Uploaded secret BOT_TOKEN\n"
+    },
+    {
+      "step": "setup",
+      "ok": true,
+      "info": "{'webhook': {'ok': True, 'result': True, 'description': 'Webhook was set'}, 'bot': 'eslatmaishlarbot', 'owner': None}"
     }
-  ]
+  ],
+  "url": "https://tohirbek-yordamchi.tbek4041.workers.dev",
+  "bot": "eslatmaishlarbot",
+  "owner_connected": false,
+  "connect_link": "https://t.me/eslatmaishlarbot?start=b927ce20e3e1"
 }
