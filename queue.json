@@ -1420,7 +1420,10 @@
     "media": "media/fakt11-rus-turkiy/reel.mp4",
     "cover": "media/fakt11-rus-turkiy/cover.jpg",
     "caption": "🍉 Ruslar turkiycha gapiradimi?\n\nRuscha \"karandash\" (qalam) turkiy \"qora tosh\" ma'nosidagi so'zlardan kelib chiqqan, deb hisoblanadi. \"Dengi\" turkiy \"tanga\" so'ziga, \"arbuz\" \"qarbuz\"ga, \"kirpich\" (g'isht) ham turkiy tillarga borib taqaladi.\n\nBu so'zlar asosan Oltin O'rda davrida va undan keyingi asrlarda rus tiliga o'tgan, ya'ni so'zlar asrlar davomida odamlar bilan birga sayohat qilgan.\n\nRus tilini o'rgansangiz, bunday yashirin ildizlarni o'zingiz topasiz. \"Ilm Chashmalari\"da rus tili kurslariga yozilish uchun administratorga murojaat qiling 📞\n\n#ilmchashmalari_lc #rustili #turkiysozlar #sozsirlari #tilsirlari #fargona\n\n@ilmchashmalari_lc",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17965857657228609",
+    "link": "https://www.instagram.com/reel/Df4yHI5CeDN/",
+    "published_at": "2026-11-18T15:03:52.722302+00:00"
   },
   {
     "id": "2026-11-18-tg-ilm-fakt11-rus-turkiy",
@@ -1649,8 +1652,11 @@
     "media": "media/mezana-shorts/08.mp4",
     "cover": "media/mezana-shorts/08.jpg",
     "caption": "Oq-qoraga Alloh qaramaydi\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "trial": "MANUAL"
+    "status": "done",
+    "trial": "MANUAL",
+    "media_id": "18000014010019889",
+    "link": "https://www.instagram.com/reel/Df4yNR8AaVl/",
+    "published_at": "2026-11-18T15:05:02.823854+00:00"
   },
   {
     "id": "2026-11-14-tg-registon-18_ikkita_kema",
