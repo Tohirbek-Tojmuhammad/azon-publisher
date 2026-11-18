@@ -1,0 +1,90 @@
+{
+ "upsert": [
+  {
+   "id": "t-20261118-mzkr",
+   "title": "Mezana uchun rasmli karusel postlar tayyorlash",
+   "due": null,
+   "project": "Mezana",
+   "note": "Navbatdagi Mezana postlari bugun tugadi. Uslub: #1c3860 gradient, oq va sariq #ffd325 matn.",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  },
+  {
+   "id": "t-20261118-rgkr",
+   "title": "Registon uchun rasmli karusel postlar tayyorlash",
+   "due": null,
+   "project": "Registon",
+   "note": "1080x1440, STIX Two Text; Ahval uslubida, AI qilinganga o'xshamasin.",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  },
+  {
+   "id": "t-20261118-pulv",
+   "title": "Ilm Chashmalari \"markaz pullari\" reklama videosi: eslatib turish va montaj",
+   "due": null,
+   "project": "Ilm Chashmalari",
+   "note": "O'quvchilarni rag'batlantirish va moliyaviy savodxonlik uchun markaz pullari yo'lga qo'yilgan. Videoni olishlarini eslatib turish, kelganda montaj qilish. Ssenariy va caption qoralamasi tayyor.",
+   "claudeCan": true,
+   "claudeDraft": "Reklama video ssenariysi (30–40 soniya, taxminiy — tafsilotlarni aniqlashtirish kerak):\n\n[0–3s] HOOK (o'quvchi kameraga qog'oz pulni ko'rsatadi): \"Bu pulni men o'zim ishlab topdim!\"\n[3–10s] Darsdan lavhalar: o'quvchi to'g'ri javob beradi, ustoz unga markaz pulini beradi. Ovoz: \"Ilm Chashmalarida faol o'quvchilar maxsus markaz pullari bilan rag'batlantiriladi.\"\n[10–20s] O'quvchilar pullarini sanaydi, yig'adi. Ovoz: \"Darsga vaqtida kelish, uy vazifasi, faollik — har biri uchun pul. Bolalar pulni yig'ishni, rejalashtirishni va to'g'ri sarflashni o'rganadi.\"\n[20–30s] Pullarga sovg'a/narsa almashish lahzasi. Ovoz: \"Bu shunchaki o'yin emas — bu moliyaviy savodxonlikning birinchi darsi.\"\n[30–38s] Logo + aloqa: \"Ilm Chashmalari — bilim va tarbiya bir joyda. 📞 73 240-00-25\"\n\nCaption: Farzandingiz pulni qadrlashni bolalikdan o'rgansin 💡 Ilm Chashmalarida faol o'quvchilar maxsus markaz pullari bilan rag'batlantiriladi: ular yig'adi, rejalashtiradi va o'zi tanlagan narsaga sarflaydi. Bilim + moliyaviy savodxonlik = kelajakka ishonch.\n📞 73 240-00-25 | @IlmChashmalari_LC",
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  },
+  {
+   "id": "t-20261118-rgyt",
+   "title": "Registon YouTube: navbatdagi ko'rsatuvni chiqarish (har 2 kunda 1)",
+   "due": "2026-11-19",
+   "project": "Registon",
+   "note": "Oxirgisi 17-noyabrda chiqdi; keyingilari 21, 23, 25-noyabr...",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  },
+  {
+   "id": "t-20261118-mzyt",
+   "title": "Mezana YouTube: kutib turgan ko'rsatuvni tezroq chiqarish",
+   "due": "2026-11-18",
+   "project": "Mezana",
+   "note": "Ko'rsatuv tayyor, chiqishi kutib turibdi.",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  },
+  {
+   "id": "t-20261118-oyov",
+   "title": "Oyning eng yaxshi o'quvchisi uchun AI video tayyorlash",
+   "due": null,
+   "project": "Ilm Chashmalari",
+   "note": "Yana bir oyning eng yaxshi o'quvchisi bor. Ism, rasm va yutuqlari kerak.",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  },
+  {
+   "id": "t-20261118-flpt",
+   "title": "TRZ va Beshariq filiallari uchun \"darslar davom etyapti\" postlari",
+   "due": null,
+   "project": "Ilm Chashmalari",
+   "note": "Har bir filial uchun alohida post; u yerda o'quvchi kam. Ikkala post matni tayyor.",
+   "claudeCan": true,
+   "claudeDraft": "1) TRZ:\n\n📚 Yangi Marg'ilon (TRZ) filialimizda darslar davom etmoqda!\n\nFarzandingiz bilimini mustahkamlash uchun hali kech emas. Tajribali ustozlar, qulay sharoit va har bir o'quvchiga alohida e'tibor — hammasi uyingizga yaqin joyda.\n\n✅ Guruhlarda bo'sh o'rinlar bor\n📍 Ilm Chashmalari, Yangi Marg'ilon (TRZ) filiali\n📞 73 240-00-25\n✉️ @ilmchashmalari_admin\n\nBugun yoziling — ertaga darsga keling!\n\n———\n\n2) BESHARIQ:\n\n📚 Beshariq filialimizda darslar davom etmoqda!\n\nIlm Chashmalari endi Beshariqda ham. Farzandingiz uchun quyidagi yo'nalishlarda guruhlar ochiq:\n🔹 Arab tili\n🔹 Ingliz tili\n🔹 Rus tili (shu jumladan \"Pochemuchka\")\n🔹 Matematika\n🔹 Maktabga tayyorlov\n🔹 Mental arifmetika\n\n✅ Guruhlarda bo'sh o'rinlar bor\n📍 Beshariq tumani, Hamid Olimjon MFY, Yoqub Abdullayev ko'chasi (Dehqon bozori yonida)\n📞 73 240-00-25\n✉️ @ilmchashmalari_admin\n\nJoylar cheklangan — hoziroq yoziling!",
+   "from": "Tohirbek (o'zi)",
+   "status": "pending"
+  }
+ ],
+ "inbox_done": [
+  "1157950632-5"
+ ],
+ "send": [
+  {
+   "text": "<b>7 ta yangi vazifa qo'shildi</b> ✅\n\n• Mezana va Registon uchun karusel postlar\n• Mezana YouTube ko'rsatuvi — bugun chiqarish\n• Registon YouTube — navbatdagisi ertaga (19-noyabr)\n• Markaz pullari videosi — eslatib turaman, kelganda montaj\n• Oyning eng yaxshi o'quvchisi uchun AI video\n• TRZ hamda Beshariq filiallari postlari\n\n✍️ Tayyorlab qo'ydim: ikkala filial uchun post matni, markaz pullari videosi uchun ssenariy bilan caption.\n\n<b>Savollar:</b>\n1. Eng yaxshi o'quvchining ismi, rasmi va yutug'ini yuborasizmi?\n2. Markaz pullarining nomi bormi, ular nima evaziga beriladi va nimaga sarflanadi? Ssenariyni shunga moslayman.",
+   "app_button": true
+  }
+ ]
+}
