@@ -54,8 +54,12 @@ def main():
 
     env = {**os.environ, "CLOUDFLARE_API_TOKEN": os.environ["CLOUDFLARE_API_TOKEN"].strip(), "CLOUDFLARE_ACCOUNT_ID": ACC}
     # 3) deploy
-    p = subprocess.run(["npx", "-y", "wrangler@4", "deploy"], cwd=W, env=env, capture_output=True, text=True)
-    log = p.stdout + p.stderr
+    for attempt in range(4):  # birinchi yuklashdan keyin Cloudflare bir oz kechikadi
+        p = subprocess.run(["npx", "-y", "wrangler@4", "deploy"], cwd=W, env=env, capture_output=True, text=True)
+        log = p.stdout + p.stderr
+        if p.returncode == 0:
+            break
+        time.sleep(20)
     m = re.search(r"https://[a-z0-9.-]+\.workers\.dev", log)
     url = m.group(0) if m else f"https://tohirbek-yordamchi.{sub}.workers.dev"
     step("deploy", p.returncode == 0, url if p.returncode == 0 else log[-800:])
