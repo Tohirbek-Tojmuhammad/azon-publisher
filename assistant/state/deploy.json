@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-18T12:01:02.411768+00:00",
+  "steps": [
+    {
+      "step": "subdomain",
+      "ok": false,
+      "info": "{'result': None, 'success': False, 'errors': [{'code': 7003, 'message': 'Could not route to /client/v4/accounts/workers/subdomain, perhaps your object identifier is invalid?'}], 'messages': []}"
+    }
+  ]
+}
