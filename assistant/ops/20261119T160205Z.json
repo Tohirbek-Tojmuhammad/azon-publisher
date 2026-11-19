@@ -1,0 +1,18 @@
+{
+ "upsert": [
+  {
+   "status": "pending",
+   "createdAt": "2026-11-18T12:15:32.201Z",
+   "id": "runway-ilm_chashmalari-2026-11-20",
+   "title": "Ilm Chashmalari uchun yangi reelslar tayyorlash (15-faktdan)",
+   "due": "2026-11-20",
+   "project": "Ilm Chashmalari",
+   "from": "Claude",
+   "note": "Navbatdagi oxirgi reels 20-noyabr 13:00 (Toshkent). 19-noyabr: Tohirbek 15–18-faktlarni boshlashni buyurdi. Ovoz matnlari va captionlar tayyor; ElevenLabs ovozi va ChatGPT rasmlari uchun kompyuter ulanishi kerak.",
+   "claudeCan": true,
+   "claudeDraft": "15. Olim va kemachi (Rumiy, Masnaviy) — Markaz qadriyati\n16. Inglizlar nega yozganini o'qimaydi? (knife, knight, Kakston 1476) — Ingliz tili\n17. Asalari matematikani biladimi? (Papp, Tomas Xeyls 1999) — Matematika\n18. Farg'ona shahrining birinchi nomi: Yangi Marg'ilon (1876) → Skobelev (1907) → Farg'ona (1924) — Yangi Marg'ilon filiali\n\nTo'liq ovoz matnlari va captionlar Claude suhbatida."
+  }
+ ],
+ "inbox_done": [],
+ "send": []
+}
