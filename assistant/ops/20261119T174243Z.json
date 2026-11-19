@@ -1,0 +1,24 @@
+{
+ "upsert": [
+  {
+   "status": "done",
+   "id": "t-20261119-xtmk",
+   "title": "Xattotlik (kalligrafiya) masterklassi uchun AI video post",
+   "due": "2026-11-23",
+   "from": "Telegramdan (ism ko'rsatilmagan)",
+   "project": "Ilm Chashmalari",
+   "note": "Masterklass 25-noyabr, 15:00. Urg'u: uy bekalari uchun hunar, uyda o'tirib daromad; misol: o'rgangan qiz bitta asarini 60$ dan sotadi. Joyi: Marg'ilon filiali. Bepul. Ro'yxatdan o'tish administratorga yozish orqali. Ssenariy va caption qoralamasi tayyor. 19-noyabr: rasmli post(lar) tayyorlanib Telegram bot chatiga yuborildi.",
+   "claudeCan": true,
+   "claudeDraft": "AI video ssenariysi (25–30 soniya):\n\n[0–3s] HOOK (qo'lda qalam bilan chiroyli arabcha harf chizilayotgan yaqin kadr): \"Bitta chizgan rasmingiz 60 dollar tursa-chi?\"\n[3–9s] Uy sharoitida stol, choy, qog'oz va siyoh; ayol xotirjam yozmoqda. Ovoz: \"Xattotlik — uydan chiqmasdan o'rganib, daromad qilsa bo'ladigan go'zal hunar.\"\n[9–16s] Tayyor kalligrafiya asarlari ramkada devorda, xaridorga topshirilmoqda. Ovoz: \"Biz bilgan bir qiz shu hunarni o'rganib, har bir asarini 60 dollardan sotyapti.\"\n[16–24s] Masterklass zali, ustoz ko'rsatmoqda, ishtirokchilar mashq qilmoqda. Ovoz: \"25-noyabr, soat 15:00 da Ilm Chashmalarining Marg'ilon filialida xattotlik bo'yicha bepul masterklass bo'lib o'tadi.\"\n[24–30s] Matn ekranda: \"25-noyabr | 15:00 | Marg'ilon filiali | Bepul\" + logo, 📞 73 240-00-25. Ovoz: \"Administratorga yozing va joyingizni band qiling!\"\n\nCaption:\nQo'lingizdagi qalam daromad manbaiga aylanishi mumkin ✍️\n\nXattotlik (kalligrafiya) — uy bekalari uchun ajoyib hunar: uyda o'tirib o'rganasiz, chiroyli asarlar yaratasiz, ularni sotib daromad qilasiz. Shu hunarni o'rgangan bir qiz bugun har bir asarini 60$ dan sotmoqda.\n\n🗓 25-noyabr, soat 15:00\n📍 Ilm Chashmalari, Marg'ilon filiali\n🎨 Xattotlik bo'yicha masterklass\n🆓 Ishtirok bepul\n\nRo'yxatdan o'tish uchun administratorga yozing, joylar soni cheklangan!\n📞 73 240-00-25 | ✉️ @ilmchashmalari_admin"
+  }
+ ],
+ "inbox_done": [
+  "1157950632-10"
+ ],
+ "send": [
+  {
+   "text": "Rahmat, Tohirbek aka! Masterklass ma'lumotlarini qo'shdim: <b>Marg'ilon filiali, bepul</b>, ro'yxatdan o'tish administrator orqali. Ssenariy bilan caption ham shunga moslab yangilandi, ilovada ko'rasiz.",
+   "app_button": true
+  }
+ ]
+}
