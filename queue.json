@@ -2378,5 +2378,59 @@
     "media_id": "156",
     "link": "bot chatiga albom yuborildi (4 ta rasm)",
     "published_at": "2026-11-19T16:20:32.379721+00:00"
+  },
+  {
+    "id": "2026-11-19-tg-mezana-p1-ibn-muborak",
+    "at": "2026-11-19T19:45:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/mezana-1119/p1.jpg",
+    "caption": "Faqat o‘qishning o‘zi bilan ilm hosil qilaman desang, adashasan\n\nAbdulloh ibn Muborak rohimahulloh aytadilar:\n\"Ilmning avvali – niyat,\nkeyin – tinglash,\nundan keyin – tushunish,\nundan keyin – yod olish,\nundan so‘ng – amal qilish,\nnihoyat, eng so‘ngida – ilmni yoyishdir\".\n\n\"Jome’ bayonil-ilm va fazlihi\", 1/118\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-19-tg-mezana-p2-uyqu",
+    "at": "2026-11-19T19:46:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-1119/p2_1.jpg",
+      "media/mezana-1119/p2_2.jpg",
+      "media/mezana-1119/p2_3.jpg",
+      "media/mezana-1119/p2_4.jpg",
+      "media/mezana-1119/p2_5.jpg",
+      "media/mezana-1119/p2_6.jpg"
+    ],
+    "caption": "Kuching yetguncha uyquni ozaytir!\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-19-tg-mezana-p3-yoshlik",
+    "at": "2026-11-19T19:47:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-1119/p3_1.jpg",
+      "media/mezana-1119/p3_2.jpg",
+      "media/mezana-1119/p3_3.jpg",
+      "media/mezana-1119/p3_4.jpg",
+      "media/mezana-1119/p3_5.jpg",
+      "media/mezana-1119/p3_6.jpg"
+    ],
+    "caption": "Yigitlik chog‘i – yengdagi vaqtincha turgan narsa\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-19-tg-mezana-p4-sabr",
+    "at": "2026-11-19T19:48:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/mezana-1119/p4.jpg",
+    "caption": "Tolibi ilm uchun sabr nima degani?\n\nMunoviy rohimahulloh aytadi:\n\"Sabr – hissiy va aqliy og‘irlik va alamlarga chidashdir\".\n\nRog‘ib rohimahulloh aytadi:\n\"Sabr – nafsni aql va shariat taqozo qilganidek tutib turish yoki ikkisi taqozo qilgan narsadan tutib turishdir\".\n\nSabr – Qur’on va sunnat ahkomlarida sobit turishdir.\nSabr – balo yetganda sobit turishdir.\nSabr – iztirob paytida sobit turishdir.\n\n@mezanauz",
+    "status": "pending"
   }
 ]
