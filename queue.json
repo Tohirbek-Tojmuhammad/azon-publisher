@@ -2387,7 +2387,10 @@
     "type": "image",
     "media": "media/mezana-1119/p1.jpg",
     "caption": "Faqat o‘qishning o‘zi bilan ilm hosil qilaman desang, adashasan\n\nAbdulloh ibn Muborak rohimahulloh aytadilar:\n\"Ilmning avvali – niyat,\nkeyin – tinglash,\nundan keyin – tushunish,\nundan keyin – yod olish,\nundan so‘ng – amal qilish,\nnihoyat, eng so‘ngida – ilmni yoyishdir\".\n\n\"Jome’ bayonil-ilm va fazlihi\", 1/118\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "160",
+    "link": "bot chatiga yuborildi",
+    "published_at": "2026-11-19T16:46:41.919868+00:00"
   },
   {
     "id": "2026-11-19-tg-mezana-p2-uyqu",
@@ -2404,7 +2407,10 @@
       "media/mezana-1119/p2_6.jpg"
     ],
     "caption": "Kuching yetguncha uyquni ozaytir!\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "161",
+    "link": "bot chatiga albom yuborildi (6 ta rasm)",
+    "published_at": "2026-11-19T16:46:43.688899+00:00"
   },
   {
     "id": "2026-11-19-tg-mezana-p3-yoshlik",
@@ -2421,7 +2427,10 @@
       "media/mezana-1119/p3_6.jpg"
     ],
     "caption": "Yigitlik chog‘i – yengdagi vaqtincha turgan narsa\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "167",
+    "link": "bot chatiga albom yuborildi (6 ta rasm)",
+    "published_at": "2026-11-19T16:47:06.679917+00:00"
   },
   {
     "id": "2026-11-19-tg-mezana-p4-sabr",
@@ -2431,6 +2440,9 @@
     "type": "image",
     "media": "media/mezana-1119/p4.jpg",
     "caption": "Tolibi ilm uchun sabr nima degani?\n\nMunoviy rohimahulloh aytadi:\n\"Sabr – hissiy va aqliy og‘irlik va alamlarga chidashdir\".\n\nRog‘ib rohimahulloh aytadi:\n\"Sabr – nafsni aql va shariat taqozo qilganidek tutib turish yoki ikkisi taqozo qilgan narsadan tutib turishdir\".\n\nSabr – Qur’on va sunnat ahkomlarida sobit turishdir.\nSabr – balo yetganda sobit turishdir.\nSabr – iztirob paytida sobit turishdir.\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "173",
+    "link": "bot chatiga yuborildi",
+    "published_at": "2026-11-19T16:48:06.355896+00:00"
   }
 ]
