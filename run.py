@@ -85,6 +85,9 @@ def publish_instagram(item, acc):
             return ig.publish_image_story(media if media.startswith("http") else os.path.join(ROOT, media))
         return ig.publish_video_story(safe_video(os.path.join(ROOT, media)))
     if kind == "image":
+        if not media.startswith("http"):  # repodagi fayl -> vaqtinchalik ochiq URL
+            from instagram import host_public
+            media = host_public(os.path.join(ROOT, media))
         return ig.publish_image(media, caption)
     if kind == "carousel":
         paths = [m if m.startswith("http") else os.path.join(ROOT, m) for m in media]
