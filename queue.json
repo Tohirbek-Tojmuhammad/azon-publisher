@@ -2334,5 +2334,40 @@
     "media_id": "150",
     "link": "bot chatiga albom yuborildi (4 ta rasm)",
     "published_at": "2026-11-19T13:42:23.123039+00:00"
+  },
+  {
+    "id": "2026-11-19-tg-ic-trz",
+    "at": "2026-11-19T19:15:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/ic-filiallar/trz.jpg",
+    "caption": "📚 TRZ filialimizda darslar davom etmoqda!\n\nFarzandingiz bilimini mustahkamlash uchun hali kech emas. Tajribali ustozlar, qulay sharoit hamda har bir o'quvchiga alohida e'tibor — barchasi uyingizga yaqin joyda.\n\nGuruhlarda bo'sh o'rinlar bor. Ro'yxatdan o'tish uchun administratorga murojaat qiling ✅\n\n📍 Yangi Marg'ilon (TRZ) filiali\n📞 73 240-00-25\n✉️ @ilmchashmalari_admin",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-19-tg-ic-beshariq",
+    "at": "2026-11-19T19:15:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "image",
+    "media": "media/ic-filiallar/beshariq.jpg",
+    "caption": "📚 Beshariqda guruhlar ochiq!\n\n\"Ilm Chashmalari\" Beshariq filialida darslar davom etmoqda. Farzandingiz uchun arab, ingliz, rus tillari, matematika, maktabga tayyorlov va mental arifmetika guruhlari bor.\n\nEndi sifatli ta'lim uchun uzoq shaharlarga qatnash shart emas: tajribali ustozlar uyingiz yonida. Joylar cheklangan, ro'yxatdan o'tish uchun administratorga murojaat qiling ✅\n\n📍 Beshariq tumani, Hamid Olimjon MFY, Yoqub Abdullayev ko'chasi (Dehqon bozori yonida)\n📞 73 240-00-25\n✉️ @ilmchashmalari_admin",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-19-tg-ic-xattotlik-album",
+    "at": "2026-11-19T19:15:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/ic-xattotlik/01.jpg",
+      "media/ic-xattotlik/02.jpg",
+      "media/ic-xattotlik/03.jpg",
+      "media/ic-xattotlik/04.jpg"
+    ],
+    "caption": "✍️ Qo'lingizdagi qalam daromad manbaiga aylanishi mumkin\n\nXattotlik — uy bekalari uchun ajoyib hunar. Uyda o'tirib o'rganasiz, chiroyli asarlar yaratasiz, keyin ularni sotib daromad qilasiz. Shu hunarni o'rgangan bir qiz bugun har bir asarini 60$ dan sotmoqda.\n\nSiz ham shu go'zal san'atni o'rganishni istasangiz, 25-noyabrdagi masterklassimizga taklif qilamiz. Joylar soni cheklangan, ro'yxatdan o'tish uchun administratorga murojaat qiling 🎨\n\n🗓 25-noyabr, soat 15:00\n📍 \"Ilm Chashmalari\" o'quv markazi\n📞 73 240-00-25 | ✉️ @ilmchashmalari_admin",
+    "status": "pending"
   }
 ]
