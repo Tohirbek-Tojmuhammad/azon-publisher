@@ -14,7 +14,7 @@
   "updatedBy": "app"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-18T12:15:32.201Z",
   "id": "runway-ilm_chashmalari-2026-11-20",
   "title": "Ilm Chashmalari uchun yangi reelslar tayyorlash (15-faktdan)",
@@ -24,7 +24,9 @@
   "note": "Navbatdagi oxirgi reels 20-noyabr 13:00 (Toshkent). 19-noyabr: Tohirbek 15–18-faktlarni boshlashni buyurdi. Ovoz matnlari va captionlar tayyor; ElevenLabs ovozi va ChatGPT rasmlari uchun kompyuter ulanishi kerak.",
   "claudeCan": true,
   "claudeDraft": "15. Olim va kemachi (Rumiy, Masnaviy) — Markaz qadriyati\n16. Inglizlar nega yozganini o'qimaydi? (knife, knight, Kakston 1476) — Ingliz tili\n17. Asalari matematikani biladimi? (Papp, Tomas Xeyls 1999) — Matematika\n18. Farg'ona shahrining birinchi nomi: Yangi Marg'ilon (1876) → Skobelev (1907) → Farg'ona (1924) — Yangi Marg'ilon filiali\n\nTo'liq ovoz matnlari va captionlar Claude suhbatida.",
-  "updatedAt": "2026-11-19T16:02:25.487Z"
+  "updatedAt": "2026-11-19T17:56:59.551Z",
+  "doneAt": "2026-11-19T17:56:59.508Z",
+  "updatedBy": "app"
  },
  {
   "status": "pending",
@@ -38,7 +40,7 @@
   "claudeCan": false
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-18T17:44:03.732Z",
   "id": "t-20261118-mzkr",
   "title": "Mezana uchun rasmli karusel postlar tayyorlash",
@@ -47,7 +49,10 @@
   "note": "Navbatdagi Mezana postlari bugun tugadi. Uslub: #1c3860 gradient, oq va sariq #ffd325 matn.",
   "claudeCan": false,
   "claudeDraft": null,
-  "from": "Tohirbek (o'zi)"
+  "from": "Tohirbek (o'zi)",
+  "doneAt": "2026-11-19T17:57:04.487Z",
+  "updatedAt": "2026-11-19T17:57:04.532Z",
+  "updatedBy": "app"
  },
  {
   "status": "pending",
@@ -74,7 +79,7 @@
   "from": "Tohirbek (o'zi)"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-18T17:44:03.732Z",
   "id": "t-20261118-rgyt",
   "title": "Registon YouTube: navbatdagi ko'rsatuvni chiqarish (har 2 kunda 1)",
@@ -83,7 +88,10 @@
   "note": "Oxirgisi 17-noyabrda chiqdi; keyingilari 21, 23, 25-noyabr...",
   "claudeCan": false,
   "claudeDraft": null,
-  "from": "Tohirbek (o'zi)"
+  "from": "Tohirbek (o'zi)",
+  "doneAt": "2026-11-19T17:56:54.764Z",
+  "updatedAt": "2026-11-19T17:56:54.805Z",
+  "updatedBy": "app"
  },
  {
   "status": "done",
