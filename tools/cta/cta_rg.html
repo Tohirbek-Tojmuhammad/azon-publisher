@@ -1,0 +1,30 @@
+<html><head><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;font-family:Inter,sans-serif;color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center}
+:root{--ink:#f4ead2;--acc:#d6a751;--soft:rgba(244,234,210,.08);--gold:#d6a751;--sub:#b9b09a}
+body{background:repeating-linear-gradient(135deg,#0f2a31 0 46px,#13323a 46px 92px)}
+.logo{width:400px;margin:0 auto;display:block}
+.wrap{text-align:center;animation:fade .5s ease-out both}
+.t{font-size:84px;font-weight:800;letter-spacing:-1.5px;margin-top:70px;animation:up .6s .1s cubic-bezier(.2,.8,.2,1) both}
+.s{font-size:34px;font-weight:600;color:var(--sub);margin-top:18px;animation:up .6s .2s cubic-bezier(.2,.8,.2,1) both}
+.row{display:flex;gap:56px;justify-content:center;margin-top:110px}
+.it{display:flex;flex-direction:column;align-items:center;gap:26px;animation:pop .55s var(--d) cubic-bezier(.3,1.6,.5,1) both}
+.c{width:230px;height:230px;border-radius:50%;background:var(--soft);border:3px solid var(--acc);display:grid;place-items:center}
+.i{width:110px;height:110px;fill:none;stroke:var(--acc);stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.it:first-child .i{animation:fill .35s 1.7s both,beat .5s 1.7s ease-out both}
+.l{font-size:42px;font-weight:700}
+.h{margin-top:120px;font-size:36px;font-weight:700;color:var(--gold);letter-spacing:1px;animation:up .6s 1.5s both}
+.line{width:0;height:5px;border-radius:3px;background:var(--acc);margin:22px auto 0;animation:grow .7s 1.6s ease-out both}
+@keyframes fade{from{opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(40px)}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+@keyframes fill{to{fill:var(--acc)}}
+@keyframes beat{40%{transform:scale(1.25)}}
+@keyframes grow{to{width:220px}}
+</style><script src=cta_common.js></script></head><body><div class=wrap><img class=logo src=rglogo.png>
+<div class=t>Video foydali böldimi?</div><div class=s>Dinimizni birgalikda örganamiz</div>
+<div class=row><div class=it style="--d:0.45s"><div class=c>
+<svg viewBox="0 0 24 24" class=i><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg></div><div class=l>Layk bosing</div></div><div class=it style="--d:0.77s"><div class=c>
+<svg viewBox="0 0 24 24" class=i><path d="M4.5 18.5l1.2-3.6A7.5 7.5 0 1 1 9 18.3z"/><circle cx="8.5" cy="11.5" r=".6"/><circle cx="12" cy="11.5" r=".6"/><circle cx="15.5" cy="11.5" r=".6"/></svg></div><div class=l>Izoh yozing</div></div><div class=it style="--d:1.09s"><div class=c>
+<svg viewBox="0 0 24 24" class=i><path d="M20.5 3.5L3.5 10.2l6.6 2.6M20.5 3.5l-6.7 17-3.7-7.7M20.5 3.5L10.1 12.8"/></svg></div><div class=l>Ulaşing</div></div></div>
+<div class=h>@registon.tv</div><div class=line></div></div></body></html>
