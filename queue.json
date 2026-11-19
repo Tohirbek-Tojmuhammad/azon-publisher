@@ -2602,5 +2602,49 @@
   "media_id": "177",
   "link": "bot chatiga yuborildi (8.6 MB)",
   "published_at": "2026-11-19T17:58:02.740982+00:00"
+ },
+ {
+  "id": "2026-11-19-tg-edit-ilm-fakt15-olim-kemachi",
+  "at": "2026-11-19T18:08:48+00:00",
+  "platform": "telegram",
+  "account": "tohirbek",
+  "type": "edit",
+  "message_id": "174",
+  "parse_mode": "HTML",
+  "caption": "<b>Bilimning qaysi turi haqiqiy bilim?</b> 🤔\n\nMag'rur olim kemachidan so'rabdi: \"Nahv ilmini o'qiganmisan?\" Kemachi \"yo'q\" debdi. Olim kulib: \"Unda umringning yarmi zoe ketibdi\". Dengizda bo'ron qo'pganda esa kemachi so'radi: \"Suzishni bilasizmi?\" 🌊\n\nRumiyning \"Masnaviy\"sidagi bu masal bilimni amal uchun o'rganishga chorlaydi.\n\nIlm Chashmalarida bilim amaliyot bilan birga o'rgatiladi.\n\n💬 Siz qanday o'ylaysiz? Izohda yozing.\n\n📩 Batafsil ma'lumot uchun administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-19-tg-edit-ilm-fakt16-knife",
+  "at": "2026-11-19T18:08:48+00:00",
+  "platform": "telegram",
+  "account": "tohirbek",
+  "type": "edit",
+  "message_id": "175",
+  "parse_mode": "HTML",
+  "caption": "<b>Inglizlar \"knife\" so'zidagi \"k\" harfini nega o'qimaydi?</b> 🤔\n\nBesh yuz yil oldin bu harf aniq eshitilgan. \"Knight\" so'zi o'rta asrlarda \"k-nixt\" deb aytilgan. Bosmaxona yozuvni qotirib qo'ydi, talaffuz esa o'zgarishda davom etdi.\n\nShuning uchun inglizcha so'zning yozilishi uning tarixini saqlaydi.\n\n💬 Siz qaysi so'zda harf o'qilmasligiga hayron bo'lgansiz? Izohda yozing.\n\n📩 Ingliz tili kurslariga yozilish uchun administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-19-tg-edit-ilm-fakt17-asalari",
+  "at": "2026-11-19T18:08:48+00:00",
+  "platform": "telegram",
+  "account": "tohirbek",
+  "type": "edit",
+  "message_id": "176",
+  "parse_mode": "HTML",
+  "caption": "<b>Asalari uyasidagi kataklar nega aynan olti burchakli?</b> 🐝\n\nOltiburchak bir xil maydonni eng qisqa devor bilan o'rab oladi. Asalari uchun bu mumni tejash, asalni ko'proq saqlash degani. Papp buni ikki ming yil oldin sezgan, qat'iy isbotni esa 1999-yilda Tomas Xeyls bergan.\n\n💬 Tabiatda yana qayerda matematikani ko'rgansiz? Izohda yozing.\n\n📩 Matematika darslariga yozilish uchun administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+  "status": "pending"
+ },
+ {
+  "id": "2026-11-19-tg-edit-ilm-fakt18-fargona-nomi",
+  "at": "2026-11-19T18:08:48+00:00",
+  "platform": "telegram",
+  "account": "tohirbek",
+  "type": "edit",
+  "message_id": "177",
+  "parse_mode": "HTML",
+  "caption": "<b>Farg'ona shahri dastlab qanday nom bilan atalgan?</b> 🏛\n\n1876-yilda Marg'ilon yaqinida yangi shahar barpo etilib, unga \"Yangi Marg'ilon\" deb nom berildi. 1907-yilda u \"Skobelev\" bo'ldi, 1924-yilda esa bugungi \"Farg'ona\" nomini oldi.\n\n💬 Yashaydigan shahringiz nomi tarixini bilasizmi? Izohda yozing.\n\n📩 Yangi Marg'ilon filialida darslarga yozilish uchun administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+  "status": "pending"
  }
 ]
