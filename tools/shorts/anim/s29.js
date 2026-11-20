@@ -49,7 +49,7 @@ const SCENES = [
      arrowFly(t, 66.9, 320, 1090, 640, 1120) + arrowFly(t, 69.5, 320, 1090, 800, 1110) + arrowFly(t, 72.1, 320, 1090, 700, 1120) + arrowFly(t, 76.0, 320, 1090, 760, 1110) +
      pop(t, 61.6, label('SALAMA ORTIDAN QUVDI', 0, 0, 42, C.teal, C.cream), 480, 180) +
      (t > 66.7 ? pop(t, 66.8, label('DARAXT ORTIDAN ÖQ OTDI', 0, 0, 38, C.cream, C.ink), 480, 300) : '') +
-     (t > 74.3 ? pop(t, 74.4, label('YORDAM KELGUNÇA USHLAB TURDI', 0, 0, 32, C.gold, C.ink), 480, 420) : '') +
+     (t > 74.3 ? pop(t, 74.4, label('YORDAM KELGUNÇA UŞLAB TURDI', 0, 0, 32, C.gold, C.ink), 480, 420) : '') +
      (t > 80.0 ? pop(t, 80.1, label('TUYALARNI TAŞLAB QOÇDILAR', 0, 0, 36, C.red, C.cream), 480, 540) : '');
  } },
  { a: 90.0, b: 95.5, d: (t, l) => darkBg('#2f4a52', '#173037') + runner(480, 1180, 1.1, t * .3) +
