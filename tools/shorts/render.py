@@ -78,12 +78,15 @@ def build_ass(sh):
 
 for sh in SHORTS:
     if only and sh["id"] not in only: continue
+    if os.environ.get("JOIN"):  # pre-joined 810x1080 track (join_parts.py) -> 1 input, low memory
+        j = f"{os.environ.get('SEG', '/tmp/rtv_seg_yt')}/{sh['id'][:2]}_joined.mov"
+        sh = dict(sh, segs=[j], seg_times=[(sh["seg_times"][0][0], sh["seg_times"][0][0] + sum(b - a for a, b in sh["seg_times"]))], cx=[0])
     ass, total = build_ass(sh)
     work = f"{OUTDIR}/_tmp_{sh['id']}"; os.makedirs(work, exist_ok=True)
     open(f"{work}/cap.ass", "w").write(ass)
     subprocess.run(["python3", os.path.join(os.path.dirname(__file__), "make_title.py"), f"{work}/title.png", uz(sh.get("small", SMALL)), uz(sh["title"]), "1060"], check=True)
     n = len(sh["segs"])
-    args = ["ffmpeg", "-v", "error", "-y", "-loop", "1", "-framerate", "30", "-i", f"{ASSET}/bg.png"]
+    args = ["ffmpeg", "-v", "error", "-y", "-threads", "2", "-loop", "1", "-framerate", "30", "-i", f"{ASSET}/bg.png"]
     for s in sh["segs"]:
         args += ["-i", s if s.startswith("/") else f"{SEGDIR}/seg_{s}.mp4"]
     args += ["-loop", "1", "-framerate", "30", "-i", f"{ASSET}/frame.png",
