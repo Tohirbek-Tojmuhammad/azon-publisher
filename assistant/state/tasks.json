@@ -29,7 +29,7 @@
   "updatedBy": "app"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-18T12:15:32.201Z",
   "id": "runway-registon-2026-11-20",
   "title": "Registon uchun yangi reelslar tayyorlash",
@@ -37,7 +37,10 @@
   "project": "Registon",
   "from": "Claude",
   "note": "Navbatdagi oxirgi reels 20-noyabr 19:00 (Toshkent) da chiqadi.",
-  "claudeCan": false
+  "claudeCan": false,
+  "doneAt": "2026-11-20T19:49:59.157Z",
+  "updatedAt": "2026-11-20T19:49:59.271Z",
+  "updatedBy": "app"
  },
  {
   "status": "done",
