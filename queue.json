@@ -2664,5 +2664,28 @@
     "media_id": "177",
     "link": "izoh yangilandi",
     "published_at": "2026-11-19T18:09:14.428538+00:00"
+  },
+  {
+    "id": "2026-11-20-ilm-xattotlik-reel",
+    "at": "2026-11-20T18:00:00+05:00",
+    "platform": "instagram",
+    "account": "ilm_chashmalari",
+    "type": "reel",
+    "media": "media/ic-xattotlik-reel/reel.mp4",
+    "cover": "media/ic-xattotlik-reel/cover.jpg",
+    "caption": "🎨 Qalam daromad manbaiga aylanishi mumkinligini bilarmidingiz?\n\nXattotlik — uyda o'tirib o'rganasiz, chiroyli asarlar esa uy bezagiga aylanadi. Boshlash uchun qalam, bo'yoq va xohishning o'zi yetarli.\n\nBir qiz shu hunarni o'rgangan va bitta asarini 60 dollardan sotmoqda. Siz ham go'zal san'atni o'rganmoqchimisiz?\n\n📅 25-noyabr, soat 15:00\n📍 Yaypan filiali\n\nJoylar soni cheklangan, administratorga murojaat qiling 📞 73 240-00-25",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-20-tg-ilm-xattotlik-reel",
+    "at": "2026-11-20T09:39:56+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/ic-xattotlik-reel/reel.mp4",
+    "cover": "media/ic-xattotlik-reel/cover.jpg",
+    "parse_mode": "HTML",
+    "caption": "🎨 <b>Qalam daromad manbaiga aylanishi mumkinligini bilarmidingiz?</b>\n\nXattotlik — uyda o'tirib o'rganasiz, chiroyli asarlar esa uy bezagiga aylanadi. Boshlash uchun qalam, bo'yoq va xohishning o'zi yetarli.\n\nBir qiz shu hunarni o'rgangan va bitta asarini 60 dollardan sotmoqda. Siz ham go'zal san'atni o'rganmoqchimisiz?\n\n📅 25-noyabr, soat 15:00\n📍 Yaypan filiali\n\nJoylar soni cheklangan, administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+    "status": "pending"
   }
 ]
