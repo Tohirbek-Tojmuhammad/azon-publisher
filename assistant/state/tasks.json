@@ -148,5 +148,29 @@
   "claudeCan": true,
   "claudeDraft": "AI video ssenariysi (25–30 soniya):\n\n[0–3s] HOOK (qo'lda qalam bilan chiroyli arabcha harf chizilayotgan yaqin kadr): \"Bitta chizgan rasmingiz 60 dollar tursa-chi?\"\n[3–9s] Uy sharoitida stol, choy, qog'oz va siyoh; ayol xotirjam yozmoqda. Ovoz: \"Xattotlik — uydan chiqmasdan o'rganib, daromad qilsa bo'ladigan go'zal hunar.\"\n[9–16s] Tayyor kalligrafiya asarlari ramkada devorda, xaridorga topshirilmoqda. Ovoz: \"Biz bilgan bir qiz shu hunarni o'rganib, har bir asarini 60 dollardan sotyapti.\"\n[16–24s] Masterklass zali, ustoz ko'rsatmoqda, ishtirokchilar mashq qilmoqda. Ovoz: \"25-noyabr, soat 15:00 da Ilm Chashmalarining Marg'ilon filialida xattotlik bo'yicha bepul masterklass bo'lib o'tadi.\"\n[24–30s] Matn ekranda: \"25-noyabr | 15:00 | Marg'ilon filiali | Bepul\" + logo, 📞 73 240-00-25. Ovoz: \"Administratorga yozing va joyingizni band qiling!\"\n\nCaption:\nQo'lingizdagi qalam daromad manbaiga aylanishi mumkin ✍️\n\nXattotlik (kalligrafiya) — uy bekalari uchun ajoyib hunar: uyda o'tirib o'rganasiz, chiroyli asarlar yaratasiz, ularni sotib daromad qilasiz. Shu hunarni o'rgangan bir qiz bugun har bir asarini 60$ dan sotmoqda.\n\n🗓 25-noyabr, soat 15:00\n📍 Ilm Chashmalari, Marg'ilon filiali\n🎨 Xattotlik bo'yicha masterklass\n🆓 Ishtirok bepul\n\nRo'yxatdan o'tish uchun administratorga yozing, joylar soni cheklangan!\n📞 73 240-00-25 | ✉️ @ilmchashmalari_admin",
   "updatedAt": "2026-11-19T17:43:01.375Z"
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-11-21T06:43:35.213Z",
+  "id": "t-20261121-ypsr",
+  "title": "Yaypan filiali: Rus tili sertifikati bo'yicha 2 ta rasmli tabrik posti",
+  "due": null,
+  "from": "Мубина Адхамжоновна",
+  "project": "Ilm Chashmalari",
+  "note": "Davlatova Dilnavozxon, 10-sinf, Rus tili va adabiyoti C+ (51,31 ball, 78,94%), 5 oy tayyorlangan. 1-rasm sarlavha, 2-rasm sertifikat. Sertifikat rasmi botda (1157950632-13). Matn tayyor.",
+  "claudeCan": true,
+  "claudeDraft": "1-rasm (sarlavha):\nTABRIKLAYMIZ! 🎉\nDavlatova Dilnavozxon\nRus tili va adabiyoti — C+ sertifikat\n10-sinf o'quvchisi · 5 oylik tayyorgarlik · Yaypan filiali\n\n2-rasm: sertifikat (shaxsiy kod va QR kodni yashirish tavsiya etiladi)\n\nCaption:\n🎉 Yaypan filialimizdan yana bir yutuq!\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi (78,94%). Bu natijaga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnatlari uchun rahmat! Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Ilm Chashmalari Yaypan filialida sizni kutamiz.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC"
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-11-21T06:43:35.213Z",
+  "id": "runway-registon-none",
+  "title": "Registon uchun yangi reelslar tayyorlash",
+  "due": "2026-11-21",
+  "from": "Claude",
+  "project": "Registon",
+  "note": "Publisher navbatida Registon uchun kutilayotgan reels qolmadi (oxirgisi 20-noyabrda chiqdi).",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
