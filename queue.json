@@ -2482,7 +2482,10 @@
       "media/mezana-1119/p2_6.jpg"
     ],
     "caption": "Kuching yetguncha uyquni ozaytir!\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17908179390356870",
+    "link": "https://www.instagram.com/p/DgAV7GyF-1w/",
+    "published_at": "2026-11-21T13:31:00.961863+00:00"
   },
   {
     "id": "2026-11-22-ig-mezana-p3-yoshlik",
@@ -2717,7 +2720,10 @@
     "cover": "media/registon-yt/26_hiroqil_savollari.jpg",
     "caption": "👑 Hiroqil Abu Sufyonni söroqqa tutdi\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18020510957744662",
+    "link": "https://www.instagram.com/reel/DgAZUh5FXNB/",
+    "published_at": "2026-11-21T14:01:50.794517+00:00"
   },
   {
     "id": "2026-11-22-ig-registon-23_imom_hasan",
@@ -2904,7 +2910,9 @@
     "parse_mode": "HTML",
     "caption": "👑 Hiroqil Abu Sufyonni söroqqa tutdi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (17.9 MB)",
+    "media_id": "181",
+    "published_at": "2026-11-21T13:06:16.120238+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-23_imom_hasan",
@@ -2917,7 +2925,9 @@
     "parse_mode": "HTML",
     "caption": "🕊 Imom Hasan nimadan voz keçdi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (17.3 MB)",
+    "media_id": "182",
+    "published_at": "2026-11-21T13:06:24.058090+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-27_hiroqil_xulosasi",
@@ -2930,7 +2940,9 @@
     "parse_mode": "HTML",
     "caption": "🏛 \"Oyoğim turgan joyni ham egallaydi\"\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (16.1 MB)",
+    "media_id": "183",
+    "published_at": "2026-11-21T13:06:31.528981+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-28_shisha_uy",
@@ -2943,7 +2955,9 @@
     "parse_mode": "HTML",
     "caption": "🏠 Şişadan bölgan uyda yaşagan\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (9.2 MB)",
+    "media_id": "184",
+    "published_at": "2026-11-21T13:06:38.175688+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-24_qalb_tirnaydigan",
@@ -2956,7 +2970,9 @@
     "parse_mode": "HTML",
     "caption": "💭 Qalbingizni tirnaydigan narsa\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (12.6 MB)",
+    "media_id": "185",
+    "published_at": "2026-11-21T13:06:45.109034+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-29_salama_ibn_akva",
@@ -2969,7 +2985,9 @@
     "parse_mode": "HTML",
     "caption": "🐎 Otdan ham tez yugurgan sahoba\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (13.5 MB)",
+    "media_id": "186",
+    "published_at": "2026-11-21T13:06:52.349024+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-30_xaybar_bayroq",
@@ -2982,7 +3000,9 @@
     "parse_mode": "HTML",
     "caption": "🚩 Bayroqni kimga beraman?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (10.5 MB)",
+    "media_id": "187",
+    "published_at": "2026-11-21T13:06:58.617128+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-25_hadislar_qanday",
@@ -2995,7 +3015,9 @@
     "parse_mode": "HTML",
     "caption": "📜 Hadislar bizgaça qanday yetib kelgan?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (18.4 MB)",
+    "media_id": "188",
+    "published_at": "2026-11-21T13:07:06.779723+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-31_kim_qutqaradi",
@@ -3008,7 +3030,9 @@
     "parse_mode": "HTML",
     "caption": "⚔️ \"Seni mendan kim qutqaradi?\"\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (9.1 MB)",
+    "media_id": "189",
+    "published_at": "2026-11-21T13:07:13.031607+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-32_hotib_xati",
@@ -3021,7 +3045,9 @@
     "parse_mode": "HTML",
     "caption": "✉️ Duşmanga xat yozgan sahoba\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (13.0 MB)",
+    "media_id": "190",
+    "published_at": "2026-11-21T13:07:20.930419+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-33_muta",
@@ -3034,7 +3060,9 @@
     "parse_mode": "HTML",
     "caption": "🛡 3000 ga qarşi 200 000\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (8.8 MB)",
+    "media_id": "191",
+    "published_at": "2026-11-21T13:07:27.229122+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-34_xolid_hiylasi",
@@ -3047,7 +3075,9 @@
     "parse_mode": "HTML",
     "caption": "🧭 3000 qanday omon qoldi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (12.1 MB)",
+    "media_id": "192",
+    "published_at": "2026-11-21T13:07:34.239854+00:00"
   },
   {
     "id": "2026-11-21-tg-registon-35_hunayn",
@@ -3060,6 +3090,8 @@
     "parse_mode": "HTML",
     "caption": "⛰ Köpligiga işonganlar\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "done",
-    "link": "bot chatiga yuborildi (foydalanuvchi tasdiqladi)"
+    "link": "bot chatiga yuborildi (11.7 MB)",
+    "media_id": "193",
+    "published_at": "2026-11-21T13:07:40.514732+00:00"
   }
 ]
