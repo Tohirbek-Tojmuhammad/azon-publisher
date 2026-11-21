@@ -162,7 +162,7 @@
   "claudeDraft": "1-rasm (sarlavha):\nTABRIKLAYMIZ! 🎉\nDavlatova Dilnavozxon\nRus tili va adabiyoti — C+ sertifikat\n10-sinf o'quvchisi · 5 oylik tayyorgarlik · Yaypan filiali\n\n2-rasm: sertifikat (shaxsiy kod va QR kodni yashirish tavsiya etiladi)\n\nCaption:\n🎉 Yaypan filialimizdan yana bir yutuq!\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi (78,94%). Bu natijaga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnatlari uchun rahmat! Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Ilm Chashmalari Yaypan filialida sizni kutamiz.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-21T06:43:35.213Z",
   "id": "runway-registon-none",
   "title": "Registon uchun yangi reelslar tayyorlash",
@@ -171,7 +171,10 @@
   "project": "Registon",
   "note": "Publisher navbatida Registon uchun kutilayotgan reels qolmadi (oxirgisi 20-noyabrda chiqdi).",
   "claudeCan": false,
-  "claudeDraft": null
+  "claudeDraft": null,
+  "doneAt": "2026-11-21T15:29:04.677Z",
+  "updatedAt": "2026-11-21T15:29:04.773Z",
+  "updatedBy": "app"
  },
  {
   "status": "pending",
