@@ -2520,7 +2520,8 @@
     "media": "media/fakt15-olim-kemachi/reel.mp4",
     "cover": "media/fakt15-olim-kemachi/cover.jpg",
     "caption": "Bilimning qaysi turi haqiqiy bilim? 🤔\n\nMag'rur olim kemachidan so'rabdi: \"Nahv ilmini o'qiganmisan?\" Kemachi \"yo'q\" debdi. Olim kulib: \"Unda umringning yarmi zoe ketibdi\". Lekin dengizda bo'ron qo'pganda savol almashdi: \"Suzishni bilasizmi?\" 🌊\n\nJaloliddin Rumiyning \"Masnaviy\"sidagi bu masal bizga bir narsani eslatadi: bilim faqat maqtanish uchun emas, hayotda kerak bo'ladigan amal uchun o'rganiladi.\n\nIlm Chashmalarida bilim amaliyot bilan birga o'rgatiladi 🌿\n\n💬 Siz qanday o'ylaysiz, hayotda eng kerakli bilim qaysi? Izohda yozing!\n📩 Do'stingizga yuboring, u ham o'ylab ko'rsin.\n📍 Batafsil ma'lumot uchun administratorga murojaat qiling.\n\n#ilmchashmalari #qiziqarlifaktlar #rumiy #masnaviy #ilm #fargona #margilon #qoqon #oquvmarkazi",
-    "status": "pending"
+    "status": "pending",
+    "trial": "MANUAL"
   },
   {
     "id": "2026-11-19-tg-ilm-fakt15-olim-kemachi",
@@ -2546,7 +2547,8 @@
     "media": "media/fakt16-knife/reel.mp4",
     "cover": "media/fakt16-knife/cover.jpg",
     "caption": "Inglizlar \"knife\" so'zidagi \"k\" harfini nega o'qimaydi? 🤔\n\nBu harf besh yuz yil oldin aniq eshitilgan. O'rta asrlarda \"knight\" so'zi \"k-nixt\" deb talaffuz qilingan, \"gh\" harflari ham bejiz yozilmagan. Keyin bosmaxona keldi: yozuv qotib qoldi, talaffuz esa o'zgarishda davom etdi. Natijada so'zning yozilishi uning tarixini saqlab qoldi.\n\nBunday sirlarni bilgan odam so'zlarni yodlamaydi, tushunib o'rganadi 🌿\n\n💬 Siz yana qaysi inglizcha so'zda harf o'qilmasligiga hayron bo'lgansiz? Izohda yozing!\n📩 Ingliz tili o'rganayotgan do'stingizga yuboring.\n📍 Ilm Chashmalarida ingliz tili kurslariga yozilish uchun administratorga murojaat qiling.\n\n#ilmchashmalari #qiziqarlifaktlar #inglizTili #english #knife #tilorganish #fargona #margilon #qoqon",
-    "status": "pending"
+    "status": "pending",
+    "trial": "MANUAL"
   },
   {
     "id": "2026-11-19-tg-ilm-fakt16-knife",
@@ -2572,7 +2574,8 @@
     "media": "media/fakt17-asalari/reel.mp4",
     "cover": "media/fakt17-asalari/cover.jpg",
     "caption": "Asalari uyasidagi kataklar nega aynan olti burchakli? 🐝\n\nBu savol ikki ming yildan beri odamlarni qiziqtiradi. Iskandariyalik matematik Papp asalarilarni geometrik donolikka ega deb yozgan edi. Aslida oltiburchak bir xil maydonni eng qisqa devor bilan o'rab oladi, ya'ni mum kam ketadi, asal ko'proq sig'adi. Buni qat'iy isbotlash esa faqat 1999-yilda amerikalik matematik Tomas Xeyls tomonidan amalga oshgan.\n\nMatematika kitob sahifasida emas, uyadagi kataklarda ham yashaydi 🍯\n\n💬 Tabiatda yana qayerda matematikani ko'rgansiz? Izohda yozing!\n📩 Matematikani yoqtirgan do'stingizga yuboring.\n📍 Ilm Chashmalarida matematika darslariga yozilish uchun administratorga murojaat qiling.\n\n#ilmchashmalari #qiziqarlifaktlar #matematika #asalari #geometriya #fargona #margilon #qoqon",
-    "status": "pending"
+    "status": "pending",
+    "trial": "MANUAL"
   },
   {
     "id": "2026-11-19-tg-ilm-fakt17-asalari",
@@ -2598,7 +2601,8 @@
     "media": "media/fakt18-fargona-nomi/reel.mp4",
     "cover": "media/fakt18-fargona-nomi/cover.jpg",
     "caption": "Farg'ona shahri dastlab qanday nom bilan atalgan? 🏛\n\n1876-yilda Qo'qon xonligi tugatilgach, Marg'ilon yaqinida yangi shahar barpo etildi va unga \"Yangi Marg'ilon\" deb nom berildi. 1907-yilda u general Skobelev nomi bilan \"Skobelev\" deb atala boshladi. Bugungi \"Farg'ona\" nomini esa 1924-yilda oldi.\n\nButun vodiy nomini ko'tarib turgan shahar bir paytlar \"Yangi Marg'ilon\" bo'lgan. Yurt tarixini bilish ham ilmning bir bo'lagi 🌿\n\n💬 Yashaydigan shahringiz nomi tarixini bilasizmi? Izohda yozing!\n📩 Vodiylik do'stingizga yuboring.\n📍 Yangi Marg'ilon filialida darslarga yozilish uchun administratorga murojaat qiling.\n\n#ilmchashmalari #qiziqarlifaktlar #fargona #yangimargilon #tarix #vodiy #margilon #qoqon",
-    "status": "pending"
+    "status": "pending",
+    "trial": "MANUAL"
   },
   {
     "id": "2026-11-19-tg-ilm-fakt18-fargona-nomi",
@@ -2854,6 +2858,33 @@
     "cover": "media/registon-yt/35_hunayn.jpg",
     "caption": "⛰ Köpligiga işonganlar\n\n@registon.tv",
     "trial": "MANUAL",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-21-ig-ilm-sertifikat-rus",
+    "at": "2026-11-21T20:00:00+05:00",
+    "platform": "instagram",
+    "account": "ilm_chashmalari",
+    "type": "carousel",
+    "media": [
+      "media/ic-sertifikat/01.jpg",
+      "media/ic-sertifikat/02.jpg"
+    ],
+    "caption": "🎉 Yaypan filialidan yana bir natija!\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi: 51,31 ball, 78,94%. Bunga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnati uchun rahmat. Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Yaypan filialida sizni kutamiz, administratorga murojaat qiling 📞 73 240-00-25",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-21-tg-ilm-sertifikat-rus",
+    "at": "2026-11-21T12:17:19+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/ic-sertifikat/01.jpg",
+      "media/ic-sertifikat/02.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "🎉 <b>Yaypan filialidan yana bir natija!</b>\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi: 51,31 ball, 78,94%. Bunga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnati uchun rahmat. Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Yaypan filialida sizni kutamiz, administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
     "status": "pending"
   }
 ]
