@@ -8,7 +8,7 @@ def uz(s):
         s = s.replace(a, b)
     return s.replace("'", "ʼ")
 
-d = importlib.import_module("data_ixlos")
+d = importlib.import_module(os.environ.get("DATA", "data_ixlos"))
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(HERE)
 A = os.environ.get("RTV_ASSETS", os.path.join(HERE, "assets"))
 out_dir = sys.argv[1]; picks = dict(a.split("=") for a in sys.argv[2:])
