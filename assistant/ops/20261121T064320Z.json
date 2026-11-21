@@ -1,0 +1,38 @@
+{
+ "upsert": [
+  {
+   "id": "t-20261121-ypsr",
+   "title": "Yaypan filiali: Rus tili sertifikati bo'yicha 2 ta rasmli tabrik posti",
+   "due": null,
+   "from": "Мубина Адхамжоновна",
+   "project": "Ilm Chashmalari",
+   "note": "Davlatova Dilnavozxon, 10-sinf, Rus tili va adabiyoti C+ (51,31 ball, 78,94%), 5 oy tayyorlangan. 1-rasm sarlavha, 2-rasm sertifikat. Sertifikat rasmi botda (1157950632-13). Matn tayyor.",
+   "claudeCan": true,
+   "claudeDraft": "1-rasm (sarlavha):\nTABRIKLAYMIZ! 🎉\nDavlatova Dilnavozxon\nRus tili va adabiyoti — C+ sertifikat\n10-sinf o'quvchisi · 5 oylik tayyorgarlik · Yaypan filiali\n\n2-rasm: sertifikat (shaxsiy kod va QR kodni yashirish tavsiya etiladi)\n\nCaption:\n🎉 Yaypan filialimizdan yana bir yutuq!\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi (78,94%). Bu natijaga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnatlari uchun rahmat! Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Ilm Chashmalari Yaypan filialida sizni kutamiz.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+   "status": "pending"
+  },
+  {
+   "id": "runway-registon-none",
+   "title": "Registon uchun yangi reelslar tayyorlash",
+   "due": "2026-11-21",
+   "from": "Claude",
+   "project": "Registon",
+   "note": "Publisher navbatida Registon uchun kutilayotgan reels qolmadi (oxirgisi 20-noyabrda chiqdi).",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "status": "pending"
+  }
+ ],
+ "inbox_done": [
+  "1157950632-13",
+  "1157950632-14",
+  "1157950632-15",
+  "1157950632-16"
+ ],
+ "send": [
+  {
+   "text": "Assalomu alaykum! ☀️\n\n<b>Yangi vazifa:</b> Yaypan filiali uchun Dilnavozxonning Rus tili sertifikati (C+, 78,94%) bo'yicha 2 ta rasmli tabrik posti. Sarlavha matni va caption tayyor, ilovada ko'rasiz. Sertifikatdagi shaxsiy kod bilan QR kodni yopib qo'yish ma'qul.\n\nYana bir gap: <b>Registon</b> navbatida reels qolmadi, oxirgisi kecha chiqdi. Keyingisini tayyorlaymi?",
+   "app_button": true
+  }
+ ]
+}
