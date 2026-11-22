@@ -187,5 +187,17 @@
   "note": "Instagram navbatidagi oxirgi Mezana posti 23-noyabr 16:30 da chiqadi.",
   "claudeCan": true,
   "claudeDraft": null
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-11-22T06:44:05.771Z",
+  "id": "runway-ilm_chashmalari-2026-11-24",
+  "title": "Ilm Chashmalari uchun yangi postlar tayyorlash",
+  "due": "2026-11-24",
+  "from": "Claude",
+  "project": "Ilm Chashmalari",
+  "note": "Navbatdagi oxirgi post 24-noyabr 18:00 (Toshkent) da chiqadi.",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
