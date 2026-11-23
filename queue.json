@@ -3120,5 +3120,39 @@
     "link": "bot chatiga yuborildi (11.7 MB)",
     "media_id": "193",
     "published_at": "2026-11-21T13:07:40.514732+00:00"
+  },
+  {
+    "id": "2026-11-23-tg-mezana-yetti-pir",
+    "at": "2026-11-23T17:36:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-yetti-pir/1.jpg",
+      "media/mezana-yetti-pir/2.jpg",
+      "media/mezana-yetti-pir/3.jpg",
+      "media/mezana-yetti-pir/4.jpg",
+      "media/mezana-yetti-pir/5.jpg",
+      "media/mezana-yetti-pir/6.jpg"
+    ],
+    "caption": "Buxoroning yetti piri\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-24-ig-mezana-yetti-pir",
+    "at": "2026-11-24T16:30:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-yetti-pir/1.jpg",
+      "media/mezana-yetti-pir/2.jpg",
+      "media/mezana-yetti-pir/3.jpg",
+      "media/mezana-yetti-pir/4.jpg",
+      "media/mezana-yetti-pir/5.jpg",
+      "media/mezana-yetti-pir/6.jpg"
+    ],
+    "caption": "Buxoroning yetti piri\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
