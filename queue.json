@@ -2619,8 +2619,11 @@
     "media": "media/fakt18-fargona-nomi/reel.mp4",
     "cover": "media/fakt18-fargona-nomi/cover.jpg",
     "caption": "Farg'ona shahri dastlab qanday nom bilan atalgan? 🏛\n\n1876-yilda Qo'qon xonligi tugatilgach, Marg'ilon yaqinida yangi shahar barpo etildi va unga \"Yangi Marg'ilon\" deb nom berildi. 1907-yilda u general Skobelev nomi bilan \"Skobelev\" deb atala boshladi. Bugungi \"Farg'ona\" nomini esa 1924-yilda oldi.\n\nButun vodiy nomini ko'tarib turgan shahar bir paytlar \"Yangi Marg'ilon\" bo'lgan. Yurt tarixini bilish ham ilmning bir bo'lagi 🌿\n\n💬 Yashaydigan shahringiz nomi tarixini bilasizmi? Izohda yozing!\n📩 Vodiylik do'stingizga yuboring.\n📍 Yangi Marg'ilon filialida darslarga yozilish uchun administratorga murojaat qiling.\n\n#ilmchashmalari #qiziqarlifaktlar #fargona #yangimargilon #tarix #vodiy #margilon #qoqon",
-    "status": "pending",
-    "trial": "MANUAL"
+    "status": "done",
+    "trial": "MANUAL",
+    "media_id": "18135836287684187",
+    "link": "https://www.instagram.com/reel/DgIA4FQgcwA/",
+    "published_at": "2026-11-24T13:01:41.812657+00:00"
   },
   {
     "id": "2026-11-19-tg-ilm-fakt18-fargona-nomi",
@@ -3159,6 +3162,9 @@
       "media/mezana-yetti-pir/6.jpg"
     ],
     "caption": "Buxoroning yetti piri\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18110291804312769",
+    "link": "https://www.instagram.com/p/DgIEUm5mNtX/",
+    "published_at": "2026-11-24T13:31:18.939427+00:00"
   }
 ]
