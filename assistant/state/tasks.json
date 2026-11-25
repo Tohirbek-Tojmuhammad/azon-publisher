@@ -213,5 +213,17 @@
   "note": "Instagram navbatidagi oxirgi Mezana posti (Buxoroning yetti piri karuseli) 24-noyabr 16:30 da chiqadi.",
   "claudeCan": true,
   "claudeDraft": null
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-11-25T06:43:48.010Z",
+  "id": "runway-registon-2026-11-27",
+  "title": "Registon uchun yangi postlar tayyorlash",
+  "due": "2026-11-27",
+  "from": "Claude (navbat nazorati)",
+  "project": "Registon",
+  "note": "Publisher navbatidagi oxirgi Registon reels 27-noyabr 19:00 (Toshkent) da chiqadi.",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
