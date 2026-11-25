@@ -2855,7 +2855,10 @@
     "cover": "media/registon-yt/31_kim_qutqaradi.jpg",
     "caption": "⚔️ \"Seni mendan kim qutqaradi?\"\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18148336927594882",
+    "link": "https://www.instagram.com/reel/DgKsob_ibtA/",
+    "published_at": "2026-11-25T14:02:43.178858+00:00"
   },
   {
     "id": "2026-11-26-ig-registon-32_hotib_xati",
@@ -3188,7 +3191,10 @@
       "media/registon-yetarli/02_45.jpg"
     ],
     "caption": "🌿 Menga Allohning Özi yetarlidir\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18130371698476800",
+    "link": "https://www.instagram.com/p/DgKn52pj5Z9/",
+    "published_at": "2026-11-25T13:20:43.543432+00:00"
   },
   {
     "id": "2026-11-25-tg-registon-yetarli-album",
@@ -3202,6 +3208,9 @@
     ],
     "parse_mode": "HTML",
     "caption": "🌿 Menga Allohning Özi yetarlidir\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "200",
+    "link": "bot chatiga albom yuborildi (2 ta rasm)",
+    "published_at": "2026-11-25T13:20:45.489982+00:00"
   }
 ]
