@@ -3584,8 +3584,11 @@
     "media": "media/mezana-shorts2/amr.mp4",
     "cover": "media/mezana-shorts2/amr.jpg",
     "caption": "Olti yoshli imom\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "retries": 0
+    "status": "done",
+    "retries": 0,
+    "media_id": "18100605761439602",
+    "link": "https://www.instagram.com/reel/DgS6FHnzrQs/",
+    "published_at": "2026-11-28T18:33:50.102001+00:00"
   },
   {
     "id": "2026-11-29-ig-mezana-shorts2-09",
