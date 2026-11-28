@@ -2900,7 +2900,10 @@
     "cover": "media/registon-yt/34_xolid_hiylasi.jpg",
     "caption": "🧭 3000 qanday omon qoldi?\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18066953909528139",
+    "link": "https://www.instagram.com/reel/DgSUinqMNd0/",
+    "published_at": "2026-11-28T13:06:20.064855+00:00"
   },
   {
     "id": "2026-11-27-ig-registon-35_hunayn",
@@ -2912,7 +2915,10 @@
     "cover": "media/registon-yt/35_hunayn.jpg",
     "caption": "⛰ Köpligiga işonganlar\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "done",
+    "media_id": "17900388234411804",
+    "link": "https://www.instagram.com/reel/DgSUtdVCTmK/",
+    "published_at": "2026-11-28T13:07:49.206636+00:00"
   },
   {
     "id": "2026-11-21-ig-ilm-sertifikat-rus",
@@ -3319,7 +3325,10 @@
     ],
     "parse_mode": "HTML",
     "caption": "🌤 Allohga ishonganingda anglaysan…\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "207",
+    "link": "bot chatiga albom yuborildi (8 ta rasm)",
+    "published_at": "2026-11-28T13:07:50.609705+00:00"
   },
   {
     "id": "2026-11-28-ig-registon-tavakkul-carousel",
@@ -3372,7 +3381,10 @@
     "cover": "media/arab-harf-02-ba/cover.jpg",
     "parse_mode": "HTML",
     "caption": "📖 <b>Har kuni 1 daqiqa: arab harflarini o'rganamiz. 2-dars, ba!</b>\n\nBa kosaga o'xshaydi, tagida bitta nuqta bor. Aynan shu nuqta uni boshqa harflardan ajratadi. \"Bob\" so'zi arabcha \"bab\"dan kelgan, ya'ni eshik. Videoda tovushi, shakllari va uchta misolini ko'rasiz.\n\nBugungi vazifa: babni besh marta yozing, nuqtani esdan chiqarmang. Ertaga uchinchi harf, ta bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
-    "status": "pending"
+    "status": "done",
+    "media_id": "215",
+    "link": "bot chatiga yuborildi (12.9 MB)",
+    "published_at": "2026-11-28T13:07:53.894202+00:00"
   },
   {
     "id": "2026-11-28-ig-ilm-arab-harf-03-ta",
@@ -3396,7 +3408,10 @@
     "cover": "media/arab-harf-03-ta/cover.jpg",
     "parse_mode": "HTML",
     "caption": "📖 <b>Har kuni 1 daqiqa: arab harflarini o'rganamiz. 3-dars, ta!</b>\n\nTa bilan ba bir xil kosa, farqi faqat nuqtada: ba'da bitta nuqta pastda, ta'da ikkita nuqta tepada. Videoda tovushi, shakllari va xurmo, anjir, olma so'zlarini ko'rasiz.\n\nBugungi vazifa: tani besh marta yozing, ikkala nuqtani qo'ying. Ertaga to'rtinchi harf, sa bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
-    "status": "pending"
+    "status": "done",
+    "media_id": "216",
+    "link": "bot chatiga yuborildi (12.5 MB)",
+    "published_at": "2026-11-28T13:07:57.164354+00:00"
   },
   {
     "id": "2026-11-28-ig-ilm-arab-harf-04-sa",
@@ -3420,7 +3435,10 @@
     "cover": "media/arab-harf-04-sa/cover.jpg",
     "parse_mode": "HTML",
     "caption": "📖 <b>Har kuni 1 daqiqa: arab harflarini o'rganamiz. 4-dars, sa!</b>\n\n\"Samarali\" so'zi arabcha \"samar\"dan chiqqan, ya'ni meva, natija. Sa ham kosaga o'xshaydi, tepasida uchta nuqta bor. Tovushi o'zbek tilida yo'q: til uchi tishlar orasiga qo'yiladi. Videoda uchta misolini ko'rasiz.\n\nBugungi vazifa: sani besh marta yozing, uchta nuqtani sanab qo'ying. Ertaga beshinchi harf, jim bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
-    "status": "pending"
+    "status": "done",
+    "media_id": "217",
+    "link": "bot chatiga yuborildi (13.0 MB)",
+    "published_at": "2026-11-28T13:08:00.346606+00:00"
   },
   {
     "id": "2026-11-28-ig-ilm-arab-harf-05-jim",
@@ -3444,7 +3462,10 @@
     "cover": "media/arab-harf-05-jim/cover.jpg",
     "parse_mode": "HTML",
     "caption": "📖 <b>Har kuni 1 daqiqa: arab harflarini o'rganamiz. 5-dars, jim!</b>\n\nJamoa, jamiyat, jarayon so'zlari aynan shu harf bilan boshlanadi. Jim kancaga o'xshaydi, ichida bitta nuqta bor, tovushi o'zbekcha \"j\" kabi. Videoda shakllari va tuya, tog', sabzi misollarini ko'rasiz.\n\nBugungi vazifa: jimni besh marta yozing, nuqtani ichiga qo'ying. Ertaga oltinchi harf, ha bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
-    "status": "pending"
+    "status": "done",
+    "media_id": "218",
+    "link": "bot chatiga yuborildi (11.8 MB)",
+    "published_at": "2026-11-28T13:08:03.312547+00:00"
   },
   {
     "id": "2026-11-28-ig-ilm-arab-harf-06-ha",
@@ -3468,7 +3489,10 @@
     "cover": "media/arab-harf-06-ha/cover.jpg",
     "parse_mode": "HTML",
     "caption": "📖 <b>Har kuni 1 daqiqa: arab harflarini o'rganamiz. 6-dars, ha!</b>\n\nHayot, hikmat, hurmat so'zlari aynan shu harf bilan boshlanadi. Ha jimga o'xshaydi, lekin nuqtasi yo'q, tovushi esa tomoqdan chiqadi. Videoda sut, tosh, ot misollarini ko'rasiz.\n\nBugungi vazifa: hani besh marta yozing, nafasni sezib ayting. Ertaga yettinchi harf, xa bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
-    "status": "pending"
+    "status": "done",
+    "media_id": "219",
+    "link": "bot chatiga yuborildi (11.5 MB)",
+    "published_at": "2026-11-28T13:08:06.235665+00:00"
   },
   {
     "id": "2026-11-28-tg-ilm-xattotlik-masterklass-post",
