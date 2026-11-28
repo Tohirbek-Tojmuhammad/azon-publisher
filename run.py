@@ -247,6 +247,7 @@ def main():
     items, accounts = load(QUEUE), load(ACCOUNTS)
     started = clock()
     done_any = publish_due(items, accounts, started, args.dry_run)
+    saved_upto = 0
 
     # yaqin orada vaqti keladigan postlarni kutib, aniq vaqtida chiqarish
     while not (args.no_wait or args.dry_run or args.now):
@@ -257,6 +258,10 @@ def main():
         if now - started > dt.timedelta(minutes=WAIT_MAX_MIN):
             break
         wait = (nxt - now).total_seconds() + 5
+        if done_any > saved_upto:  # kutishdan oldin chiqqanlarning holatini darhol saqlash
+            import subprocess, sys
+            subprocess.run([sys.executable, "tools/save_status.py"], cwd=ROOT, check=False)
+            saved_upto = done_any
         print(f"Keyingi post {nxt.isoformat()} da — {int(wait // 60)} daqiqa kutyapman.", flush=True)
         time.sleep(max(wait, 0))
         done_any += publish_due(items, accounts, clock(), False)
