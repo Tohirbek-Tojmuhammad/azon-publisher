@@ -3605,18 +3605,6 @@
     "trial": "MANUAL"
   },
   {
-    "id": "2026-11-28-tg-ilm-xattotlik-masterklass-reel",
-    "at": "2026-11-28T13:55:00+00:00",
-    "platform": "telegram",
-    "account": "tohirbek",
-    "type": "video",
-    "media": "media/xattotlik-masterklass-reel/reel.mp4",
-    "cover": "media/xattotlik-masterklass-reel/cover.jpg",
-    "parse_mode": "HTML",
-    "caption": "🎨 <b>Xattotlik masterklassi bo'lib o'tdi</b>\n\n25-noyabr kuni Ilm Chashmalarida xattotlik masterklassi o'tdi. Ustoz xattotlik sirlarini o'rgatdi, o'z tajribalari bilan o'rtoqlashdi va bu san'at orqali daromad qilish yo'llarini tushuntirdi.\n\nDars jarayonida kanvasga fon ranglari berildi, so'ng Ka'ba surati chizilib, oq naqshlar bilan bezatildi. Dars oxirida har bir ishtirokchi o'z asarini yaratdi.\n\nKeyingi masterklassda siz ham qatnashmoqchimisiz? Administratorga murojaat qiling 🌿\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
-    "status": "pending"
-  },
-  {
     "id": "2026-11-28-ig-ilm-xattotlik-masterklass-reel",
     "at": "2026-11-28T13:55:00+00:00",
     "platform": "instagram",
