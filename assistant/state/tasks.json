@@ -191,7 +191,7 @@
   "updatedAt": "2026-11-23T17:43:31.129Z"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-25T06:43:48.010Z",
   "id": "runway-registon-2026-11-27",
   "title": "Registon uchun yangi postlar tayyorlash",
@@ -200,10 +200,13 @@
   "project": "Registon",
   "note": "Publisher navbatidagi oxirgi Registon reels 27-noyabr 19:00 (Toshkent) da chiqadi.",
   "claudeCan": false,
-  "claudeDraft": null
+  "claudeDraft": null,
+  "doneAt": "2026-11-28T14:02:36.579Z",
+  "updatedAt": "2026-11-28T14:02:36.643Z",
+  "updatedBy": "app"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-28T14:00:05.485Z",
   "id": "runway-ilm_chashmalari-none",
   "title": "Ilm Chashmalari uchun yangi postlar tayyorlash",
@@ -212,10 +215,13 @@
   "project": "Ilm Chashmalari",
   "note": "Instagram navbati bo'sh: oxirgi post 25-noyabrda chiqdi. Avvalgi vazifa (24-noyabr) shu yerga ko'chirildi.",
   "claudeCan": false,
-  "claudeDraft": null
+  "claudeDraft": null,
+  "doneAt": "2026-11-28T14:02:38.256Z",
+  "updatedAt": "2026-11-28T14:02:38.329Z",
+  "updatedBy": "app"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-28T14:00:05.485Z",
   "id": "runway-mezana-none",
   "title": "Mezana uchun yangi postlar tayyorlash",
@@ -224,6 +230,9 @@
   "project": "Mezana",
   "note": "Instagram navbati bo'sh: oxirgi post (Buxoroning yetti piri karuseli) 24-noyabrda chiqdi. Avvalgi vazifa shu yerga ko'chirildi.",
   "claudeCan": true,
-  "claudeDraft": null
+  "claudeDraft": null,
+  "doneAt": "2026-11-28T14:02:41.640Z",
+  "updatedAt": "2026-11-28T14:02:41.711Z",
+  "updatedBy": "app"
  }
 ]
