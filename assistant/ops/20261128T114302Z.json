@@ -1,0 +1,7 @@
+{"upsert":[
+ {"id":"runway-ilm_chashmalari-none","title":"Ilm Chashmalari uchun yangi postlar tayyorlash","due":"2026-11-28","from":"Claude","project":"Ilm Chashmalari","note":"Instagram navbati bo'sh: oxirgi post 25-noyabrda chiqdi. Avvalgi vazifa (24-noyabr) shu yerga ko'chirildi.","claudeCan":false,"claudeDraft":null,"status":"pending"},
+ {"id":"runway-mezana-none","title":"Mezana uchun yangi postlar tayyorlash","due":"2026-11-28","from":"Claude","project":"Mezana","note":"Instagram navbati bo'sh: oxirgi post (Buxoroning yetti piri karuseli) 24-noyabrda chiqdi. Avvalgi vazifa shu yerga ko'chirildi.","claudeCan":true,"claudeDraft":null,"status":"pending"}
+],
+"remove":["runway-ilm_chashmalari-2026-11-24","runway-mezana-2026-11-24"],
+"inbox_done":[],
+"send":[{"text":"Salom, Tohirbek! 📋 Kontent navbati haqida qisqacha:\n\n• <b>Ilm Chashmalari</b> postlari 25-noyabrda tugagan, navbat bo'sh.\n• <b>Mezana</b> postlari ham 24-noyabrda tugagan.\n• <b>Registon</b>ning 27-noyabrga qo'yilgan 2 ta reelsi (Xolid hiylasi, Hunayn) hali «kutilmoqda» holatida turibdi, chiqmagan ko'rinadi.\n\nIlm Chashmalari bilan Mezana uchun keyingi postlarni tayyorlaymi?","app_button":true}]}
