@@ -3584,8 +3584,8 @@
     "media": "media/mezana-shorts2/amr.mp4",
     "cover": "media/mezana-shorts2/amr.jpg",
     "caption": "Olti yoshli imom\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "User access is restricted (code 25)"
   },
   {
