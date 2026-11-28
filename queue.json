@@ -3577,16 +3577,15 @@
   },
   {
     "id": "2026-11-28-ig-mezana-shorts2-amr",
-    "at": "2026-11-28T18:00:00+03:00",
+    "at": "2026-11-28T21:32:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "reel",
     "media": "media/mezana-shorts2/amr.mp4",
     "cover": "media/mezana-shorts2/amr.jpg",
     "caption": "Olti yoshli imom\n\n@mezanaakademiyasi",
-    "status": "error",
-    "retries": 3,
-    "last_error": "User access is restricted (code 25)"
+    "status": "pending",
+    "retries": 0
   },
   {
     "id": "2026-11-29-ig-mezana-shorts2-09",
