@@ -3300,5 +3300,54 @@
     "media_id": "206",
     "link": "bot chatiga yuborildi",
     "published_at": "2026-11-26T15:50:47.567108+00:00"
+  },
+  {
+    "id": "2026-11-28-tg-registon-tavakkul-album",
+    "at": "2026-11-28T12:28:28+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-tavakkul/01.jpg",
+      "media/registon-tavakkul/02.jpg",
+      "media/registon-tavakkul/03.jpg",
+      "media/registon-tavakkul/04.jpg",
+      "media/registon-tavakkul/05.jpg",
+      "media/registon-tavakkul/06.jpg",
+      "media/registon-tavakkul/07.jpg",
+      "media/registon-tavakkul/08.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "🌤 Allohga ishonganingda anglaysan…\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-28-ig-registon-tavakkul-carousel",
+    "at": "2026-11-28T17:00:00+03:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-tavakkul/01.jpg",
+      "media/registon-tavakkul/02.jpg",
+      "media/registon-tavakkul/03.jpg",
+      "media/registon-tavakkul/04.jpg",
+      "media/registon-tavakkul/05.jpg",
+      "media/registon-tavakkul/06.jpg",
+      "media/registon-tavakkul/07.jpg",
+      "media/registon-tavakkul/08.jpg"
+    ],
+    "media_45": [
+      "media/registon-tavakkul/01_45.jpg",
+      "media/registon-tavakkul/02_45.jpg",
+      "media/registon-tavakkul/03_45.jpg",
+      "media/registon-tavakkul/04_45.jpg",
+      "media/registon-tavakkul/05_45.jpg",
+      "media/registon-tavakkul/06_45.jpg",
+      "media/registon-tavakkul/07_45.jpg",
+      "media/registon-tavakkul/08_45.jpg"
+    ],
+    "caption": "🌤 Allohga ishonganingda anglaysan…\n\n@registon.tv",
+    "status": "pending"
   }
 ]
