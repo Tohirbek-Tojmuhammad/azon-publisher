@@ -3647,7 +3647,9 @@
     "cover": "media/xattotlik-masterklass-reel/cover.jpg",
     "caption": "🎨 Qalam va rang bir xonada uchrashganda nima bo'ladi? Videoda ko'ring.\n\n25-noyabr kuni Ilm Chashmalarida xattotlik masterklassi bo'lib o'tdi. Ustoz xattotlik sirlarini o'rgatdi, o'z tajribalari bilan o'rtoqlashdi va bu san'at orqali daromad qilish yo'llarini tushuntirdi.\n\nDars jarayonida kanvasga fon ranglari berildi, so'ng Ka'ba surati chizilib, oq naqshlar bilan bezatildi. Dars oxirida har bir ishtirokchi o'z asarini yaratdi.\n\nKeyingi masterklassda siz ham qalam ushlab ko'rishni xohlaysizmi? Administratorga murojaat qiling 📞 73 240-00-25 🌿",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Command '['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', '/home/runner/work/azon-publisher/azon-publisher/media/xattotlik-masterklass-reel/reel.mp4']' returned non-zero exit status 1."
   },
   {
     "id": "2026-11-28-ig-registon-tavakkul2-carousel",
@@ -3676,7 +3678,10 @@
       "media/registon-tavakkul2/08_45.jpg"
     ],
     "caption": "🌤 Allohga işonganingda anglaysan…\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18363765310221625",
+    "link": "https://www.instagram.com/p/DgScEozG-ny/",
+    "published_at": "2026-11-28T14:11:15.412844+00:00"
   },
   {
     "id": "2026-11-28-tg-registon-tavakkul2-album",
@@ -3696,6 +3701,9 @@
     ],
     "parse_mode": "HTML",
     "caption": "🌤 Allohga işonganingda anglaysan…\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "231",
+    "link": "bot chatiga albom yuborildi (8 ta rasm)",
+    "published_at": "2026-11-28T14:11:16.873963+00:00"
   }
 ]
