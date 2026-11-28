@@ -3584,7 +3584,9 @@
     "media": "media/mezana-shorts2/amr.mp4",
     "cover": "media/mezana-shorts2/amr.jpg",
     "caption": "Olti yoshli imom\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "User access is restricted (code 25)"
   },
   {
     "id": "2026-11-29-ig-mezana-shorts2-09",
@@ -3648,7 +3650,7 @@
     "caption": "🎨 Qalam va rang bir xonada uchrashganda nima bo'ladi? Videoda ko'ring.\n\n25-noyabr kuni Ilm Chashmalarida xattotlik masterklassi bo'lib o'tdi. Ustoz xattotlik sirlarini o'rgatdi, o'z tajribalari bilan o'rtoqlashdi va bu san'at orqali daromad qilish yo'llarini tushuntirdi.\n\nDars jarayonida kanvasga fon ranglari berildi, so'ng Ka'ba surati chizilib, oq naqshlar bilan bezatildi. Dars oxirida har bir ishtirokchi o'z asarini yaratdi.\n\nKeyingi masterklassda siz ham qalam ushlab ko'rishni xohlaysizmi? Administratorga murojaat qiling 📞 73 240-00-25 🌿",
     "trial": "MANUAL",
     "status": "pending",
-    "retries": 1,
+    "retries": 2,
     "last_error": "Command '['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', '/home/runner/work/azon-publisher/azon-publisher/media/xattotlik-masterklass-reel/reel.mp4']' returned non-zero exit status 1."
   },
   {
