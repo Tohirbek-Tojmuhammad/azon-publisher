@@ -3648,5 +3648,54 @@
     "caption": "🎨 Qalam va rang bir xonada uchrashganda nima bo'ladi? Videoda ko'ring.\n\n25-noyabr kuni Ilm Chashmalarida xattotlik masterklassi bo'lib o'tdi. Ustoz xattotlik sirlarini o'rgatdi, o'z tajribalari bilan o'rtoqlashdi va bu san'at orqali daromad qilish yo'llarini tushuntirdi.\n\nDars jarayonida kanvasga fon ranglari berildi, so'ng Ka'ba surati chizilib, oq naqshlar bilan bezatildi. Dars oxirida har bir ishtirokchi o'z asarini yaratdi.\n\nKeyingi masterklassda siz ham qalam ushlab ko'rishni xohlaysizmi? Administratorga murojaat qiling 📞 73 240-00-25 🌿",
     "trial": "MANUAL",
     "status": "pending"
+  },
+  {
+    "id": "2026-11-28-ig-registon-tavakkul2-carousel",
+    "at": "2026-11-28T14:09:21+00:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "carousel",
+    "media": [
+      "media/registon-tavakkul2/01.jpg",
+      "media/registon-tavakkul2/02.jpg",
+      "media/registon-tavakkul2/03.jpg",
+      "media/registon-tavakkul2/04.jpg",
+      "media/registon-tavakkul2/05.jpg",
+      "media/registon-tavakkul2/06.jpg",
+      "media/registon-tavakkul2/07.jpg",
+      "media/registon-tavakkul2/08.jpg"
+    ],
+    "media_45": [
+      "media/registon-tavakkul2/01_45.jpg",
+      "media/registon-tavakkul2/02_45.jpg",
+      "media/registon-tavakkul2/03_45.jpg",
+      "media/registon-tavakkul2/04_45.jpg",
+      "media/registon-tavakkul2/05_45.jpg",
+      "media/registon-tavakkul2/06_45.jpg",
+      "media/registon-tavakkul2/07_45.jpg",
+      "media/registon-tavakkul2/08_45.jpg"
+    ],
+    "caption": "🌤 Allohga işonganingda anglaysan…\n\n@registon.tv",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-28-tg-registon-tavakkul2-album",
+    "at": "2026-11-28T14:09:21+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-tavakkul2/01.jpg",
+      "media/registon-tavakkul2/02.jpg",
+      "media/registon-tavakkul2/03.jpg",
+      "media/registon-tavakkul2/04.jpg",
+      "media/registon-tavakkul2/05.jpg",
+      "media/registon-tavakkul2/06.jpg",
+      "media/registon-tavakkul2/07.jpg",
+      "media/registon-tavakkul2/08.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "🌤 Allohga işonganingda anglaysan…\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
   }
 ]
