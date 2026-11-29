@@ -234,5 +234,17 @@
   "doneAt": "2026-11-28T14:02:41.640Z",
   "updatedAt": "2026-11-28T14:02:41.711Z",
   "updatedBy": "app"
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-11-29T06:44:37.223Z",
+  "id": "runway-mezana-2026-12-01",
+  "title": "Mezana uchun yangi postlar tayyorlash",
+  "due": "2026-12-01",
+  "from": "Claude",
+  "project": "Mezana",
+  "note": "Instagram navbatidagi oxirgi Mezana posti 1-dekabr 18:00 (Istanbul) da chiqadi.",
+  "claudeCan": true,
+  "claudeDraft": null
  }
 ]
