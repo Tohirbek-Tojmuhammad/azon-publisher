@@ -1,0 +1,24 @@
+{
+ "upsert": [
+  {
+   "id": "t-20261129-fkor",
+   "title": "Furqat filiali: Koreys tili yo'nalishi reklamasi",
+   "due": null,
+   "from": "Nilufarxon Abduhalimova",
+   "project": "Ilm Chashmalari",
+   "note": "Furqat filialida koreys tili yo'nalishi boshlandi, reklama qilib berish so'raldi. Post matni tayyor; dars kunlari, vaqti, narxi va ustoz ismi ma'lum bo'lsa qo'shish mumkin.",
+   "claudeCan": true,
+   "claudeDraft": "Rasmli post (1080x1440, brend yashil #009607):\nSarlavha: \"Furqat filialimizda KOREYS TILI boshlandi! 🇰🇷\"\nPastida: \"Yangi guruhlarga qabul ochiq · Ilm Chashmalari, Furqat filiali\"\n\nCaption:\n🇰🇷 Furqat filialimizda yangi yo'nalish — Koreys tili!\n\nKoreys tilini o'rganishni orzu qilganmisiz? Endi buning uchun uzoqqa borish shart emas. Ilm Chashmalari Furqat filialida koreys tili kurslari boshlandi.\n\n✅ Noldan boshlovchilar uchun guruhlar\n✅ Tajribali ustoz va qulay sharoit\n✅ Hangul yozuvidan jonli muloqotgacha bosqichma-bosqich\n✅ TOPIK imtihoniga tayyorgarlik uchun mustahkam poydevor\n\nTil — yangi imkoniyatlar kaliti. Guruhlarda joylar cheklangan, hoziroq yoziling!\n\n📍 Ilm Chashmalari, Furqat filiali\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+   "status": "pending"
+  }
+ ],
+ "inbox_done": [
+  "1157950632-33"
+ ],
+ "send": [
+  {
+   "text": "Nilufarxon Furqat filialida <b>koreys tili</b> yo'nalishi boshlangani haqida reklama so'rabdi. Vazifani qo'shib, post matnini tayyorlab qo'ydim, ilovada ko'rasiz.\n\nDars kunlari, narxi yoki ustoz ismi ma'lum bo'lsa yozing, matnga qo'shaman.",
+   "app_button": true
+  }
+ ]
+}
