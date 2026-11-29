@@ -3712,5 +3712,21 @@
     "media_id": "231",
     "link": "bot chatiga albom yuborildi (8 ta rasm)",
     "published_at": "2026-11-28T14:11:16.873963+00:00"
+  },
+  {
+    "id": "2026-11-29-tg-ilm-koreys-furqat",
+    "at": "2026-11-29T10:20:00+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/koreys-furqat/01.jpg",
+      "media/koreys-furqat/02.jpg",
+      "media/koreys-furqat/03.jpg",
+      "media/koreys-furqat/04.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "🇰🇷 <b>Ilm Chashmalari Furqat filialida koreys tilidan yangi guruhlar ochildi</b>\n\nKoreys tilini bilish kelajakda Koreyada o'qish yoki ishlash, texnologiya, biznes yo'nalishlarida yangi imkoniyatlar topish, rezyumeni kuchli qo'shimcha til bilan boyitish, shuningdek, kino, musiqani asl tilida tushunish uchun katta ustunlik beradi.\n\nUshbu darslar o'quvchilar, talabalar, Koreyaga safar rejalashtirganlar bilan birga yangi xorijiy tilni puxta o'rganishni maqsad qilgan barcha uchun mos keladi ✨\n\nGuruhlarga ro'yxatdan o'tish uchun administratorga murojaat qiling 📩\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+    "status": "pending"
   }
 ]
