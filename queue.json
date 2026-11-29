@@ -3728,5 +3728,39 @@
     "parse_mode": "HTML",
     "caption": "🇰🇷 <b>Ilm Chashmalari Furqat filialida koreys tilidan yangi guruhlar ochildi</b>\n\nKoreys tilini bilish kelajakda Koreyada o'qish yoki ishlash, texnologiya, biznes yo'nalishlarida yangi imkoniyatlar topish, rezyumeni kuchli qo'shimcha til bilan boyitish, shuningdek, kino, musiqani asl tilida tushunish uchun katta ustunlik beradi.\n\nUshbu darslar o'quvchilar, talabalar, Koreyaga safar rejalashtirganlar bilan birga yangi xorijiy tilni puxta o'rganishni maqsad qilgan barcha uchun mos keladi ✨\n\nGuruhlarga ro'yxatdan o'tish uchun administratorga murojaat qiling 📩\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
     "status": "pending"
+  },
+  {
+    "id": "2026-11-29-tg-mezana-odob",
+    "at": "2026-11-29T13:40:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-odob/1.jpg",
+      "media/mezana-odob/2.jpg",
+      "media/mezana-odob/3.jpg",
+      "media/mezana-odob/4.jpg",
+      "media/mezana-odob/5.jpg",
+      "media/mezana-odob/6.jpg"
+    ],
+    "caption": "Talabaning odoblari\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-11-29-ig-mezana-odob",
+    "at": "2026-11-29T16:30:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-odob/1.jpg",
+      "media/mezana-odob/2.jpg",
+      "media/mezana-odob/3.jpg",
+      "media/mezana-odob/4.jpg",
+      "media/mezana-odob/5.jpg",
+      "media/mezana-odob/6.jpg"
+    ],
+    "caption": "Talabaning odoblari\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
