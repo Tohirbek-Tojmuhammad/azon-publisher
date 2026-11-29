@@ -3805,5 +3805,22 @@
     ],
     "caption": "Olimni yetishtirgan buyuk ayol\n\n@mezanaakademiyasi",
     "status": "pending"
+  },
+  {
+    "id": "2026-11-29-tg-mezana-ibn-hajar-v2",
+    "at": "2026-11-29T14:10:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-ibn-hajar/1.jpg",
+      "media/mezana-ibn-hajar/2.jpg",
+      "media/mezana-ibn-hajar/3.jpg",
+      "media/mezana-ibn-hajar/4.jpg",
+      "media/mezana-ibn-hajar/5.jpg",
+      "media/mezana-ibn-hajar/6.jpg"
+    ],
+    "caption": "Olimni yetishtirgan buyuk ayol\n\n@mezanauz",
+    "status": "pending"
   }
 ]
