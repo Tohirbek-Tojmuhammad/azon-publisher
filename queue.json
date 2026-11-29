@@ -3905,5 +3905,39 @@
     ],
     "caption": "Ilm yo‘lidagi shoshqaloqlik kasali\n\n@mezanaakademiyasi",
     "status": "pending"
+  },
+  {
+    "id": "2026-11-29-tg-mezana-javziy",
+    "at": "2026-11-29T17:57:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-javziy/1.jpg",
+      "media/mezana-javziy/2.jpg",
+      "media/mezana-javziy/3.jpg",
+      "media/mezana-javziy/4.jpg",
+      "media/mezana-javziy/5.jpg",
+      "media/mezana-javziy/6.jpg"
+    ],
+    "caption": "Ilm yo‘lidagi qotgan non\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-07-ig-mezana-javziy",
+    "at": "2026-12-07T16:30:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-javziy/1.jpg",
+      "media/mezana-javziy/2.jpg",
+      "media/mezana-javziy/3.jpg",
+      "media/mezana-javziy/4.jpg",
+      "media/mezana-javziy/5.jpg",
+      "media/mezana-javziy/6.jpg"
+    ],
+    "caption": "Ilm yo‘lidagi qotgan non\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
