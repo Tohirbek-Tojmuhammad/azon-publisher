@@ -112,7 +112,7 @@
   "updatedBy": "app"
  },
  {
-  "status": "pending",
+  "status": "cancelled",
   "createdAt": "2026-11-18T17:44:03.732Z",
   "id": "t-20261118-oyov",
   "title": "Oyning eng yaxshi o'quvchisi uchun AI video tayyorlash",
@@ -121,7 +121,10 @@
   "note": "Yana bir oyning eng yaxshi o'quvchisi bor. Ism, rasm va yutuqlari kerak.",
   "claudeCan": false,
   "claudeDraft": null,
-  "from": "Tohirbek (o'zi)"
+  "from": "Tohirbek (o'zi)",
+  "doneAt": "2026-11-29T06:54:55.182Z",
+  "updatedAt": "2026-11-29T06:54:55.238Z",
+  "updatedBy": "app"
  },
  {
   "status": "done",
@@ -150,7 +153,7 @@
   "updatedAt": "2026-11-19T17:43:01.375Z"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-11-21T06:43:35.213Z",
   "id": "t-20261121-ypsr",
   "title": "Yaypan filiali: Rus tili sertifikati bo'yicha 2 ta rasmli tabrik posti",
@@ -159,7 +162,10 @@
   "project": "Ilm Chashmalari",
   "note": "Davlatova Dilnavozxon, 10-sinf, Rus tili va adabiyoti C+ (51,31 ball, 78,94%), 5 oy tayyorlangan. 1-rasm sarlavha, 2-rasm sertifikat. Sertifikat rasmi botda (1157950632-13). Matn tayyor.",
   "claudeCan": true,
-  "claudeDraft": "1-rasm (sarlavha):\nTABRIKLAYMIZ! 🎉\nDavlatova Dilnavozxon\nRus tili va adabiyoti — C+ sertifikat\n10-sinf o'quvchisi · 5 oylik tayyorgarlik · Yaypan filiali\n\n2-rasm: sertifikat (shaxsiy kod va QR kodni yashirish tavsiya etiladi)\n\nCaption:\n🎉 Yaypan filialimizdan yana bir yutuq!\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi (78,94%). Bu natijaga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnatlari uchun rahmat! Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Ilm Chashmalari Yaypan filialida sizni kutamiz.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC"
+  "claudeDraft": "1-rasm (sarlavha):\nTABRIKLAYMIZ! 🎉\nDavlatova Dilnavozxon\nRus tili va adabiyoti — C+ sertifikat\n10-sinf o'quvchisi · 5 oylik tayyorgarlik · Yaypan filiali\n\n2-rasm: sertifikat (shaxsiy kod va QR kodni yashirish tavsiya etiladi)\n\nCaption:\n🎉 Yaypan filialimizdan yana bir yutuq!\n\n10-sinf o'quvchimiz Davlatova Dilnavozxon Rus tili va adabiyoti fanidan milliy sertifikatni C+ darajada qo'lga kiritdi (78,94%). Bu natijaga u atigi 5 oylik tayyorgarlik bilan erishdi.\n\nDilnavozxonni chin qalbdan tabriklaymiz, ustozlarimizga esa mehnatlari uchun rahmat! Keyingi marralar bundan ham baland bo'lsin 💚\n\nFarzandingizni ham sertifikatga tayyorlamoqchimisiz? Ilm Chashmalari Yaypan filialida sizni kutamiz.\n\n👨‍💻 @ilmchashmalari_admin\n📞 73 240-00-25\n\n@IlmChashmalari_LC",
+  "doneAt": "2026-11-29T06:55:04.427Z",
+  "updatedAt": "2026-11-29T06:55:04.475Z",
+  "updatedBy": "app"
  },
  {
   "status": "done",
