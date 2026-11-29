@@ -3868,5 +3868,39 @@
     ],
     "caption": "Qalb xotirjamligining asl ildizi\n\n@mezanaakademiyasi",
     "status": "pending"
+  },
+  {
+    "id": "2026-11-29-tg-mezana-shoshqaloqlik",
+    "at": "2026-11-29T17:39:00+03:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/mezana-shoshqaloqlik/1.jpg",
+      "media/mezana-shoshqaloqlik/2.jpg",
+      "media/mezana-shoshqaloqlik/3.jpg",
+      "media/mezana-shoshqaloqlik/4.jpg",
+      "media/mezana-shoshqaloqlik/5.jpg",
+      "media/mezana-shoshqaloqlik/6.jpg"
+    ],
+    "caption": "Ilm yo‘lidagi shoshqaloqlik kasali\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-05-ig-mezana-shoshqaloqlik",
+    "at": "2026-12-05T16:30:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-shoshqaloqlik/1.jpg",
+      "media/mezana-shoshqaloqlik/2.jpg",
+      "media/mezana-shoshqaloqlik/3.jpg",
+      "media/mezana-shoshqaloqlik/4.jpg",
+      "media/mezana-shoshqaloqlik/5.jpg",
+      "media/mezana-shoshqaloqlik/6.jpg"
+    ],
+    "caption": "Ilm yo‘lidagi shoshqaloqlik kasali\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
