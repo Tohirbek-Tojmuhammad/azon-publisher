@@ -280,5 +280,17 @@
   "note": "Publisher navbatidagi oxirgi Registon reels bugun 20:30 (Toshkent) da chiqadi.",
   "claudeCan": false,
   "claudeDraft": null
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-01T06:43:05.741Z",
+  "id": "runway-ilm_chashmalari-2026-12-03",
+  "title": "Ilm Chashmalari uchun yangi postlar tayyorlash",
+  "due": "2026-12-03",
+  "project": "Ilm Chashmalari",
+  "from": "Claude",
+  "note": "Instagram navbatidagi oxirgi Ilm Chashmalari reels 3-dekabr 18:00 (Toshkent) da chiqadi: \"Har kuni 1 daqiqa – arab harflari\" 6-dars (ha). Keyingisi 7-dars (xo), 8 (dal), 9 (zal).",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
