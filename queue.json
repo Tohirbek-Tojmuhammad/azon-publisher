@@ -3887,8 +3887,8 @@
       "media/mezana-halol/6.jpg"
     ],
     "caption": "Qalb xotirjamligining asl ildizi\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
