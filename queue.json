@@ -3492,8 +3492,8 @@
     "cover": "media/arab-harf-06-ha/cover.jpg",
     "caption": "📖 Har kuni 1 daqiqa: arab harflarini o'rganamiz. 6-dars, ha!\n\nHayot, hikmat, hurmat so'zlari aynan shu harf bilan boshlanadi. Ha jimga o'xshaydi, lekin nuqtasi yo'q, tovushi esa tomoqdan chiqadi. Videoda sut, tosh, ot misollarini ko'rasiz.\n\nBugungi vazifa: hani besh marta yozing, nafasni sezib ayting. Ertaga yettinchi harf, xa bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling 📞 73 240-00-25",
     "trial": "MANUAL",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: cover.jpg"
   },
   {
@@ -3888,7 +3888,7 @@
     ],
     "caption": "Qalb xotirjamligining asl ildizi\n\n@mezanaakademiyasi",
     "status": "pending",
-    "retries": 1,
+    "retries": 2,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
