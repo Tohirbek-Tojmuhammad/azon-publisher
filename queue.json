@@ -3493,7 +3493,7 @@
     "caption": "📖 Har kuni 1 daqiqa: arab harflarini o'rganamiz. 6-dars, ha!\n\nHayot, hikmat, hurmat so'zlari aynan shu harf bilan boshlanadi. Ha jimga o'xshaydi, lekin nuqtasi yo'q, tovushi esa tomoqdan chiqadi. Videoda sut, tosh, ot misollarini ko'rasiz.\n\nBugungi vazifa: hani besh marta yozing, nafasni sezib ayting. Ertaga yettinchi harf, xa bilan davom etamiz 🌿\n\nArab tilini noldan, tajribali ustoz bilan o'rganmoqchimisiz? Administratorga murojaat qiling 📞 73 240-00-25",
     "trial": "MANUAL",
     "status": "pending",
-    "retries": 1,
+    "retries": 2,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: cover.jpg"
   },
   {
@@ -3887,7 +3887,9 @@
       "media/mezana-halol/6.jpg"
     ],
     "caption": "Qalb xotirjamligining asl ildizi\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
     "id": "2026-11-29-tg-mezana-shoshqaloqlik",
