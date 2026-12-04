@@ -3643,9 +3643,9 @@
     "media": "media/mezana-shorts2/11.mp4",
     "cover": "media/mezana-shorts2/11.jpg",
     "caption": "Qaytarib yuborilgan hadya\n\n@mezanaakademiyasi",
-    "status": "pending",
+    "status": "error",
     "trial": "MANUAL",
-    "retries": 2,
+    "retries": 3,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 11.jpg"
   },
   {
