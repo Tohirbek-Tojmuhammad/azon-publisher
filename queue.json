@@ -3645,7 +3645,7 @@
     "caption": "Qaytarib yuborilgan hadya\n\n@mezanaakademiyasi",
     "status": "pending",
     "trial": "MANUAL",
-    "retries": 1,
+    "retries": 2,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 11.jpg"
   },
   {
