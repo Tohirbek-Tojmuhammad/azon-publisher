@@ -3644,7 +3644,9 @@
     "cover": "media/mezana-shorts2/11.jpg",
     "caption": "Qaytarib yuborilgan hadya\n\n@mezanaakademiyasi",
     "status": "pending",
-    "trial": "MANUAL"
+    "trial": "MANUAL",
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 11.jpg"
   },
   {
     "id": "2026-11-28-ig-ilm-xattotlik-masterklass-reel",
