@@ -4056,5 +4056,22 @@
     "media_id": "18118422670850894",
     "link": "https://www.instagram.com/p/DgXu10ZDoYN/",
     "published_at": "2026-11-30T15:31:18.457034+00:00"
+  },
+  {
+    "id": "2026-12-04-tg-registon-abu-jahl-album",
+    "at": "2026-12-04T09:38:08+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "album",
+    "media": [
+      "media/registon-abu-jahl/01.jpg",
+      "media/registon-abu-jahl/02.jpg",
+      "media/registon-abu-jahl/03.jpg",
+      "media/registon-abu-jahl/04.jpg",
+      "media/registon-abu-jahl/05.jpg"
+    ],
+    "parse_mode": "HTML",
+    "caption": "🌙 Ilmli sanalgan odamga nega \"johillik otasi\" degan nom berildi?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
   }
 ]
