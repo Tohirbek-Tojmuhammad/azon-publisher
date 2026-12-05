@@ -3928,8 +3928,8 @@
       "media/mezana-shoshqaloqlik/6.jpg"
     ],
     "caption": "Ilm yo‘lidagi shoshqaloqlik kasali\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
