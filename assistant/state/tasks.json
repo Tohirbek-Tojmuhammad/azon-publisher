@@ -292,5 +292,17 @@
   "note": "Instagram navbatidagi oxirgi Ilm Chashmalari reels 3-dekabr 18:00 (Toshkent) da chiqadi: \"Har kuni 1 daqiqa – arab harflari\" 6-dars (ha). Keyingisi 7-dars (xo), 8 (dal), 9 (zal).",
   "claudeCan": false,
   "claudeDraft": null
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-07T06:43:21.783Z",
+  "id": "runway-mezana-2026-12-09",
+  "title": "Mezana uchun yangi postlar tayyorlash",
+  "due": "2026-12-09",
+  "from": "Claude",
+  "project": "Mezana",
+  "note": "Navbatdagi oxirgi Mezana posti 9-dekabr 16:30 (Istanbul) da chiqadi.",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
