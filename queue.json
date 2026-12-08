@@ -3967,8 +3967,8 @@
       "media/mezana-javziy/6.jpg"
     ],
     "caption": "Ilm yo‘lidagi qotgan non\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
