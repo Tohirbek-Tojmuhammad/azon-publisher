@@ -3967,7 +3967,9 @@
       "media/mezana-javziy/6.jpg"
     ],
     "caption": "Ilm yo‘lidagi qotgan non\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
     "id": "2026-11-30-tg-mezana-buxoro-onalari",
