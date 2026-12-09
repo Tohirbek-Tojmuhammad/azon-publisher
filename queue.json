@@ -4006,7 +4006,9 @@
       "media/mezana-buxoro-onalari/6.jpg"
     ],
     "caption": "Buxoro onalarining ostonadagi nasihati\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   },
   {
     "id": "2026-11-30-tg-registon-qaniydi-album",
