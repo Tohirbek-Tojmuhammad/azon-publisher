@@ -304,5 +304,17 @@
   "note": "Navbatdagi oxirgi Mezana posti 9-dekabr 16:30 (Istanbul) da chiqadi.",
   "claudeCan": false,
   "claudeDraft": null
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-13T17:42:29.216Z",
+  "id": "runway-mezana-2026-12-14",
+  "title": "Mezana uchun yangi postlar tayyorlash",
+  "due": "2026-12-14",
+  "from": "Claude",
+  "project": "Mezana",
+  "note": "Navbatdagi oxirgi post (Abu G'udda karuseli) 14-dekabr 16:30 da chiqadi.",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
