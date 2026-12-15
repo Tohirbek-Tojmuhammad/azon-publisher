@@ -4129,7 +4129,10 @@
     "cover": "media/arab-shorts/02.jpg",
     "parse_mode": "HTML",
     "caption": "✒️ Битта нуқта кўзни кўр қилади\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "299",
+    "link": "bot chatiga yuborildi (5.6 MB)",
+    "published_at": "2026-12-15T18:07:11.252231+00:00"
   },
   {
     "id": "2026-12-15-tg-arab-short03",
@@ -4141,6 +4144,9 @@
     "cover": "media/arab-shorts/03.jpg",
     "parse_mode": "HTML",
     "caption": "🌿 Аллоҳни кўриб тургандек яшаш\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "300",
+    "link": "bot chatiga yuborildi (18.2 MB)",
+    "published_at": "2026-12-15T18:07:17.402774+00:00"
   }
 ]
