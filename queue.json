@@ -4100,6 +4100,8 @@
       "media/mezana-abu-gudda/6.jpg"
     ],
     "caption": "Olimning bir kuni qanday o‘tardi?\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
   }
 ]
