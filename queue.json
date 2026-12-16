@@ -3636,17 +3636,15 @@
   },
   {
     "id": "2026-12-01-ig-mezana-shorts2-11",
-    "at": "2026-12-04T18:00:00+03:00",
+    "at": "2026-12-17T18:00:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "reel",
     "media": "media/mezana-shorts2/11.mp4",
     "cover": "media/mezana-shorts2/11.jpg",
     "caption": "Qaytarib yuborilgan hadya\n\n@mezanaakademiyasi",
-    "status": "error",
-    "trial": "MANUAL",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 11.jpg"
+    "status": "pending",
+    "trial": "MANUAL"
   },
   {
     "id": "2026-11-28-ig-ilm-xattotlik-masterklass-reel",
@@ -3876,7 +3874,7 @@
   },
   {
     "id": "2026-12-03-ig-mezana-halol",
-    "at": "2026-12-03T16:30:00+03:00",
+    "at": "2026-12-16T16:30:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "carousel",
@@ -3889,9 +3887,7 @@
       "media/mezana-halol/6.jpg"
     ],
     "caption": "Qalb xotirjamligining asl ildizi\n\n@mezanaakademiyasi",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-11-29-tg-mezana-shoshqaloqlik",
@@ -3915,7 +3911,7 @@
   },
   {
     "id": "2026-12-05-ig-mezana-shoshqaloqlik",
-    "at": "2026-12-05T16:30:00+03:00",
+    "at": "2026-12-18T16:30:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "carousel",
@@ -3928,9 +3924,7 @@
       "media/mezana-shoshqaloqlik/6.jpg"
     ],
     "caption": "Ilm yo‘lidagi shoshqaloqlik kasali\n\n@mezanaakademiyasi",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-11-29-tg-mezana-javziy",
@@ -3954,7 +3948,7 @@
   },
   {
     "id": "2026-12-07-ig-mezana-javziy",
-    "at": "2026-12-07T16:30:00+03:00",
+    "at": "2026-12-20T16:30:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "carousel",
@@ -3967,9 +3961,7 @@
       "media/mezana-javziy/6.jpg"
     ],
     "caption": "Ilm yo‘lidagi qotgan non\n\n@mezanaakademiyasi",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-11-30-tg-mezana-buxoro-onalari",
@@ -3993,7 +3985,7 @@
   },
   {
     "id": "2026-12-09-ig-mezana-buxoro-onalari",
-    "at": "2026-12-09T16:30:00+03:00",
+    "at": "2026-12-22T16:30:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "carousel",
@@ -4006,9 +3998,7 @@
       "media/mezana-buxoro-onalari/6.jpg"
     ],
     "caption": "Buxoro onalarining ostonadagi nasihati\n\n@mezanaakademiyasi",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-11-30-tg-registon-qaniydi-album",
@@ -4087,7 +4077,7 @@
   },
   {
     "id": "2026-12-14-ig-mezana-abu-gudda",
-    "at": "2026-12-14T16:30:00+03:00",
+    "at": "2026-12-24T16:30:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "carousel",
@@ -4100,9 +4090,7 @@
       "media/mezana-abu-gudda/6.jpg"
     ],
     "caption": "Olimning bir kuni qanday o‘tardi?\n\n@mezanaakademiyasi",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: 1.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-12-15-tg-arab-short01",
