@@ -39,10 +39,34 @@ def _is_image(url):
         return False
 
 
+PUBLIC_REPO = "Tohirbek-Tojmuhammad/azon-media"  # Tohirbek ruxsati bilan (2026-12-16) ochiq media repo
+
+
+def _github_public(path, kind):
+    """Rasm/video oldindan ochiq azon-media repo'ga (xuddi shu yo'l bilan) qo'yilgan bo'lsa,
+    GitHub Pages yoki raw havolasini qaytaradi."""
+    rel = os.path.relpath(os.path.abspath(path), os.path.dirname(os.path.abspath(__file__)))
+    owner, repo = PUBLIC_REPO.split("/")
+    for url in (f"https://{owner.lower()}.github.io/{repo}/{rel}",
+                f"https://raw.githubusercontent.com/{PUBLIC_REPO}/main/{rel}"):
+        try:
+            h = requests.get(url, timeout=120, headers={"User-Agent": "facebookexternalhit/1.1"}, stream=True)
+            ct = h.headers.get("content-type", "")
+            print(f"  github: {url} -> {h.status_code} {ct}")
+            if h.ok and ct.startswith(kind):
+                return url
+        except requests.RequestException as e:
+            print("  github xato:", e)
+    return None
+
+
 def host_public_video(path):
     """Unified Login (EAA) tokenlarida rupload ishlamaydi (ProcessingFailedError),
     shuning uchun video vaqtinchalik ochiq hostingga qo'yilib, video_url bilan beriladi
     (2026-11-07, Registon sinovida tasdiqlandi)."""
+    gh = _github_public(path, "video/")
+    if gh:
+        return gh
     data = open(path, "rb").read()
     ua = {"User-Agent": "Mozilla/5.0 (azon-publisher)"}
 
@@ -77,6 +101,9 @@ def host_public(path):
     """Repo yopiq, Meta esa rasmni ochiq URL orqali oladi. Tohirbek ruxsati bilan
     (2026-11-07) karusel rasmlari catbox.moe'ga (bo'lmasa litterbox, 24 soat) qo'yiladi
     va haqiqatan JPEG qaytarayotgani tekshiriladi."""
+    gh = _github_public(path, "image/")
+    if gh:
+        return gh
     name = os.path.basename(path)
     data = open(path, "rb").read()
     ua = {"User-Agent": "Mozilla/5.0 (azon-publisher)"}
