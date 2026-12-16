@@ -53,7 +53,7 @@ def _github_public(path, kind):
             h = requests.get(url, timeout=120, headers={"User-Agent": "facebookexternalhit/1.1"}, stream=True)
             ct = h.headers.get("content-type", "")
             print(f"  github: {url} -> {h.status_code} {ct}")
-            if h.ok and ct.startswith(kind):
+            if h.ok and (ct.startswith(kind) or (kind == "video/" and "octet-stream" in ct)):
                 return url
         except requests.RequestException as e:
             print("  github xato:", e)
