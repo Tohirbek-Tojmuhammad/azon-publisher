@@ -258,18 +258,6 @@
   "updatedBy": "app"
  },
  {
-  "status": "pending",
-  "createdAt": "2026-11-30T11:43:01.296Z",
-  "id": "runway-registon-2026-11-30",
-  "title": "Registon uchun yangi postlar tayyorlash",
-  "due": "2026-11-30",
-  "from": "Claude",
-  "project": "Registon",
-  "note": "Publisher navbatidagi oxirgi Registon reels bugun 20:30 (Toshkent) da chiqadi.",
-  "claudeCan": false,
-  "claudeDraft": null
- },
- {
   "status": "done",
   "createdAt": "2026-12-07T06:43:21.783Z",
   "id": "runway-mezana-2026-12-09",
@@ -301,25 +289,34 @@
   "status": "pending",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oreels",
-  "title": "Muhammad Odil domla: bugungi 3 ta reels (shaxsiy, moliya, arab tili)",
+  "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
   "due": "2026-12-16",
-  "from": "Tohirbek (o'zi)",
+  "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": "Doimiy ish: har kuni 3 ta reels, har sahifaga bittadan (muhammadodiluz, muhammadodiluzz, bayyinah_ilm). Boshida videodan qisqa qiziqarli jumla hook, keyin asosiy video. Muqovaga faqat domla rasmlari papkasidan foto; arab = #345741, moliya = #1B3A5C."
+  "note": "Doimiy ish: har kuni 3 ta reels, har sahifaga bittadan (muhammadodiluz, muhammadodiluzz, bayyinah_ilm). Boshida videodan qisqa qiziqarli jumla hook, keyin asosiy video. Muqovaga faqat domla rasmlari papkasidan foto; arab = #345741, moliya = #1B3A5C.",
+  "repeat": {
+   "type": "daily"
+  },
+  "updatedAt": "2026-12-16T10:58:10.884Z"
  },
  {
   "status": "pending",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oytub",
-  "title": "Muhammad Odil domla YouTube: ko'rsatuv montaji (haftada 2 ta)",
+  "title": "Muhammad Odil domla YouTube: ko'rsatuv montaji",
   "due": null,
-  "from": "Tohirbek (o'zi)",
+  "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": "Doimiy ish: haftada 2 ta uzun ko'rsatuv. Klassik montaj, yon oynalarda matn/diagramma, xira render yo'q."
+  "note": "Doimiy ish: haftada 2 ta uzun ko'rsatuv. Klassik montaj, yon oynalarda matn/diagramma, xira render yo'q.",
+  "repeat": {
+   "type": "weekly",
+   "count": 2
+  },
+  "updatedAt": "2026-12-16T10:58:10.884Z"
  },
  {
   "status": "pending",
@@ -337,13 +334,22 @@
   "status": "pending",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-rgps",
-  "title": "Registon: bugungi rasmli post",
+  "title": "Registon: kunlik kontent",
   "due": "2026-12-16",
-  "from": "Tohirbek (o'zi)",
+  "from": null,
   "project": "Registon",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": "1080x1440, STIX Two Text, Ahval uslubida; AI qilinganga o'xshamasin."
+  "note": "Mezana bilan bir xil grafik: bir kun rasmli post, bir kun reels. 1080x1440, STIX Two Text, Ahval uslubida; AI qilinganga o'xshamasin.",
+  "repeat": {
+   "type": "daily",
+   "labels": [
+    "rasmli post",
+    "reels"
+   ],
+   "anchor": "2026-12-16"
+  },
+  "updatedAt": "2026-12-16T10:58:10.884Z"
  },
  {
   "status": "pending",
@@ -356,5 +362,23 @@
   "claudeCan": false,
   "claudeDraft": null,
   "note": ""
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-16T10:58:10.884Z",
+  "id": "rep-mezana-kunlik",
+  "title": "Mezana: kunlik kontent",
+  "due": "2026-12-16",
+  "project": "Mezana",
+  "claudeCan": false,
+  "repeat": {
+   "type": "daily",
+   "labels": [
+    "rasmli post",
+    "reels"
+   ],
+   "anchor": "2026-12-16"
+  },
+  "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan."
  }
 ]
