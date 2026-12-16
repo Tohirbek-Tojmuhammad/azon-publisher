@@ -1,11 +1,5 @@
 {
  "owner_connected": true,
  "today": "2026-12-16",
- "applied": [
-  {
-   "op": "20261216T1106Z.json",
-   "status": 200,
-   "resp": "{\"ok\":true,\"tasks\":27,\"sent\":[]}"
-  }
- ]
+ "applied": []
 }
