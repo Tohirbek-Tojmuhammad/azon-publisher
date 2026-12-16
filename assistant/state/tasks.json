@@ -70,18 +70,6 @@
   "from": "Tohirbek (o'zi)"
  },
  {
-  "status": "pending",
-  "createdAt": "2026-11-18T17:44:03.732Z",
-  "id": "t-20261118-pulv",
-  "title": "Ilm Chashmalari \"markaz pullari\" reklama videosi: eslatib turish va montaj",
-  "due": null,
-  "project": "Ilm Chashmalari",
-  "note": "O'quvchilarni rag'batlantirish va moliyaviy savodxonlik uchun markaz pullari yo'lga qo'yilgan. Videoni olishlarini eslatib turish, kelganda montaj qilish. Ssenariy va caption qoralamasi tayyor.",
-  "claudeCan": true,
-  "claudeDraft": "Reklama video ssenariysi (30–40 soniya, taxminiy — tafsilotlarni aniqlashtirish kerak):\n\n[0–3s] HOOK (o'quvchi kameraga qog'oz pulni ko'rsatadi): \"Bu pulni men o'zim ishlab topdim!\"\n[3–10s] Darsdan lavhalar: o'quvchi to'g'ri javob beradi, ustoz unga markaz pulini beradi. Ovoz: \"Ilm Chashmalarida faol o'quvchilar maxsus markaz pullari bilan rag'batlantiriladi.\"\n[10–20s] O'quvchilar pullarini sanaydi, yig'adi. Ovoz: \"Darsga vaqtida kelish, uy vazifasi, faollik — har biri uchun pul. Bolalar pulni yig'ishni, rejalashtirishni va to'g'ri sarflashni o'rganadi.\"\n[20–30s] Pullarga sovg'a/narsa almashish lahzasi. Ovoz: \"Bu shunchaki o'yin emas — bu moliyaviy savodxonlikning birinchi darsi.\"\n[30–38s] Logo + aloqa: \"Ilm Chashmalari — bilim va tarbiya bir joyda. 📞 73 240-00-25\"\n\nCaption: Farzandingiz pulni qadrlashni bolalikdan o'rgansin 💡 Ilm Chashmalarida faol o'quvchilar maxsus markaz pullari bilan rag'batlantiriladi: ular yig'adi, rejalashtiradi va o'zi tanlagan narsaga sarflaydi. Bilim + moliyaviy savodxonlik = kelajakka ishonch.\n📞 73 240-00-25 | @IlmChashmalari_LC",
-  "from": "Tohirbek (o'zi)"
- },
- {
   "status": "done",
   "createdAt": "2026-11-18T17:44:03.732Z",
   "id": "t-20261118-rgyt",
@@ -282,39 +270,91 @@
   "claudeDraft": null
  },
  {
-  "status": "pending",
-  "createdAt": "2026-12-01T06:43:05.741Z",
-  "id": "runway-ilm_chashmalari-2026-12-03",
-  "title": "Ilm Chashmalari uchun yangi postlar tayyorlash",
-  "due": "2026-12-03",
-  "project": "Ilm Chashmalari",
-  "from": "Claude",
-  "note": "Instagram navbatidagi oxirgi Ilm Chashmalari reels 3-dekabr 18:00 (Toshkent) da chiqadi: \"Har kuni 1 daqiqa – arab harflari\" 6-dars (ha). Keyingisi 7-dars (xo), 8 (dal), 9 (zal).",
-  "claudeCan": false,
-  "claudeDraft": null
- },
- {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-12-07T06:43:21.783Z",
   "id": "runway-mezana-2026-12-09",
   "title": "Mezana uchun yangi postlar tayyorlash",
   "due": "2026-12-09",
   "from": "Claude",
   "project": "Mezana",
-  "note": "Navbatdagi oxirgi Mezana posti 9-dekabr 16:30 (Istanbul) da chiqadi.",
+  "note": "16-dekabr: yangi \"Mezana Telegram uchun yangi postlar\" vazifasiga ko'chirildi.",
   "claudeCan": false,
-  "claudeDraft": null
+  "claudeDraft": null,
+  "doneAt": "2026-12-16T10:52:00Z",
+  "updatedAt": "2026-12-16T10:52:25.713Z"
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-12-13T17:42:29.216Z",
   "id": "runway-mezana-2026-12-14",
   "title": "Mezana uchun yangi postlar tayyorlash",
   "due": "2026-12-14",
   "from": "Claude",
   "project": "Mezana",
-  "note": "Navbatdagi oxirgi post (Abu G'udda karuseli) 14-dekabr 16:30 da chiqadi.",
+  "note": "16-dekabr: Instagramda chiqmay qolgan postlar zahira bo'lib turibdi; Telegram vazifasi alohida qo'shildi.",
   "claudeCan": false,
-  "claudeDraft": null
+  "claudeDraft": null,
+  "doneAt": "2026-12-16T10:52:00Z",
+  "updatedAt": "2026-12-16T10:52:25.713Z"
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-oreels",
+  "title": "Muhammad Odil domla: bugungi 3 ta reels (shaxsiy, moliya, arab tili)",
+  "due": "2026-12-16",
+  "from": "Tohirbek (o'zi)",
+  "project": "Muhammad Odil domla",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "Doimiy ish: har kuni 3 ta reels, har sahifaga bittadan (muhammadodiluz, muhammadodiluzz, bayyinah_ilm). Boshida videodan qisqa qiziqarli jumla hook, keyin asosiy video. Muqovaga faqat domla rasmlari papkasidan foto; arab = #345741, moliya = #1B3A5C."
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-oytub",
+  "title": "Muhammad Odil domla YouTube: ko'rsatuv montaji (haftada 2 ta)",
+  "due": null,
+  "from": "Tohirbek (o'zi)",
+  "project": "Muhammad Odil domla",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "Doimiy ish: haftada 2 ta uzun ko'rsatuv. Klassik montaj, yon oynalarda matn/diagramma, xira render yo'q."
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-mztg",
+  "title": "Mezana Telegram uchun yangi postlar tayyorlash",
+  "due": "2026-12-16",
+  "from": "Tohirbek (o'zi)",
+  "project": "Mezana",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "Telegram postlari tugagan. Instagramda publisher tiqilib qolgani uchun chiqmay qolgan 6 ta post bor (3–14-dekabr: 5 ta karusel va 1 ta reels), ular bir necha kunlik zahira."
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-rgps",
+  "title": "Registon: bugungi rasmli post",
+  "due": "2026-12-16",
+  "from": "Tohirbek (o'zi)",
+  "project": "Registon",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "1080x1440, STIX Two Text, Ahval uslubida; AI qilinganga o'xshamasin."
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-rgyt",
+  "title": "Registon YouTube: bugun ko'rsatuv chiqarish",
+  "due": "2026-12-16",
+  "from": "Tohirbek (o'zi)",
+  "project": "Registon",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": ""
  }
 ]
