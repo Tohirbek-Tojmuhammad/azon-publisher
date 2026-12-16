@@ -123,11 +123,13 @@ function render(){
     const done=tasks.filter(t=>isClosed(t)&&!isRecent(t)).sort((a,b)=>(b.doneAt||"").localeCompare(a.doneAt||""));
     L.innerHTML=done.length?group("Arxiv","",done):`<div class="empty">Arxiv hozircha bo'sh</div>`;
   } else {
-    const by=k=>active.filter(t=>bucket(t)===k).sort((a,b)=>(a.due||"").localeCompare(b.due||"")||(a.createdAt||"").localeCompare(b.createdAt||""));
+    const we=(()=>{const d=new Date();const w=(d.getDay()+6)%7;d.setDate(d.getDate()+6-w);return ymd(d)})();const wk=active.filter(t=>t.repeat&&t.repeat.type==="weekly"&&bucket(t)==="later"&&t.due<=we);
+    const by=k=>active.filter(t=>bucket(t)===k&&!wk.includes(t)).sort((a,b)=>(a.due||"").localeCompare(b.due||"")||(a.createdAt||"").localeCompare(b.createdAt||""));
     let h="";
     const o=by("over"),t=by("today"),l=by("later"),n=by("nodate");
     if(o.length)h+=group("Muddati o'tgan","red",o);
     if(t.length)h+=group("Bugun","amber",t);
+    if(wk.length)h+=group("Shu hafta","",wk);
     if(l.length)h+=group("Keyingi kunlar","",l);
     if(n.length)h+=group("Muddatsiz","",n);
     const r=tasks.filter(t=>isClosed(t)&&isRecent(t)).sort((a,b)=>(b.doneAt||"").localeCompare(a.doneAt||""));
@@ -143,7 +145,9 @@ function card(t){
   const cls=done?"done":(b==="over"?"over":b==="today"?"today":"");
   let meta="";
   if(t.due&&!done) meta+=`<span class="pill ${b==="over"?"red":b==="today"?"amber":""}">📅 ${nice(t.due)}</span>`;
-  if(t.from) meta+=`<span class="pill">👤 ${esc(t.from)}</span>`;
+  if(t.repeatText&&!done) meta+=`<span class="pill blue">🔁 ${esc(t.repeatText)}</span>`;
+  if(t.missed&&!done) meta+=`<span class="pill red">${t.missed} kun o'tkazib yuborilgan</span>`;
+  if(t.from&&!t.repeat) meta+=`<span class="pill">👤 ${esc(t.from)}</span>`;
   if(t.project) meta+=`<span class="pill blue">${esc(t.project)}</span>`;
   if(t.moved) meta+=`<span class="pill">${t.moved} marta ko'chirilgan</span>`;
   if(t.status==="cancelled") meta+=`<span class="pill">Bekor qilingan</span>`;
@@ -164,7 +168,7 @@ function card(t){
     :`<button class="ic" data-a="resched" data-id="${t.id}" title="Boshqa kunga">📅</button><button class="ic" data-a="cancel" data-id="${t.id}" title="Bekor qilish">✕</button>`):"";
   return `<div class="task ${cls}">
     <button class="chk" ${canWrite?"":"disabled"} data-a="${done?"undo":"done"}" data-id="${t.id}" title="Bajarildi">${done?"✓":""}</button>
-    <div class="body"><div class="title">${esc(t.title)}</div>${t.note?`<div class="note">${esc(t.note)}</div>`:""}<div class="meta">${meta}</div>${draft}${rs}</div>
+    <div class="body"><div class="title">${esc(t.title)}${t.todayLabel&&!done?` <span style="color:var(--accent)">— ${esc(t.todayLabel)}</span>`:""}</div>${t.note?`<div class="note">${esc(t.note)}</div>`:""}<div class="meta">${meta}</div>${draft}${rs}</div>
     <div class="acts">${acts}</div></div>`;
 }
 
@@ -173,8 +177,10 @@ if(tgw){tgw.ready();tgw.expand();if(tgw.colorScheme==="dark")document.documentEl
 const INIT=tgw?tgw.initData:"";
 async function api(path,opt={}){const r=await fetch(path,{...opt,headers:{"content-type":"application/json","x-init-data":INIT}});if(!r.ok)throw new Error(r.status);return r.json()}
 async function save(id,patch){
-  const i=tasks.findIndex(t=>t.id===id); if(i>-1){tasks[i]={...tasks[i],...patch};render()}
-  try{await api("/api/task",{method:"POST",body:JSON.stringify({id,patch})});if(tgw&&tgw.HapticFeedback)tgw.HapticFeedback.impactOccurred("light")}
+  const i=tasks.findIndex(t=>t.id===id);
+  const special=i>-1&&(tasks[i].repeat||tasks[i].parent);
+  if(i>-1&&!special){tasks[i]={...tasks[i],...patch};render()}
+  try{const d=await api("/api/task",{method:"POST",body:JSON.stringify({id,patch})});if(d.tasks){tasks=d.tasks;render()}if(tgw&&tgw.HapticFeedback)tgw.HapticFeedback.impactOccurred("light")}
   catch(e){$("#status").textContent="Saqlanmadi, qayta urinib ko'ring."}
 }
 document.addEventListener("click",async e=>{

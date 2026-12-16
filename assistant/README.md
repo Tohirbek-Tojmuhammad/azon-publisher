@@ -13,3 +13,11 @@ Tohirbekning shaxsiy Telegram yordamchisi: topshiriqlarni qabul qiladi, mini ilo
  "remove":["t-..."], "inbox_done":["<chat>-<msg>"],
  "send":[{"text":"HTML matn","app_button":true}], "summary_now":false}
 ```
+
+## Takrorlanadigan vazifalar (`repeat`)
+Doimiy ishlar uchun vazifaga `repeat` qo'shiladi; bajarildi bosilganda nusxasi arxivga tushadi, asl vazifa keyingi sanaga o'tadi. O'tkazib yuborilgan kunlar to'planib qolmaydi, vazifa bugunga suriladi (`missed` hisoblanadi).
+- `{"type":"daily"}` — har kuni
+- `{"type":"interval","days":2,"anchor":"2026-12-16"}` — 2 kunda 1 (anchor kunidan boshlab)
+- `{"type":"weekly","count":2}` — haftada 2 marta (muddat: yakshanba, `weekDone` hisoblagich)
+- `"labels":["rasmli post","reels"], "anchor":"2026-12-16"` — navbat bilan almashadigan ish turi (`todayLabel`)
+Takroriy vazifani qayta qo'shma: mavjud `repeat` li vazifa bo'lsa, faqat uni yangila.

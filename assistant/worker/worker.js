@@ -40,6 +40,65 @@ function today() {
 function addDays(s, n) { const d = new Date(s + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); }
 const MONTHS = ["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"];
 function nice(s) { const [, m, d] = s.split("-").map(Number); return `${d}-${MONTHS[m - 1]}`; }
+// ---------- Takrorlanadigan vazifalar ----------
+// repeat: {type:"daily"} | {type:"interval",days:N,anchor:"YYYY-MM-DD"} | {type:"weekly",count:N}
+//         ixtiyoriy labels:["rasmli post","reels"], anchor — navbat bilan almashadigan ish turi
+const dayDiff = (a, b) => Math.round((Date.parse(b + "T12:00:00Z") - Date.parse(a + "T12:00:00Z")) / 864e5);
+function weekEnd(s) { const d = new Date(s + "T12:00:00Z"); const wd = (d.getUTCDay() + 6) % 7; return addDays(s, 6 - wd); }
+function occursOn(r, s) {
+  if (r.type === "interval") { const n = dayDiff(r.anchor || s, s); return n >= 0 && n % (r.days || 1) === 0; }
+  return true;
+}
+function nextFrom(r, s) { let d = s; for (let i = 0; i < 60 && !occursOn(r, d); i++) d = addDays(d, 1); return d; }
+function labelFor(t, s) {
+  const r = t.repeat; if (!r || !r.labels || !r.labels.length || !s) return null;
+  const step = r.type === "interval" ? (r.days || 1) : 1;
+  const n = Math.floor(dayDiff(r.anchor || s, s) / step);
+  return r.labels[((n % r.labels.length) + r.labels.length) % r.labels.length];
+}
+function repeatText(t) {
+  const r = t.repeat; if (!r) return null;
+  if (r.type === "daily") return "Har kuni";
+  if (r.type === "interval") return `${r.days} kunda 1`;
+  if (r.type === "weekly") return `Haftada ${r.count} marta (${t.weekDone || 0}/${r.count})`;
+  return null;
+}
+// O'tib ketgan takroriy vazifalarni bugunga suradi (qarz bo'lib to'planib qolmasin)
+function normalize(tasks) {
+  const t = today(); let changed = false;
+  for (const x of tasks) {
+    const r = x.repeat; if (!r || x.status !== "pending") continue;
+    if (r.type === "weekly") {
+      if (!x.due || x.due < t) { x.due = weekEnd(t); x.weekDone = 0; changed = true; }
+    } else if (!x.due || x.due < t) {
+      x.missed = (x.missed || 0) + (x.due ? 1 : 0); x.due = nextFrom(r, t); changed = true;
+    }
+    const lab = labelFor(x, x.due); if (lab !== (x.todayLabel ?? null)) { x.todayLabel = lab; changed = true; }
+  }
+  return changed;
+}
+async function loadTasks(env) {
+  const tasks = await getJ(env, "tasks", []);
+  if (normalize(tasks)) await putJ(env, "tasks", tasks);
+  return tasks;
+}
+// Takroriy vazifa bajarilganda: bajarilgan nusxa arxivga, asl vazifa keyingi sanaga
+function completeRepeat(tasks, t) {
+  const now = new Date().toISOString(), day = today(), r = t.repeat;
+  const copy = { ...t, id: `${t.id}@${day}`, parent: t.id, status: "done", doneAt: now,
+    title: t.todayLabel ? `${t.title} — ${t.todayLabel}` : t.title,
+    prev: { due: t.due, weekDone: t.weekDone || 0 } };
+  delete copy.repeat;
+  tasks.push(copy);
+  if (r.type === "weekly") {
+    t.weekDone = (t.weekDone || 0) + 1;
+    if (t.weekDone >= r.count) { t.due = addDays(weekEnd(day), 7); t.weekDone = 0; }
+  } else {
+    t.due = nextFrom(r, addDays(day, 1));
+  }
+  t.missed = 0; t.lastDoneAt = now; t.todayLabel = labelFor(t, t.due);
+}
+
 const escH = s => String(s ?? "").replace(/[&<>]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
 
 function appButton(env) {
@@ -55,11 +114,13 @@ function summary(tasks) {
   const nod = open.filter(x => !x.due);
   const ready = open.filter(x => x.claudeDraft);
   if (!open.length) return "☀️ Xayrli tong! Bugun kutib turgan vazifa yo'q.";
-  const line = x => `• ${escH(x.title)}${x.from ? ` <i>(${escH(x.from)})</i>` : ""}`;
+  const line = x => `• ${escH(x.title)}${x.todayLabel ? ` — <b>${escH(x.todayLabel)}</b>` : ""}${x.repeat?.type === "weekly" ? ` <i>(bu hafta ${x.weekDone || 0}/${x.repeat.count})</i>` : ""}${x.from && !x.repeat ? ` <i>(${escH(x.from)})</i>` : ""}`;
   let s = "☀️ <b>Xayrli tong! Bugungi ishlar:</b>\n";
   if (over.length) s += `\n🔴 <b>Muddati o'tgan</b>\n${over.map(x => line(x) + ` — ${nice(x.due)}`).join("\n")}\n`;
   if (tod.length) s += `\n🟠 <b>Bugun</b>\n${tod.map(line).join("\n")}\n`;
   if (tom.length) s += `\n🗓 <b>Ertaga</b>\n${tom.map(line).join("\n")}\n`;
+  const wk = open.filter(x => x.repeat?.type === "weekly" && x.due > tm && x.due <= weekEnd(t));
+  if (wk.length) s += `\n🔁 <b>Shu hafta</b>\n${wk.map(line).join("\n")}\n`;
   if (nod.length) s += `\n⚪️ Muddatsiz ishlar: ${nod.length} ta\n`;
   if (ready.length) s += `\n✅ Men tayyorlab qo'yganlarim: ${ready.length} ta, ilovada ko'rib chiqing.`;
   return s.trim();
@@ -68,7 +129,7 @@ function summary(tasks) {
 async function sendSummary(env) {
   const owner = await env.KV.get("owner");
   if (!owner) return;
-  const tasks = await getJ(env, "tasks", []);
+  const tasks = await loadTasks(env);
   await tg(env, "sendMessage", { chat_id: owner, text: summary(tasks), parse_mode: "HTML", reply_markup: appButton(env) });
 }
 
@@ -99,7 +160,7 @@ async function onUpdate(env, u) {
   if (owner !== chat) return; // begonalarga javob yo'q
 
   if (text === "/vazifalar" || text === "/bugun") {
-    const tasks = await getJ(env, "tasks", []);
+    const tasks = await loadTasks(env);
     await tg(env, "sendMessage", { chat_id: chat, text: summary(tasks), parse_mode: "HTML", reply_markup: appButton(env) });
     return;
   }
@@ -133,16 +194,27 @@ async function authApp(env, req) {
 
 async function onApi(env, req, url) {
   if (!(await authApp(env, req))) return json({ error: "ruxsat yo'q" }, 403);
-  if (req.method === "GET" && url.pathname === "/api/tasks") return json({ tasks: await getJ(env, "tasks", []), today: today() });
+  if (req.method === "GET" && url.pathname === "/api/tasks") return json({ tasks: (await loadTasks(env)).map(x => ({ ...x, repeatText: repeatText(x) })), today: today() });
   if (req.method === "POST" && url.pathname === "/api/task") {
     const { id, patch } = await req.json();
     const allowed = {};
     for (const k of ["status", "due", "moved", "doneAt"]) if (k in patch) allowed[k] = patch[k];
     const tasks = await getJ(env, "tasks", []);
     const t = tasks.find(x => x.id === id); if (!t) return json({ error: "topilmadi" }, 404);
-    Object.assign(t, allowed, { updatedAt: new Date().toISOString(), updatedBy: "app" });
+    if (t.repeat && allowed.status === "done") {
+      completeRepeat(tasks, t);
+    } else if (t.parent && allowed.status === "pending") {
+      // takroriy vazifaning bajarilgan nusxasini qaytarish: asl vazifani avvalgi holatga
+      const p = tasks.find(x => x.id === t.parent);
+      if (p && t.prev) { p.due = t.prev.due; p.weekDone = t.prev.weekDone; p.todayLabel = labelFor(p, p.due); }
+      tasks.splice(tasks.indexOf(t), 1);
+    } else {
+      Object.assign(t, allowed, { updatedAt: new Date().toISOString(), updatedBy: "app" });
+      if (t.repeat && allowed.due) t.todayLabel = labelFor(t, t.due);
+    }
+    normalize(tasks);
     await putJ(env, "tasks", tasks);
-    return json({ ok: true, task: t });
+    return json({ ok: true, tasks: tasks.map(x => ({ ...x, repeatText: repeatText(x) })) });
   }
   return json({ error: "noma'lum" }, 404);
 }
@@ -152,7 +224,7 @@ async function onAdmin(env, req, url) {
   const { admin } = await keys(env);
   if (req.headers.get("x-admin") !== admin) return json({ error: "ruxsat yo'q" }, 403);
   if (url.pathname === "/admin/export") {
-    return json({ owner: await env.KV.get("owner"), tasks: await getJ(env, "tasks", []), inbox: await getJ(env, "inbox", []), today: today() });
+    return json({ owner: await env.KV.get("owner"), tasks: await loadTasks(env), inbox: await getJ(env, "inbox", []), today: today() });
   }
   if (url.pathname === "/admin/file") {
     const r = await tg(env, "getFile", { file_id: url.searchParams.get("id") });
@@ -170,6 +242,7 @@ async function onAdmin(env, req, url) {
     }
     const rm = new Set(op.remove || []);
     const kept = tasks.filter(x => !rm.has(x.id));
+    normalize(kept);
     await putJ(env, "tasks", kept);
     if (op.inbox_done?.length) {
       const done = new Set(op.inbox_done);
