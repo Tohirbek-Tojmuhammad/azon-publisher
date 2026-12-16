@@ -290,7 +290,7 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oreels",
   "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
-  "due": "2026-12-16",
+  "due": "2026-12-17",
   "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
@@ -299,14 +299,17 @@
   "repeat": {
    "type": "daily"
   },
-  "updatedAt": "2026-12-16T10:58:10.884Z"
+  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "missed": 0,
+  "lastDoneAt": "2026-12-16T11:00:06.163Z",
+  "todayLabel": null
  },
  {
   "status": "pending",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oytub",
   "title": "Muhammad Odil domla YouTube: ko'rsatuv montaji",
-  "due": null,
+  "due": "2026-12-20",
   "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
@@ -316,7 +319,8 @@
    "type": "weekly",
    "count": 2
   },
-  "updatedAt": "2026-12-16T10:58:10.884Z"
+  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "weekDone": 0
  },
  {
   "status": "pending",
@@ -349,7 +353,8 @@
    ],
    "anchor": "2026-12-16"
   },
-  "updatedAt": "2026-12-16T10:58:10.884Z"
+  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "todayLabel": "rasmli post"
  },
  {
   "status": "pending",
@@ -379,6 +384,26 @@
    ],
    "anchor": "2026-12-16"
   },
-  "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan."
+  "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan.",
+  "todayLabel": "rasmli post"
+ },
+ {
+  "status": "done",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-oreels@2026-12-16",
+  "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
+  "due": "2026-12-16",
+  "from": null,
+  "project": "Muhammad Odil domla",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "Doimiy ish: har kuni 3 ta reels, har sahifaga bittadan (muhammadodiluz, muhammadodiluzz, bayyinah_ilm). Boshida videodan qisqa qiziqarli jumla hook, keyin asosiy video. Muqovaga faqat domla rasmlari papkasidan foto; arab = #345741, moliya = #1B3A5C.",
+  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "parent": "t-20261216-oreels",
+  "doneAt": "2026-12-16T11:00:06.163Z",
+  "prev": {
+   "due": "2026-12-16",
+   "weekDone": 0
+  }
  }
 ]
