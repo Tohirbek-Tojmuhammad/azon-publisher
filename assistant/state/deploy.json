@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-18T12:08:46.288784+00:00",
+  "at": "2026-12-16T10:58:08.140700+00:00",
   "steps": [
     {
       "step": "subdomain",
@@ -19,16 +19,16 @@
     {
       "step": "secret",
       "ok": true,
-      "info": "\n ⛅️ wrangler 4.86.0 (update available 4.164.0)\n──────────────────────────────────────────────\n🌀 Creating the secret for the Worker \"tohirbek-yordamchi\" \n✨ Success! Uploaded secret BOT_TOKEN\n"
+      "info": "\n ⛅️ wrangler 4.86.0 (update available 4.174.0)\n──────────────────────────────────────────────\n🌀 Creating the secret for the Worker \"tohirbek-yordamchi\" \n✨ Success! Uploaded secret BOT_TOKEN\n"
     },
     {
       "step": "setup",
       "ok": true,
-      "info": "{'webhook': {'ok': True, 'result': True, 'description': 'Webhook was set'}, 'bot': 'eslatmaishlarbot', 'owner': None}"
+      "info": "{'webhook': {'ok': True, 'result': True, 'description': 'Webhook is already set'}, 'bot': 'eslatmaishlarbot', 'owner': '1157950632'}"
     }
   ],
   "url": "https://tohirbek-yordamchi.tbek4041.workers.dev",
   "bot": "eslatmaishlarbot",
-  "owner_connected": false,
+  "owner_connected": true,
   "connect_link": "https://t.me/eslatmaishlarbot?start=b927ce20e3e1"
 }
