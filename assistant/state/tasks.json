@@ -290,7 +290,7 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oreels",
   "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
-  "due": "2026-12-17",
+  "due": "2026-12-18",
   "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
@@ -300,7 +300,7 @@
    "type": "daily"
   },
   "updatedAt": "2026-12-16T10:58:10.884Z",
-  "missed": 0,
+  "missed": 1,
   "lastDoneAt": "2026-12-16T11:00:06.163Z",
   "todayLabel": null
  },
@@ -339,7 +339,7 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-rgps",
   "title": "Registon: kunlik kontent",
-  "due": "2026-12-17",
+  "due": "2026-12-18",
   "from": null,
   "project": "Registon",
   "claudeCan": false,
@@ -354,8 +354,8 @@
    "anchor": "2026-12-16"
   },
   "updatedAt": "2026-12-16T10:58:10.884Z",
-  "todayLabel": "reels",
-  "missed": 1
+  "todayLabel": "rasmli post",
+  "missed": 2
  },
  {
   "status": "pending",
@@ -374,7 +374,7 @@
   "createdAt": "2026-12-16T10:58:10.884Z",
   "id": "rep-mezana-kunlik",
   "title": "Mezana: kunlik kontent",
-  "due": "2026-12-17",
+  "due": "2026-12-18",
   "project": "Mezana",
   "claudeCan": false,
   "repeat": {
@@ -386,8 +386,8 @@
    "anchor": "2026-12-16"
   },
   "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan.",
-  "todayLabel": "reels",
-  "missed": 1
+  "todayLabel": "rasmli post",
+  "missed": 2
  },
  {
   "status": "done",
