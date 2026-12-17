@@ -339,7 +339,7 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-rgps",
   "title": "Registon: kunlik kontent",
-  "due": "2026-12-16",
+  "due": "2026-12-17",
   "from": null,
   "project": "Registon",
   "claudeCan": false,
@@ -354,7 +354,8 @@
    "anchor": "2026-12-16"
   },
   "updatedAt": "2026-12-16T10:58:10.884Z",
-  "todayLabel": "rasmli post"
+  "todayLabel": "reels",
+  "missed": 1
  },
  {
   "status": "pending",
@@ -373,7 +374,7 @@
   "createdAt": "2026-12-16T10:58:10.884Z",
   "id": "rep-mezana-kunlik",
   "title": "Mezana: kunlik kontent",
-  "due": "2026-12-16",
+  "due": "2026-12-17",
   "project": "Mezana",
   "claudeCan": false,
   "repeat": {
@@ -385,7 +386,8 @@
    "anchor": "2026-12-16"
   },
   "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan.",
-  "todayLabel": "rasmli post"
+  "todayLabel": "reels",
+  "missed": 1
  },
  {
   "status": "done",
