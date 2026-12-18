@@ -3636,17 +3636,15 @@
   },
   {
     "id": "2026-12-01-ig-mezana-shorts2-11",
-    "at": "2026-12-17T18:00:00+03:00",
+    "at": "2026-12-19T18:00:00+03:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "reel",
     "media": "media/mezana-shorts2/11.mp4",
     "cover": "media/mezana-shorts2/11.jpg",
     "caption": "Qaytarib yuborilgan hadya\n\n@mezanaakademiyasi",
-    "status": "error",
-    "trial": "MANUAL",
-    "retries": 3,
-    "last_error": "Videoni ochiq hostingga qo'yib bo'lmadi"
+    "status": "pending",
+    "trial": "MANUAL"
   },
   {
     "id": "2026-11-28-ig-ilm-xattotlik-masterklass-reel",
