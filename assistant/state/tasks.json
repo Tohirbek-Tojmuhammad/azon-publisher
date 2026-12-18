@@ -323,7 +323,7 @@
   "weekDone": 0
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-mztg",
   "title": "Mezana Telegram uchun yangi postlar tayyorlash",
@@ -332,7 +332,10 @@
   "project": "Mezana",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": "Telegram postlari tugagan. Instagramda publisher tiqilib qolgani uchun chiqmay qolgan 6 ta post bor (3–14-dekabr: 5 ta karusel va 1 ta reels), ular bir necha kunlik zahira."
+  "note": "Telegram postlari tugagan. Instagramda publisher tiqilib qolgani uchun chiqmay qolgan 6 ta post bor (3–14-dekabr: 5 ta karusel va 1 ta reels), ular bir necha kunlik zahira.",
+  "doneAt": "2026-12-18T17:01:49.182Z",
+  "updatedAt": "2026-12-18T17:01:49.300Z",
+  "updatedBy": "app"
  },
  {
   "status": "pending",
