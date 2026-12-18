@@ -290,16 +290,16 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oreels",
   "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
-  "due": "2026-12-18",
+  "due": "2026-12-22",
   "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": "Doimiy ish: har kuni 3 ta reels, har sahifaga bittadan (muhammadodiluz, muhammadodiluzz, bayyinah_ilm). Boshida videodan qisqa qiziqarli jumla hook, keyin asosiy video. Muqovaga faqat domla rasmlari papkasidan foto; arab = #345741, moliya = #1B3A5C.",
+  "note": "Uchala kanalga reels hamda Telegram uchun video, matn, rasmlar 22–23-dekabrgacha rejalashtirilgan (shaxsiy 23-dek, moliya va arab tili 22-dek). Keyingi kunlar uchun 22-dekabrgacha tayyorlash kerak.",
   "repeat": {
    "type": "daily"
   },
-  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "updatedAt": "2026-12-18T16:59:09.945Z",
   "missed": 1,
   "lastDoneAt": "2026-12-16T11:00:06.163Z",
   "todayLabel": null
@@ -314,12 +314,12 @@
   "project": "Muhammad Odil domla",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": "Doimiy ish: haftada 2 ta uzun ko'rsatuv. Klassik montaj, yon oynalarda matn/diagramma, xira render yo'q.",
+  "note": "Doimiy ish: haftada 2 ta uzun ko'rsatuv. Klassik montaj, yon oynalarda matn/diagramma, xira render yo'q. 18-dekabr holati: katta ko'rsatuvlar montaji qolgan.",
   "repeat": {
    "type": "weekly",
    "count": 2
   },
-  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "updatedAt": "2026-12-18T16:59:09.945Z",
   "weekDone": 0
  },
  {
@@ -361,13 +361,14 @@
   "status": "pending",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-rgyt",
-  "title": "Registon YouTube: bugun ko'rsatuv chiqarish",
-  "due": "2026-12-16",
+  "title": "Registon YouTube: ko'rsatuv chiqarish",
+  "due": "2026-12-19",
   "from": "Tohirbek (o'zi)",
   "project": "Registon",
   "claudeCan": false,
   "claudeDraft": null,
-  "note": ""
+  "note": "",
+  "updatedAt": "2026-12-18T16:59:09.945Z"
  },
  {
   "status": "pending",
@@ -407,5 +408,16 @@
    "due": "2026-12-16",
    "weekDone": 0
   }
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-18T16:59:09.945Z",
+  "id": "t-20261218-mzrl",
+  "title": "Mezana: yangi reels tayyorlash",
+  "due": "2026-12-19",
+  "project": "Mezana",
+  "from": null,
+  "claudeCan": false,
+  "note": "Reels anchadan beri chiqmagan: oxirgisi 2-dekabrda chiqqan, navbatda faqat bittasi bor (19-dek 18:00). 20, 22, 24, 26-dekabrga karusellar qo'yilgan, 21, 23, 25-dekabr reels uchun bo'sh."
  }
 ]
