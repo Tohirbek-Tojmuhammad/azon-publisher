@@ -4335,9 +4335,12 @@
     "cover": "media/domla-tg/savol-kiyim.jpg",
     "parse_mode": "HTML",
     "caption": "📌 Кийимнинг тўпиқдан пасти дўзахдами?\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "media_id": "327",
+    "link": "bot chatiga yuborildi (24.2 MB)",
+    "published_at": "2026-12-18T14:09:10.924009+00:00"
   },
   {
     "id": "2026-12-18-tg-domla-savol-soqol",
