@@ -4141,5 +4141,22 @@
     "media_id": "300",
     "link": "bot chatiga yuborildi (18.2 MB)",
     "published_at": "2026-12-15T18:07:17.402774+00:00"
+  },
+  {
+    "id": "2026-12-26-ig-mezana-tavfiq",
+    "at": "2026-12-26T16:30:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "carousel",
+    "media": [
+      "media/mezana-tavfiq/1.jpg",
+      "media/mezana-tavfiq/2.jpg",
+      "media/mezana-tavfiq/3.jpg",
+      "media/mezana-tavfiq/4.jpg",
+      "media/mezana-tavfiq/5.jpg",
+      "media/mezana-tavfiq/6.jpg"
+    ],
+    "caption": "Ilmda muvaffaqiyat nimaga bog‘liq?\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
