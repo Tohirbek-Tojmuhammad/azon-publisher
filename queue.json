@@ -4743,7 +4743,10 @@
     "cover": "media/registon-reels/m4_bugundan.jpg",
     "parse_mode": "HTML",
     "caption": "🌱 Özgarişni bugundan boşlang\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "338",
+    "link": "bot chatiga yuborildi (21.7 MB)",
+    "published_at": "2026-12-19T11:01:59.241743+00:00"
   },
   {
     "id": "2026-12-20-ig-registon-m3_ayol_haq",
