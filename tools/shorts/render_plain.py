@@ -31,6 +31,11 @@ def chunks(caps, maxc=30):
                 groups.append(cur); cur = []
             cur.append(w)
         if cur: groups.append(cur)
+        mg = []
+        for g in groups:
+            if mg and (len(" ".join(g)) < 12 or len(" ".join(mg[-1])) < 12) and len(" ".join(mg[-1] + g)) <= 38: mg[-1] = mg[-1] + g
+            else: mg.append(g)
+        groups = mg
         tot = sum(len(" ".join(g)) + 2 for g in groups); t = st
         for g in groups:
             d = (en - st) * (len(" ".join(g)) + 2) / tot
@@ -55,6 +60,8 @@ def build_ass(sh):
 
 for sh in cfg:
     if only and sh["id"] not in only: continue
+    modes = [x[2] if len(x) > 2 else "crop" for x in sh["segs"]]
+    sh["segs"] = [x[:2] for x in sh["segs"]]
     ass, total = build_ass(sh)
     work = f"{OUT}/_tmp_{sh['id']}"; os.makedirs(work, exist_ok=True)
     open(f"{work}/cap.ass", "w").write(ass)
@@ -68,7 +75,15 @@ for sh in cfg:
     cxs = sh.get("cx", 555); cxs = cxs if isinstance(cxs, list) else [cxs] * n
     fc = []; cat = ""
     for k in range(n):
-        fc.append(f"[{k+1}:v]crop=810:1080:{cxs[k]}:0,scale=960:1280:flags=lanczos,eq=brightness=0.02:contrast=1.03:saturation=1.04:gamma=1.04,setsar=1,fps=25,setpts=PTS-STARTPTS[v{k}]")
+        if modes[k] == "fit":
+            fc.append(f"[{k+1}:v]split[fa{k}][fb{k}]")
+            fc.append(f"[fa{k}]crop=810:1080:{cxs[k]}:0,scale=240:320,boxblur=12,scale=960:1280,eq=brightness=-0.12[fbg{k}]")
+            fc.append(f"[fb{k}]scale=960:540:flags=lanczos[ffg{k}]")
+            fc.append(f"[fbg{k}][ffg{k}]overlay=0:370,eq=brightness=0.02:contrast=1.03:saturation=1.04:gamma=1.04,setsar=1,fps=25,setpts=PTS-STARTPTS[v{k}]")
+        elif isinstance(modes[k], dict):
+            fc.append(f"[{k+1}:v]crop={modes[k]['crop']},scale=960:1280:flags=lanczos,unsharp=5:5:0.4,eq=brightness=0.02:contrast=1.03:saturation=1.04:gamma=1.04,setsar=1,fps=25,setpts=PTS-STARTPTS[v{k}]")
+        else:
+            fc.append(f"[{k+1}:v]crop=810:1080:{cxs[k]}:0,scale=960:1280:flags=lanczos,eq=brightness=0.02:contrast=1.03:saturation=1.04:gamma=1.04,setsar=1,fps=25,setpts=PTS-STARTPTS[v{k}]")
         fc.append(f"[{k+1}:a]aresample=48000,asetpts=PTS-STARTPTS[a{k}]"); cat += f"[v{k}][a{k}]"
     fc.append(f"{cat}concat=n={n}:v=1:a=1[vc][ac]")
     fc.append(f"[vc]setpts=PTS/{SP},fps=30[vs]")
