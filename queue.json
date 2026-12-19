@@ -4566,5 +4566,29 @@
     "media_id": "326",
     "link": "bot chatiga yuborildi (17.4 MB)",
     "published_at": "2026-12-18T14:08:11.330647+00:00"
+  },
+  {
+    "id": "2026-12-19-tg-registon-i1_ordak",
+    "at": "2026-12-19T09:19:12+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/registon-reels/i1_ordak_sindromi_tg.mp4",
+    "cover": "media/registon-reels/i1_ordak_sindromi.jpg",
+    "parse_mode": "HTML",
+    "caption": "🦆 Stenford ördak sindromi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-ig-registon-i1_ordak",
+    "at": "2026-12-19T19:00:00+05:00",
+    "platform": "instagram",
+    "account": "registon",
+    "type": "reel",
+    "media": "media/registon-reels/i1_ordak_sindromi.mp4",
+    "cover": "media/registon-reels/i1_ordak_sindromi.jpg",
+    "caption": "🦆 Stenford ördak sindromi\n\n@registon.tv",
+    "trial": "MANUAL",
+    "status": "pending"
   }
 ]
