@@ -4713,7 +4713,10 @@
     "cover": "media/registon-reels/m2_bozor.jpg",
     "parse_mode": "HTML",
     "caption": "🧺 \"Oyijon, mehmonga boramizmi?\"\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "336",
+    "link": "bot chatiga yuborildi (23.1 MB)",
+    "published_at": "2026-12-19T11:01:02.056793+00:00"
   },
   {
     "id": "2026-12-19-tg-registon-m3_ayol_haq",
@@ -4725,7 +4728,10 @@
     "cover": "media/registon-reels/m3_ayol_haq.jpg",
     "parse_mode": "HTML",
     "caption": "😄 Ayol kishi heç qaçon yutqizmaydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "337",
+    "link": "bot chatiga yuborildi (22.4 MB)",
+    "published_at": "2026-12-19T11:01:07.398572+00:00"
   },
   {
     "id": "2026-12-19-tg-registon-m4_bugundan",
