@@ -4604,9 +4604,12 @@
     "cover": "media/domla-tg/savol-zakot.jpg",
     "parse_mode": "HTML",
     "caption": "Отаси бой талаба закот олса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
+    "media_id": "332",
+    "link": "bot chatiga yuborildi (24.4 MB)",
+    "published_at": "2026-12-19T09:31:19.060269+00:00"
   },
   {
     "id": "2026-12-19-tg-savol-zikr",
@@ -4648,9 +4651,12 @@
     "cover": "media/domla-tg/savol-nifos.jpg",
     "parse_mode": "HTML",
     "caption": "Нифос 40 кундан олдин тугаса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
+    "media_id": "333",
+    "link": "bot chatiga yuborildi (11.7 MB)",
+    "published_at": "2026-12-19T09:31:22.911927+00:00"
   },
   {
     "id": "2026-12-19-tg-savol-takbir",
