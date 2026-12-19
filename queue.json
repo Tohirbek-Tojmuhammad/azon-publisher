@@ -4604,7 +4604,9 @@
     "cover": "media/domla-tg/savol-zakot.jpg",
     "parse_mode": "HTML",
     "caption": "Отаси бой талаба закот олса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2026-12-19-tg-savol-zikr",
@@ -4616,7 +4618,10 @@
     "cover": "media/domla-tg/savol-zikr.jpg",
     "parse_mode": "HTML",
     "caption": "Зикрни ўзим учун вазифа қилиб олсам бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "329",
+    "link": "bot chatiga yuborildi (24.1 MB)",
+    "published_at": "2026-12-19T09:25:13.686523+00:00"
   },
   {
     "id": "2026-12-19-tg-savol-farziayn",
@@ -4628,7 +4633,10 @@
     "cover": "media/domla-tg/savol-farziayn.jpg",
     "parse_mode": "HTML",
     "caption": "Фарзи айн илмни қаердан ўрганамиз?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "330",
+    "link": "bot chatiga yuborildi (17.0 MB)",
+    "published_at": "2026-12-19T09:25:17.848882+00:00"
   },
   {
     "id": "2026-12-19-tg-savol-nifos",
@@ -4640,7 +4648,9 @@
     "cover": "media/domla-tg/savol-nifos.jpg",
     "parse_mode": "HTML",
     "caption": "Нифос 40 кундан олдин тугаса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2026-12-19-tg-savol-takbir",
@@ -4652,6 +4662,9 @@
     "cover": "media/domla-tg/savol-takbir.jpg",
     "parse_mode": "HTML",
     "caption": "Ёлғиз ўқиганда такбир айтиладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "331",
+    "link": "bot chatiga yuborildi (9.7 MB)",
+    "published_at": "2026-12-19T09:25:53.943100+00:00"
   }
 ]
