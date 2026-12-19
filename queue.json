@@ -4807,5 +4807,65 @@
     "caption": "Özgarişni bugundan boşlang\n\n@registon.tv",
     "trial": "MANUAL",
     "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-ruhiy2-oila",
+    "at": "2026-12-19T12:13:47+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-oila.mp4",
+    "cover": "media/domla-tg/ruhiy2-oila.jpg",
+    "parse_mode": "HTML",
+    "caption": "Оилани ташлаб ибодатга берилса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-ruhiy2-devona",
+    "at": "2026-12-19T12:13:47+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-devona.mp4",
+    "cover": "media/domla-tg/ruhiy2-devona.jpg",
+    "parse_mode": "HTML",
+    "caption": "Эрим ишини ташлаб девоналарга қўшилди\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-ruhiy2-shifokor",
+    "at": "2026-12-19T12:13:47+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-shifokor.mp4",
+    "cover": "media/domla-tg/ruhiy2-shifokor.jpg",
+    "parse_mode": "HTML",
+    "caption": "Бош шифокор — руҳий тарбия шайхи\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-ruhiy2-tolib",
+    "at": "2026-12-19T12:13:47+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-tolib.mp4",
+    "cover": "media/domla-tg/ruhiy2-tolib.jpg",
+    "parse_mode": "HTML",
+    "caption": "Толиби илм илмни ташласа, гуноҳи кимда?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-ruhiy2-sabab",
+    "at": "2026-12-19T12:13:47+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-sabab.mp4",
+    "cover": "media/domla-tg/ruhiy2-sabab.jpg",
+    "parse_mode": "HTML",
+    "caption": "Сабабни тарк қилма, сабаб сени тарк қилсин\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
   }
 ]
