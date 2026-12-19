@@ -4595,8 +4595,8 @@
     "cover": "media/registon-reels/i1_ordak_sindromi.jpg",
     "caption": "Stenford ördak sindromi\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: i1_ordak_sindromi.jpg"
   },
   {
