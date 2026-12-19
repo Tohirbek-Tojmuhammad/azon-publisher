@@ -4593,5 +4593,65 @@
     "caption": "🦆 Stenford ördak sindromi\n\n@registon.tv",
     "trial": "MANUAL",
     "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-savol-zakot",
+    "at": "2026-12-19T09:20:06+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-zakot.mp4",
+    "cover": "media/domla-tg/savol-zakot.jpg",
+    "parse_mode": "HTML",
+    "caption": "Отаси бой талаба закот олса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-savol-zikr",
+    "at": "2026-12-19T09:20:06+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-zikr.mp4",
+    "cover": "media/domla-tg/savol-zikr.jpg",
+    "parse_mode": "HTML",
+    "caption": "Зикрни ўзим учун вазифа қилиб олсам бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-savol-farziayn",
+    "at": "2026-12-19T09:20:06+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-farziayn.mp4",
+    "cover": "media/domla-tg/savol-farziayn.jpg",
+    "parse_mode": "HTML",
+    "caption": "Фарзи айн илмни қаердан ўрганамиз?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-savol-nifos",
+    "at": "2026-12-19T09:20:06+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-nifos.mp4",
+    "cover": "media/domla-tg/savol-nifos.jpg",
+    "parse_mode": "HTML",
+    "caption": "Нифос 40 кундан олдин тугаса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-savol-takbir",
+    "at": "2026-12-19T09:20:06+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-takbir.mp4",
+    "cover": "media/domla-tg/savol-takbir.jpg",
+    "parse_mode": "HTML",
+    "caption": "Ёлғиз ўқиганда такбир айтиладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
   }
 ]
