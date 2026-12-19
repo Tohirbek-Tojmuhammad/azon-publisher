@@ -3643,8 +3643,11 @@
     "media": "media/mezana-shorts2/11.mp4",
     "cover": "media/mezana-shorts2/11.jpg",
     "caption": "Qaytarib yuborilgan hadya\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "trial": "MANUAL"
+    "status": "done",
+    "trial": "MANUAL",
+    "media_id": "17920094676663554",
+    "link": "https://www.instagram.com/reel/DhIuTPENbE_/",
+    "published_at": "2026-12-19T16:10:11.790837+00:00"
   },
   {
     "id": "2026-11-28-ig-ilm-xattotlik-masterklass-reel",
@@ -4592,7 +4595,9 @@
     "cover": "media/registon-reels/i1_ordak_sindromi.jpg",
     "caption": "Stenford ördak sindromi\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: i1_ordak_sindromi.jpg"
   },
   {
     "id": "2026-12-19-tg-savol-zakot",
@@ -4893,7 +4898,10 @@
     "cover": "media/domla-tg/moliya3-ribo.jpg",
     "parse_mode": "HTML",
     "caption": "Қарз бериб, устига фоиз сўраса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "344",
+    "link": "bot chatiga yuborildi (19.1 MB)",
+    "published_at": "2026-12-19T16:10:16.672867+00:00"
   },
   {
     "id": "2026-12-19-tg-moliya3-shart",
@@ -4905,7 +4913,10 @@
     "cover": "media/domla-tg/moliya3-shart.jpg",
     "parse_mode": "HTML",
     "caption": "Сотиб, ўзим ишлатиб тураман деса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "345",
+    "link": "bot chatiga yuborildi (22.4 MB)",
+    "published_at": "2026-12-19T16:10:22.369039+00:00"
   },
   {
     "id": "2026-12-19-tg-moliya3-majlis",
@@ -4917,7 +4928,10 @@
     "cover": "media/domla-tg/moliya3-majlis.jpg",
     "parse_mode": "HTML",
     "caption": "Туриб кетса, савдо боғланадими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "346",
+    "link": "bot chatiga yuborildi (23.1 MB)",
+    "published_at": "2026-12-19T16:10:27.462170+00:00"
   },
   {
     "id": "2026-12-19-tg-moliya3-konteyner",
@@ -4929,7 +4943,10 @@
     "cover": "media/domla-tg/moliya3-konteyner.jpg",
     "parse_mode": "HTML",
     "caption": "Йўлдаги юкни сотса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "347",
+    "link": "bot chatiga yuborildi (23.4 MB)",
+    "published_at": "2026-12-19T16:10:32.771173+00:00"
   },
   {
     "id": "2026-12-19-tg-moliya3-mulk",
@@ -4941,6 +4958,9 @@
     "cover": "media/domla-tg/moliya3-mulk.jpg",
     "parse_mode": "HTML",
     "caption": "Дўконда йўқ товарни сотса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending"
+    "status": "done",
+    "media_id": "348",
+    "link": "bot chatiga yuborildi (22.9 MB)",
+    "published_at": "2026-12-19T16:10:38.309465+00:00"
   }
 ]
