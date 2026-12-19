@@ -4882,5 +4882,65 @@
     "media_id": "343",
     "link": "bot chatiga yuborildi (24.1 MB)",
     "published_at": "2026-12-19T12:18:07.565724+00:00"
+  },
+  {
+    "id": "2026-12-19-tg-moliya3-ribo",
+    "at": "2026-12-19T16:03:56+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-ribo.mp4",
+    "cover": "media/domla-tg/moliya3-ribo.jpg",
+    "parse_mode": "HTML",
+    "caption": "Қарз бериб, устига фоиз сўраса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-moliya3-shart",
+    "at": "2026-12-19T16:03:56+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-shart.mp4",
+    "cover": "media/domla-tg/moliya3-shart.jpg",
+    "parse_mode": "HTML",
+    "caption": "Сотиб, ўзим ишлатиб тураман деса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-moliya3-majlis",
+    "at": "2026-12-19T16:03:56+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-majlis.mp4",
+    "cover": "media/domla-tg/moliya3-majlis.jpg",
+    "parse_mode": "HTML",
+    "caption": "Туриб кетса, савдо боғланадими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-moliya3-konteyner",
+    "at": "2026-12-19T16:03:56+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-konteyner.mp4",
+    "cover": "media/domla-tg/moliya3-konteyner.jpg",
+    "parse_mode": "HTML",
+    "caption": "Йўлдаги юкни сотса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-19-tg-moliya3-mulk",
+    "at": "2026-12-19T16:03:56+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-mulk.mp4",
+    "cover": "media/domla-tg/moliya3-mulk.jpg",
+    "parse_mode": "HTML",
+    "caption": "Дўконда йўқ товарни сотса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
   }
 ]
