@@ -4767,7 +4767,7 @@
     "caption": "Ayol kishi heç qaçon yutqizmaydi\n\n@registon.tv",
     "trial": "MANUAL",
     "status": "pending",
-    "retries": 1,
+    "retries": 2,
     "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: m3_ayol_haq.jpg"
   },
   {
