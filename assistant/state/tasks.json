@@ -361,7 +361,7 @@
   "missed": 4
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-rgyt",
   "title": "Registon YouTube: ko'rsatuv chiqarish",
@@ -371,7 +371,9 @@
   "claudeCan": false,
   "claudeDraft": null,
   "note": "",
-  "updatedAt": "2026-12-18T16:59:09.945Z"
+  "updatedAt": "2026-12-20T07:09:38.838Z",
+  "doneAt": "2026-12-20T07:09:38.752Z",
+  "updatedBy": "app"
  },
  {
   "status": "pending",
