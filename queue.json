@@ -5044,5 +5044,65 @@
     "media_id": "353",
     "link": "bot chatiga yuborildi (24.6 MB)",
     "published_at": "2026-12-21T09:04:28.370741+00:00"
+  },
+  {
+    "id": "2026-12-21-tg-tolib2-yozib",
+    "at": "2026-12-21T19:23:53+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/tolib2-yozib.mp4",
+    "cover": "media/domla-tg/tolib2-yozib.jpg",
+    "parse_mode": "HTML",
+    "caption": "Дарсда хаёлингиз қочмаслиги учун\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-tolib2-uyqu",
+    "at": "2026-12-21T19:23:53+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/tolib2-uyqu.mp4",
+    "cover": "media/domla-tg/tolib2-uyqu.jpg",
+    "parse_mode": "HTML",
+    "caption": "Уйқу ҳам савобли бўлиши мумкинми?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-tolib2-riyo",
+    "at": "2026-12-21T19:23:53+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/tolib2-riyo.mp4",
+    "cover": "media/domla-tg/tolib2-riyo.jpg",
+    "parse_mode": "HTML",
+    "caption": "Ҳожи ака учун ўқилган намоз\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-tolib2-vodiy",
+    "at": "2026-12-21T19:23:53+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/tolib2-vodiy.mp4",
+    "cover": "media/domla-tg/tolib2-vodiy.jpg",
+    "parse_mode": "HTML",
+    "caption": "Жаҳаннам ҳам паноҳ сўрайдиган водий\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-tolib2-haybat",
+    "at": "2026-12-21T19:23:53+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/tolib2-haybat.mp4",
+    "cover": "media/domla-tg/tolib2-haybat.jpg",
+    "parse_mode": "HTML",
+    "caption": "Олимнинг ҳайбати қандай бўлади?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
   }
 ]
