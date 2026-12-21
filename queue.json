@@ -4590,7 +4590,7 @@
   },
   {
     "id": "2026-12-19-ig-registon-i1_ordak",
-    "at": "2026-12-19T19:00:00+05:00",
+    "at": "2026-12-21T04:04:14+00:00",
     "platform": "instagram",
     "account": "registon",
     "type": "reel",
@@ -4598,9 +4598,7 @@
     "cover": "media/registon-reels/i1_ordak_sindromi.jpg",
     "caption": "Stenford ördak sindromi\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: i1_ordak_sindromi.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-12-19-tg-savol-zakot",
@@ -4758,7 +4756,7 @@
   },
   {
     "id": "2026-12-20-ig-registon-m3_ayol_haq",
-    "at": "2026-12-20T19:00:00+05:00",
+    "at": "2026-12-21T19:00:00+05:00",
     "platform": "instagram",
     "account": "registon",
     "type": "reel",
@@ -4766,13 +4764,11 @@
     "cover": "media/registon-reels/m3_ayol_haq.jpg",
     "caption": "Ayol kishi heç qaçon yutqizmaydi\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "error",
-    "retries": 3,
-    "last_error": "Rasmni ochiq hostingga qo'yib bo'lmadi: m3_ayol_haq.jpg"
+    "status": "pending"
   },
   {
     "id": "2026-12-21-ig-registon-i2_pasport",
-    "at": "2026-12-21T19:00:00+05:00",
+    "at": "2026-12-22T19:00:00+05:00",
     "platform": "instagram",
     "account": "registon",
     "type": "reel",
@@ -4784,7 +4780,7 @@
   },
   {
     "id": "2026-12-22-ig-registon-m1_zor_qilma",
-    "at": "2026-12-22T19:00:00+05:00",
+    "at": "2026-12-23T19:00:00+05:00",
     "platform": "instagram",
     "account": "registon",
     "type": "reel",
@@ -4796,7 +4792,7 @@
   },
   {
     "id": "2026-12-23-ig-registon-m2_bozor",
-    "at": "2026-12-23T19:00:00+05:00",
+    "at": "2026-12-24T19:00:00+05:00",
     "platform": "instagram",
     "account": "registon",
     "type": "reel",
@@ -4808,7 +4804,7 @@
   },
   {
     "id": "2026-12-24-ig-registon-m4_bugundan",
-    "at": "2026-12-24T19:00:00+05:00",
+    "at": "2026-12-25T19:00:00+05:00",
     "platform": "instagram",
     "account": "registon",
     "type": "reel",
