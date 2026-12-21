@@ -1,0 +1,31 @@
+name: yt-fetch
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "YouTube link (or ytsearch1:...)"
+        required: true
+      height:
+        description: "max height"
+        default: "1080"
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          pip install -q -U "yt-dlp[default]"
+          sudo apt-get -qq install -y ffmpeg >/dev/null 2>&1 || true
+      - env:
+          URL: ${{ inputs.url }}
+          H: ${{ inputs.height }}
+        run: |
+          mkdir out
+          yt-dlp --no-playlist -f "bv*[height<=${H}][ext=mp4]+ba[ext=m4a]/b[height<=${H}]/b" --merge-output-format mp4 \
+            -o "out/video.%(ext)s" --write-info-json "$URL"
+          ls -la out
+          python3 -c "import json;d=json.load(open('out/video.info.json'));print('TITLE:',d.get('title'));print('DUR:',d.get('duration'))"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: video
+          path: out/
+          retention-days: 2
