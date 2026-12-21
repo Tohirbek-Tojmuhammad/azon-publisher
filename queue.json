@@ -4966,5 +4966,65 @@
     "media_id": "348",
     "link": "bot chatiga yuborildi (22.9 MB)",
     "published_at": "2026-12-19T16:10:38.309465+00:00"
+  },
+  {
+    "id": "2026-12-21-tg-moliya3-ribo-v2",
+    "at": "2026-12-21T08:58:15+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-ribo-v2.mp4",
+    "cover": "media/domla-tg/moliya3-ribo-v2.jpg",
+    "parse_mode": "HTML",
+    "caption": "Қарз бериб, устига фоиз сўраса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-moliya3-shart-v2",
+    "at": "2026-12-21T08:58:15+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-shart-v2.mp4",
+    "cover": "media/domla-tg/moliya3-shart-v2.jpg",
+    "parse_mode": "HTML",
+    "caption": "Сотиб, ўзим ишлатиб тураман деса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-moliya3-majlis-v2",
+    "at": "2026-12-21T08:58:15+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/moliya3-majlis-v2.mp4",
+    "cover": "media/domla-tg/moliya3-majlis-v2.jpg",
+    "parse_mode": "HTML",
+    "caption": "Туриб кетса, савдо боғланадими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-ruhiy2-oila-v2",
+    "at": "2026-12-21T08:58:15+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-oila-v2.mp4",
+    "cover": "media/domla-tg/ruhiy2-oila-v2.jpg",
+    "parse_mode": "HTML",
+    "caption": "Оилани ташлаб ибодатга берилса-чи?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-21-tg-ruhiy2-devona-v2",
+    "at": "2026-12-21T08:58:15+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/ruhiy2-devona-v2.mp4",
+    "cover": "media/domla-tg/ruhiy2-devona-v2.jpg",
+    "parse_mode": "HTML",
+    "caption": "Эрим ишини ташлаб девоналарга қўшилди\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+    "status": "pending"
   }
 ]
