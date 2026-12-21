@@ -4598,7 +4598,9 @@
     "cover": "media/registon-reels/i1_ordak_sindromi.jpg",
     "caption": "Stenford ördak sindromi\n\n@registon.tv",
     "trial": "MANUAL",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "Videoni ochiq hostingga qo'yib bo'lmadi"
   },
   {
     "id": "2026-12-19-tg-savol-zakot",
