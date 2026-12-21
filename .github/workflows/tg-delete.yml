@@ -13,6 +13,7 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           IDS: ${{ inputs.ids }}
         run: |
+          set +e
           for id in ${IDS//,/ }; do
-            echo -n "$id: "; curl -s "https://api.telegram.org/bot${TG_BOT_TOKEN}/deleteMessage" -d chat_id=1157950632 -d message_id=$id; echo
+            echo -n "$id: "; curl -s --retry 3 "https://api.telegram.org/bot${TG_BOT_TOKEN}/deleteMessage" -d chat_id=1157950632 -d message_id=$id; echo
           done
