@@ -1,0 +1,18 @@
+name: tg-delete
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "message ids, comma separated"
+        required: true
+jobs:
+  del:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          for id in ${IDS//,/ }; do
+            echo -n "$id: "; curl -s "https://api.telegram.org/bot${TG_BOT_TOKEN}/deleteMessage" -d chat_id=1157950632 -d message_id=$id; echo
+          done
