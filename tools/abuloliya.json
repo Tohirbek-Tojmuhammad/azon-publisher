@@ -1,18 +1,18 @@
 {
 "src": "src1.mp4",
 "bg": "/mnt/user-data/uploads/fada6a84-image.png",
-"scale": 1.3,
+"scale": 1.15,
 "crop": [
-657,
-571
+519,
+283
 ],
 "logo": "logo_w.png",
 "out": "lavha_abuloliya.mp4",
-"hook": "Qulni amirlik kursisiga kim o‘tqazdi?",
+"hook": "",
 "hook_y": 300,
-"credit": "Shayx Suhayb Saqqor darsidan",
+"credit": "",
 "credit_y": 1530,
-"sub_y": 690,
+"sub_y": 870,
 "segs": [
 [
 29.87,
@@ -31,88 +31,89 @@
 [
 29.87,
 35.6,
-"Azizlar, Abul Oliya Bani Tamim qabilasidan bo‘lgan bir ayolning quli edi."
+"Azizlar, Abul Oliya Bani Tamim qabilasidan bir ayolning quli edi."
 ],
 [
 35.6,
 39.5,
-"Lekin qul bo‘la turib, Qur’onni yod olishga tirishdi."
+"Shunday bo‘lsa ham, u Qur’on yodlashga qattiq intildi."
 ],
 [
 39.6,
 43.2,
-"Axir xo‘jayin quldan xizmat talab qiladi,"
+"Qanday qilib? Axir xo‘jayini quldan xizmatini talab qiladi,"
 ],
 [
 43.3,
 48.91,
-"bozorda ishlasa, topgan pulini olib kelishini kutadi."
+"bozorda ishlasa, topgan pulini olib kelishni so‘raydi."
 ],
 [
 61.44,
 65.1,
-"U aytadi: \"Biz qul edik. Ba’zimiz xo‘jayinga soliq to‘lardi,"
+"U shunday deydi: \"Biz qul edik, oramizda soliq to‘lab yuradiganlar,"
 ],
 [
 65.2,
 67.4,
-"ba’zimiz uy xizmatini qilardi."
+"xo‘jayinining xizmatida bo‘ladiganlar bor edi."
 ],
 [
 67.45,
 73.81,
-"Shunday bo‘lsa ham, har kecha Qur’on xatm qilardik.\""
+"Shunga qaramay, har kecha Qur’onni xatm qilardik.\""
 ],
 [
 103.27,
 109.4,
-"Mana shu tirishqoqlik tufayli Alloh bu qulni ilm bilan yuksaltirdi."
+"Ana shu tirishqoqligi tufayli Alloh taolo bu qulni ilm bilan yuksaltirdi."
 ],
 [
 110.6,
 117.5,
-"Ali roziyallohu anhu xalifaligi davrida"
+"Abdulloh ibn Abbos roziyallohu anhu xalifa Ali roziyallohu anhu davrida"
 ],
 [
 117.6,
 122.0,
-"Abdulloh ibn Abbos Basraga amir bo‘ldi."
+"amirlikka tayinlanib, Basraga hokim bo‘ldilar."
 ],
 [
 122.1,
 131.3,
-"Abul Oliya aytadi: \"Ibn Abbos meni amirlik kursisida, o‘z yonida o‘tqazardi."
+"Abul Oliya hikoya qiladi: \"Abdulloh ibn Abbos meni amirlik kursisida yonlariga o‘tqazardilar.\""
 ],
 [
 131.4,
 137.6,
-"Basra amiri Ibn Abbos, yonida esa bir paytlar qul bo‘lgan Abul Oliya."
+"Basra amiri Abdulloh ibn Abbos, yonlarida esa kechagi qul Abul Oliya o‘tirardi."
 ],
 [
 137.7,
 144.1,
-"Pastda esa Quraysh zodagonlari, muhojir va ansorlarning ulug‘lari o‘tirardi."
+"Pastda esa Qurayshning, muhojirlarning, ansorlarning eng ulug‘ kishilari o‘tirishardi."
 ],
 [
 144.2,
 148.8,
-"Ular menga qarab, o‘zaro ko‘z qisishardi:"
+"Ular menga qarab, bir-birlariga ishora qilib pichirlashardilar:"
 ],
 [
 148.9,
 154.6,
-"\"Biz – Quraysh zodagonlari pastda, bu qul esa amirlik kursisidami?\""
+"\"Biz Qurayshning aslzodalari bo‘lsak, bu qul nega amirning yonida o‘tiribdi?\""
 ],
 [
 154.7,
 159.5,
-"Shunda Ibn Abbos dedi: \"Nega unga bunday qarayapsiz?"
+"Shunda Abdulloh ibn Abbos dedilar: \"Nega unga bunday qarayapsizlar?"
 ],
 [
 159.6,
 164.4,
-"Ilm qulni podshohlar taxtiga ko‘taradi!\"",
+"Bilasizmi, ilm qulni ham podshohlar taxtiga olib chiqadi!\"",
 "y"
 ]
-]
+],
+"dark": 0.55
 }

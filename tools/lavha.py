@@ -15,13 +15,13 @@ q=np.array([ap[ss.argmin()],ap[d.argmin()],ap[ss.argmax()],ap[d.argmax()]],np.fl
 cen=q.mean(0); q=cen+(q-cen)*1.012
 green=cv2.dilate(m,np.ones((5,5),np.uint8))
 # yuqori qismni o'qilishi uchun xiralashtirish
-grad=np.ones((H,1),np.float32); top=int(H*0.47)
-grad[:top,0]=np.linspace(0.38,0.62,top); grad[top:top+200,0]=np.linspace(0.62,1,200)
-bg=(bg.astype(np.float32)*grad[:,:,None]).clip(0,255).astype(np.uint8)
+yy,xx=np.mgrid[0:H,0:W]; r=np.sqrt(((xx-W/2)/(W*0.75))**2+((yy-H*0.55)/(H*0.7))**2)
+vig=np.clip(1-0.55*r**2,0.35,1)*cfg.get('dark',0.5)
+bg=(bg.astype(np.float32)*vig[...,None]).clip(0,255).astype(np.uint8)
 # --- matn qatlamlari
 def font(p,sz): return ImageFont.truetype(p,sz)
 F_HOOK=font('/usr/share/fonts/truetype/google-fonts/ofl/gelasio/Gelasio-Italic[wght].ttf',66); F_HOOK.set_variation_by_axes([700])
-F_SUB=font('/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf',54)
+F_SUB=font('/usr/share/fonts/opentype/inter/InterDisplay-SemiBold.otf',62)
 F_SM=font('/usr/share/fonts/truetype/google-fonts/ofl/gelasio/Gelasio-Italic[wght].ttf',36); F_SM.set_variation_by_axes([500])
 def wrap(dr,t,f,mw):
     out=[];cur=''
@@ -36,7 +36,7 @@ def layer(text,f,color,cy,mw=900,lh=1.22,shadow=True):
     for ln in lines:
         x=(W-dr.textlength(ln,font=f))/2;dr.text((x,y),ln,font=f,fill=color);y+=asc
     if shadow:
-        a=im.split()[3];sh=Image.new('RGBA',(W,H),(0,0,0,0));sh.putalpha(a.filter(ImageFilter.GaussianBlur(7)).point(lambda v:min(255,int(v*1.3))))
+        a=im.split()[3];sh=Image.new('RGBA',(W,H),(0,0,0,0));sh.putalpha(a.filter(ImageFilter.GaussianBlur(9)).point(lambda v:min(255,int(v*1.6))))
         base=Image.new('RGBA',(W,H),(0,0,0,0));base.alpha_composite(sh,(0,3));base.alpha_composite(im);im=base
     return np.asarray(im)
 def blend(frame,L):
@@ -45,12 +45,25 @@ def blend(frame,L):
 static=np.zeros((H,W,4),np.uint8)
 logo=Image.open(cfg['logo']).convert('RGBA');lw=230;logo=logo.resize((lw,int(logo.height*lw/logo.width)),Image.LANCZOS)
 st=Image.new('RGBA',(W,H),(0,0,0,0));st.alpha_composite(logo,((W-lw)//2,70))
-st.alpha_composite(Image.fromarray(layer(cfg['hook'],F_HOOK,(255,211,37,255),cfg['hook_y'])))
-st.alpha_composite(Image.fromarray(layer(cfg['credit'],F_SM,(255,255,255,230),cfg['credit_y'])))
+if cfg.get('hook'): st.alpha_composite(Image.fromarray(layer(cfg['hook'],F_HOOK,(255,211,37,255),cfg['hook_y'])))
+if cfg.get('credit'): st.alpha_composite(Image.fromarray(layer(cfg['credit'],F_SM,(255,255,255,230),cfg['credit_y'])))
 static=np.asarray(st)
 segs=cfg['segs'];offs=[];o=0
 for a,b in segs: offs.append(o);o+=b-a
 TOTAL=o
+def chunks(t0,t1,txt,mx=cfg.get('chunk',22)):
+    ws=txt.split();out=[];cur=''
+    for w in ws:
+        n=(cur+' '+w).strip()
+        if len(n)<=mx or not cur: cur=n
+        else: out.append(cur);cur=w
+    out.append(cur);tot=sum(len(c) for c in out);t=t0;res=[]
+    for c in out:
+        d=(t1-t0)*len(c)/tot;res.append((t,t+d,c));t+=d
+    return res
+raw=cfg['subs'];cfg['subs']=[]
+for sb in raw:
+    for a,b,c in chunks(sb[0],sb[1],sb[2]): cfg['subs'].append([a,b,c]+(['y'] if len(sb)>3 else []))
 subs=[]
 for sb in cfg['subs']:
     t0,t1,txt=sb[0],sb[1],sb[2];col=(255,211,37,255) if len(sb)>3 else (255,255,255,255)
@@ -82,7 +95,7 @@ while True:
     fr=(bg*(1-mask)+warped*mask).astype(np.uint8)
     blend(fr,static)
     for a,b,L,y in subs:
-        if a<=t<b+ (0.9 if y else 0):
+        if a<=t<b+(0.9 if (y and b>=TOTAL-0.5) else 0):
             fa=min(1,(t-a)/0.12); L2=L.copy(); L2[...,3]=(L2[...,3]*fa).astype(np.uint8); blend(fr,L2)
     enc.stdin.write(fr.tobytes()); fi+=1
 enc.stdin.close();enc.wait();print('frames',fi,'total',TOTAL)
