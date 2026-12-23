@@ -290,7 +290,7 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-oreels",
   "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
-  "due": "2026-12-23",
+  "due": "2026-12-24",
   "from": null,
   "project": "Muhammad Odil domla",
   "claudeCan": false,
@@ -300,8 +300,8 @@
    "type": "daily"
   },
   "updatedAt": "2026-12-18T16:59:09.945Z",
-  "missed": 2,
-  "lastDoneAt": "2026-12-16T11:00:06.163Z",
+  "missed": 0,
+  "lastDoneAt": "2026-12-23T18:14:49.788Z",
   "todayLabel": null
  },
  {
@@ -342,7 +342,7 @@
   "createdAt": "2026-12-16T10:52:25.713Z",
   "id": "t-20261216-rgps",
   "title": "Registon: kunlik kontent",
-  "due": "2026-12-23",
+  "due": "2026-12-24",
   "from": null,
   "project": "Registon",
   "claudeCan": false,
@@ -357,8 +357,9 @@
    "anchor": "2026-12-16"
   },
   "updatedAt": "2026-12-16T10:58:10.884Z",
-  "todayLabel": "reels",
-  "missed": 7
+  "todayLabel": "rasmli post",
+  "missed": 0,
+  "lastDoneAt": "2026-12-23T18:14:51.874Z"
  },
  {
   "status": "done",
@@ -380,7 +381,7 @@
   "createdAt": "2026-12-16T10:58:10.884Z",
   "id": "rep-mezana-kunlik",
   "title": "Mezana: kunlik kontent",
-  "due": "2026-12-23",
+  "due": "2026-12-24",
   "project": "Mezana",
   "claudeCan": false,
   "repeat": {
@@ -392,8 +393,9 @@
    "anchor": "2026-12-16"
   },
   "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan.",
-  "todayLabel": "reels",
-  "missed": 7
+  "todayLabel": "rasmli post",
+  "missed": 0,
+  "lastDoneAt": "2026-12-23T18:14:53.523Z"
  },
  {
   "status": "done",
@@ -415,7 +417,7 @@
   }
  },
  {
-  "status": "pending",
+  "status": "done",
   "createdAt": "2026-12-18T16:59:09.945Z",
   "id": "t-20261218-mzrl",
   "title": "Mezana: yangi reels tayyorlash",
@@ -423,6 +425,70 @@
   "project": "Mezana",
   "from": null,
   "claudeCan": false,
-  "note": "Reels anchadan beri chiqmagan: oxirgisi 2-dekabrda chiqqan, navbatda faqat bittasi bor (19-dek 18:00). 20, 22, 24, 26-dekabrga karusellar qo'yilgan, 21, 23, 25-dekabr reels uchun bo'sh."
+  "note": "Reels anchadan beri chiqmagan: oxirgisi 2-dekabrda chiqqan, navbatda faqat bittasi bor (19-dek 18:00). 20, 22, 24, 26-dekabrga karusellar qo'yilgan, 21, 23, 25-dekabr reels uchun bo'sh.",
+  "doneAt": "2026-12-23T18:14:46.822Z",
+  "updatedAt": "2026-12-23T18:14:46.922Z",
+  "updatedBy": "app"
+ },
+ {
+  "status": "done",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-oreels@2026-12-23",
+  "title": "Muhammad Odil domla: 3 ta reels (shaxsiy, moliya, arab tili)",
+  "due": "2026-12-23",
+  "from": null,
+  "project": "Muhammad Odil domla",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "Uchala kanalga reels hamda Telegram uchun video, matn, rasmlar 22–23-dekabrgacha rejalashtirilgan (shaxsiy 23-dek, moliya va arab tili 22-dek). Keyingi kunlar uchun 22-dekabrgacha tayyorlash kerak.",
+  "updatedAt": "2026-12-18T16:59:09.945Z",
+  "missed": 2,
+  "lastDoneAt": "2026-12-16T11:00:06.163Z",
+  "todayLabel": null,
+  "parent": "t-20261216-oreels",
+  "doneAt": "2026-12-23T18:14:49.788Z",
+  "prev": {
+   "due": "2026-12-23",
+   "weekDone": 0
+  }
+ },
+ {
+  "status": "done",
+  "createdAt": "2026-12-16T10:52:25.713Z",
+  "id": "t-20261216-rgps@2026-12-23",
+  "title": "Registon: kunlik kontent — reels",
+  "due": "2026-12-23",
+  "from": null,
+  "project": "Registon",
+  "claudeCan": false,
+  "claudeDraft": null,
+  "note": "Mezana bilan bir xil grafik: bir kun rasmli post, bir kun reels. 1080x1440, STIX Two Text, Ahval uslubida; AI qilinganga o'xshamasin.",
+  "updatedAt": "2026-12-16T10:58:10.884Z",
+  "todayLabel": "reels",
+  "missed": 7,
+  "parent": "t-20261216-rgps",
+  "doneAt": "2026-12-23T18:14:51.874Z",
+  "prev": {
+   "due": "2026-12-23",
+   "weekDone": 0
+  }
+ },
+ {
+  "status": "done",
+  "createdAt": "2026-12-16T10:58:10.884Z",
+  "id": "rep-mezana-kunlik@2026-12-23",
+  "title": "Mezana: kunlik kontent — reels",
+  "due": "2026-12-23",
+  "project": "Mezana",
+  "claudeCan": false,
+  "note": "Instagram: bir kun rasmli post (16:30 Istanbul), bir kun reels. Instagramda 24-dekabrgacha zahira bor (chiqmay qolgan postlar). Telegram postlari tugagan.",
+  "todayLabel": "reels",
+  "missed": 7,
+  "parent": "rep-mezana-kunlik",
+  "doneAt": "2026-12-23T18:14:53.523Z",
+  "prev": {
+   "due": "2026-12-23",
+   "weekDone": 0
+  }
  }
 ]
