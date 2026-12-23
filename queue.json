@@ -5777,5 +5777,113 @@
   "parse_mode": "HTML",
   "caption": "Олимнинг ҳайбати қандай бўлади?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
   "status": "pending"
+ },
+ {
+  "id": "2026-12-29-ch-moliya4-brend",
+  "at": "2026-12-29T16:15:00+03:00",
+  "platform": "telegram",
+  "account": "moliya_kanal",
+  "type": "video",
+  "media": "media/domla-ch/moliya4-brend.mp4",
+  "cover": "media/domla-tg/moliya4-brend.jpg",
+  "parse_mode": "HTML",
+  "caption": "Сохта бренд сотиб, ҳалол овқат изласа…\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-30-ch-moliya4-nizo",
+  "at": "2026-12-30T16:15:00+03:00",
+  "platform": "telegram",
+  "account": "moliya_kanal",
+  "type": "video",
+  "media": "media/domla-ch/moliya4-nizo.mp4",
+  "cover": "media/domla-tg/moliya4-nizo.jpg",
+  "parse_mode": "HTML",
+  "caption": "Низо чиққан савдода барака бўлмайди\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-31-ch-moliya4-garantiya",
+  "at": "2026-12-31T16:15:00+03:00",
+  "platform": "telegram",
+  "account": "moliya_kanal",
+  "type": "video",
+  "media": "media/domla-ch/moliya4-garantiya.mp4",
+  "cover": "media/domla-tg/moliya4-garantiya.jpg",
+  "parse_mode": "HTML",
+  "caption": "Гарантия шарти билан сотиш жоизми?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-ch-moliya4-domla",
+  "at": "2027-01-01T16:15:00+03:00",
+  "platform": "telegram",
+  "account": "moliya_kanal",
+  "type": "video",
+  "media": "media/domla-ch/moliya4-domla.mp4",
+  "cover": "media/domla-tg/moliya4-domla.jpg",
+  "parse_mode": "HTML",
+  "caption": "Ишни бошлашдан олдин домладан сўранг\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2026-12-31-ch-tolib1-asos",
+  "at": "2026-12-31T17:15:00+03:00",
+  "platform": "telegram",
+  "account": "arab_kanal",
+  "type": "video",
+  "media": "media/domla-ch/tolib1-asos.mp4",
+  "cover": "media/domla-tg/tolib1-asos.jpg",
+  "parse_mode": "HTML",
+  "caption": "Руҳий тарбиянинг икки асоси\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-01-ch-tolib1-dost",
+  "at": "2027-01-01T17:15:00+03:00",
+  "platform": "telegram",
+  "account": "arab_kanal",
+  "type": "video",
+  "media": "media/domla-ch/tolib1-dost.mp4",
+  "cover": "media/domla-tg/tolib1-dost.jpg",
+  "parse_mode": "HTML",
+  "caption": "Ҳеч нарсани қўлга киритмаган толиби илм\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-02-ch-tolib1-ibodat",
+  "at": "2027-01-02T17:15:00+03:00",
+  "platform": "telegram",
+  "account": "arab_kanal",
+  "type": "video",
+  "media": "media/domla-ch/tolib1-ibodat.mp4",
+  "cover": "media/domla-tg/tolib1-ibodat.jpg",
+  "parse_mode": "HTML",
+  "caption": "Динни ўқитиш — ибодат\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-03-ch-tolib1-ruh",
+  "at": "2027-01-03T17:15:00+03:00",
+  "platform": "telegram",
+  "account": "arab_kanal",
+  "type": "video",
+  "media": "media/domla-ch/tolib1-ruh.mp4",
+  "cover": "media/domla-tg/tolib1-ruh.jpg",
+  "parse_mode": "HTML",
+  "caption": "Таълимда руҳоният қолмади\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+  "status": "pending"
+ },
+ {
+  "id": "2027-01-04-ch-tolib1-qabul",
+  "at": "2027-01-04T17:15:00+03:00",
+  "platform": "telegram",
+  "account": "arab_kanal",
+  "type": "video",
+  "media": "media/domla-ch/tolib1-qabul.mp4",
+  "cover": "media/domla-tg/tolib1-qabul.jpg",
+  "parse_mode": "HTML",
+  "caption": "Аллоҳ қабул қилган китобнинг сири\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
+  "status": "pending"
  }
 ]
