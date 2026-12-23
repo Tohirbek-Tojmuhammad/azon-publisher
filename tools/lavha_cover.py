@@ -10,7 +10,7 @@ def make(src,cx,name,title,out,zoom=1.0,cy=None):
     im=im.crop((x0,y0,x0+cw,y0+ch)).resize((W,H),Image.LANCZOS)
     a=np.asarray(im).astype(np.float32)
     y=np.linspace(0,1,H)[:,None]
-    g=np.clip((y-0.52)/0.26,0,1)**1.3*0.93            # pastdan navy gradient
+    g=np.clip((y-0.38)/0.3,0,1)**1.1*0.97            # pastdan navy gradient
     t=np.clip((0.16-y)/0.16,0,1)*0.55                 # tepada logo uchun yengil soya
     a=a*(1-g[...,None])+np.array(NAVY)*g[...,None]
     a=a*(1-t[...,None])
