@@ -1,0 +1,118 @@
+{
+"src": "src1.mp4",
+"bg": "/mnt/user-data/uploads/fada6a84-image.png",
+"scale": 1.3,
+"crop": [
+657,
+571
+],
+"logo": "logo_w.png",
+"out": "lavha_abuloliya.mp4",
+"hook": "Qulni amirlik kursisiga kim o‘tqazdi?",
+"hook_y": 300,
+"credit": "Shayx Suhayb Saqqor darsidan",
+"credit_y": 1530,
+"sub_y": 690,
+"segs": [
+[
+29.87,
+48.91
+],
+[
+61.44,
+73.81
+],
+[
+103.27,
+164.4
+]
+],
+"subs": [
+[
+29.87,
+35.6,
+"Azizlar, Abul Oliya Bani Tamim qabilasidan bo‘lgan bir ayolning quli edi."
+],
+[
+35.6,
+39.5,
+"Lekin qul bo‘la turib, Qur’onni yod olishga tirishdi."
+],
+[
+39.6,
+43.2,
+"Axir xo‘jayin quldan xizmat talab qiladi,"
+],
+[
+43.3,
+48.91,
+"bozorda ishlasa, topgan pulini olib kelishini kutadi."
+],
+[
+61.44,
+65.1,
+"U aytadi: \"Biz qul edik. Ba’zimiz xo‘jayinga soliq to‘lardi,"
+],
+[
+65.2,
+67.4,
+"ba’zimiz uy xizmatini qilardi."
+],
+[
+67.45,
+73.81,
+"Shunday bo‘lsa ham, har kecha Qur’on xatm qilardik.\""
+],
+[
+103.27,
+109.4,
+"Mana shu tirishqoqlik tufayli Alloh bu qulni ilm bilan yuksaltirdi."
+],
+[
+110.6,
+117.5,
+"Ali roziyallohu anhu xalifaligi davrida"
+],
+[
+117.6,
+122.0,
+"Abdulloh ibn Abbos Basraga amir bo‘ldi."
+],
+[
+122.1,
+131.3,
+"Abul Oliya aytadi: \"Ibn Abbos meni amirlik kursisida, o‘z yonida o‘tqazardi."
+],
+[
+131.4,
+137.6,
+"Basra amiri Ibn Abbos, yonida esa bir paytlar qul bo‘lgan Abul Oliya."
+],
+[
+137.7,
+144.1,
+"Pastda esa Quraysh zodagonlari, muhojir va ansorlarning ulug‘lari o‘tirardi."
+],
+[
+144.2,
+148.8,
+"Ular menga qarab, o‘zaro ko‘z qisishardi:"
+],
+[
+148.9,
+154.6,
+"\"Biz – Quraysh zodagonlari pastda, bu qul esa amirlik kursisidami?\""
+],
+[
+154.7,
+159.5,
+"Shunda Ibn Abbos dedi: \"Nega unga bunday qarayapsiz?"
+],
+[
+159.6,
+164.4,
+"Ilm qulni podshohlar taxtiga ko‘taradi!\"",
+"y"
+]
+]
+}
