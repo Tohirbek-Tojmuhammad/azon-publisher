@@ -5622,6 +5622,8 @@
     "media": "media/mezana-lavha/kallas.mp4",
     "cover": "media/mezana-lavha/kallas.jpg",
     "caption": "Yo mehrob, yo kitob\n\nShayx G‘asson Horun darslaridan\n\n#lavha\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "post 20 daqiqada tugamadi, keyingisiga o'tildi"
   }
 ]
