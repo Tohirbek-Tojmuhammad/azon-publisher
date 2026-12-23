@@ -34,8 +34,19 @@ def load_manual():
         t = dt.datetime.fromisoformat(m["at"])
         if t.tzinfo is None:
             t = t.replace(tzinfo=TZ)
-        out.append((t.astimezone(TZ), "telegram", m["account"], m["title"], False))
+        out.append((t.astimezone(TZ), "telegram", m["account"], m["title"], False, m.get("kind")))
     return out
+
+
+KINDS = {"video": "video", "reel": "video", "image": "rasm", "carousel": "rasm",
+         "album": "rasm", "text": "matn", "document": "fayl"}
+
+
+def kind_of(it):
+    if it.get("type") == "story":
+        m = str(it.get("media", "")).lower()
+        return "video" if m.endswith((".mp4", ".mov")) else "rasm"
+    return KINDS.get(it.get("type"))
 
 
 def collect():
@@ -46,12 +57,13 @@ def collect():
         if it["platform"] == "telegram" and it["account"] == "tohirbek":
             continue  # sizga yuboriladigan nusxalar rejaga kirmaydi
         t = dt.datetime.fromisoformat(it["at"]).astimezone(TZ)
-        rows.append((t, it["platform"], it["account"], run.post_title(it), True))
+        rows.append((t, it["platform"], it["account"], run.post_title(it), True, kind_of(it)))
     return rows
 
 
-def line(t, title, bot):
-    return f"  • {t:%H:%M} — «{title}»" + (" 🤖" if bot else "")
+def line(t, title, bot, kind=None):
+    k = f"({kind}) " if kind else ""
+    return f"  • {t:%H:%M} — {k}«{title}»" + (" 🤖" if bot else "")
 
 
 def build(now=None):
@@ -66,7 +78,7 @@ def build(now=None):
         for key, label in TG_CHANNELS:
             items = [r for r in day if r[1] == "telegram" and r[2] == key]
             out.append(f"{label}:")
-            out += [line(r[0], r[3], r[4]) for r in items] or ["  — post yo'q"]
+            out += [line(r[0], r[3], r[4], r[5]) for r in items] or ["  — post yo'q"]
         ig = [r for r in day if r[1] == "instagram"]
         out += ["", "📸 INSTAGRAM"]
         if not ig:
@@ -75,7 +87,7 @@ def build(now=None):
         for k in keys:
             name = acc["instagram"].get(k, {}).get("name", k).replace(" (Instagram)", "")
             out.append(f"{name}:")
-            out += [line(r[0], r[3], r[4]) for r in ig if r[2] == k]
+            out += [line(r[0], r[3], r[4], r[5]) for r in ig if r[2] == k]
     out += ["", "🤖 — bot o'zi joylaydi; belgisizlarini siz kanalga qo'lda rejalagansiz."]
     return "\n".join(out)
 
