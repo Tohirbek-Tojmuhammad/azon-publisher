@@ -5672,7 +5672,10 @@
     "media": "media/mezana-lavha/abuloliya.mp4",
     "cover": "media/mezana-lavha/abuloliya.jpg",
     "caption": "Ilm qulni podshohlar taxtiga ko‘taradi\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "391",
+    "link": "bot chatiga yuborildi (11.1 MB)",
+    "published_at": "2026-12-23T18:32:32.222522+00:00"
   },
   {
     "id": "2026-12-23-tg-mezana-lavha-horun",
@@ -5683,6 +5686,9 @@
     "media": "media/mezana-lavha/horun.mp4",
     "cover": "media/mezana-lavha/horun.jpg",
     "caption": "Xalifadan ham sharafli inson\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
-    "status": "pending"
+    "status": "done",
+    "media_id": "392",
+    "link": "bot chatiga yuborildi (8.4 MB)",
+    "published_at": "2026-12-23T18:32:35.905664+00:00"
   }
 ]
