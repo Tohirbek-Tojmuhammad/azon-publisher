@@ -18,6 +18,34 @@
     "tohirbek": {
       "chat_id": "1157950632",
       "token_secret": "TG_BOT_TOKEN"
+    },
+    "moliya_kanal": {
+      "chat_id": "@islommoliyasi_iqtisodi",
+      "token_secret": "TG_BOT_TOKEN",
+      "channel": true,
+      "name": "Ислом молияси",
+      "rules": {
+        "script": "cyrillic",
+        "footer": "t.me/islommoliyasi_iqtisodi",
+        "no_emoji_title": true,
+        "required": [
+          "Устоз Муҳаммад Одил Ҳамид"
+        ]
+      }
+    },
+    "arab_kanal": {
+      "chat_id": "@arabtili_qurontili",
+      "token_secret": "TG_BOT_TOKEN",
+      "channel": true,
+      "name": "Араб тили ва Қуръон",
+      "rules": {
+        "script": "cyrillic",
+        "footer": "t.me/arabtili_qurontili",
+        "no_emoji_title": true,
+        "required": [
+          "Устоз Муҳаммад Одил Ҳамид"
+        ]
+      }
     }
   },
   "youtube": {}

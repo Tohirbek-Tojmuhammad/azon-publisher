@@ -106,6 +106,10 @@ def publish_instagram(item, acc):
 def publish_telegram(item, acc):
     """Tayyor postni Tohirbek'ning chatiga bot orqali yuboradi (kanalga u o'zi uzatadi)."""
     tg = Telegram(secret(acc["token_secret"]), acc["chat_id"])
+    if acc.get("channel"):
+        # kanalga ketadigan post: avval kanal qoidalari tekshiriladi
+        from channel_rules import check
+        check(item.get("caption", ""), acc.get("rules"))
     tg.parse_mode = item.get("parse_mode")
     kind = item.get("type", "video")
     caption = item.get("caption", "")
@@ -149,9 +153,15 @@ def cleanup_media(items, done_item):
         os.remove(path)
 
 
+def channel_link(acc, message_id):
+    chat = str(acc.get("chat_id", ""))
+    return f"https://t.me/{chat.lstrip('@')}/{message_id}" if chat.startswith("@") else str(message_id)
+
+
 def notify(text):
     """Telegram orqali xabar (TG_NOTIFY_TOKEN va TG_NOTIFY_CHAT bo'lsa)."""
-    token, chat = os.environ.get("TG_NOTIFY_TOKEN"), os.environ.get("TG_NOTIFY_CHAT")
+    token = os.environ.get("TG_NOTIFY_TOKEN")
+    chat = os.environ.get("TG_NOTIFY_CHAT") or "1157950632"
     if not (token and chat):
         print("[xabar]", text)
         return
@@ -222,8 +232,20 @@ def publish_due(items, accounts, now, dry_run):
             it.update(status="done", media_id=media_id, link=link,
                       published_at=dt.datetime.now(dt.timezone.utc).isoformat())
             cleanup_media(items, it)
-            notify(f"✅ Joylandi: {label}\n{link or ''}")
+            if acc.get("channel"):
+                link = channel_link(acc, media_id)
+                it["link"] = link
+                notify(f"✅ {acc.get('name', it['account'])} kanaliga chiqdi:\n{link}")
+            else:
+                notify(f"✅ Joylandi: {label}\n{link or ''}")
         except Exception as e:  # noqa: BLE001
+            from channel_rules import RuleError
+            if isinstance(e, RuleError):  # qoida buzilsa qayta urinmaymiz
+                it["status"] = "blocked"
+                it["last_error"] = str(e)
+                notify(f"⛔ Kanalga chiqarilmadi: {label}\nSabab: {e}")
+                save_queue(items)
+                continue
             traceback.print_exc()
             it["retries"] = it.get("retries", 0) + 1
             it["last_error"] = str(e)[:500]
