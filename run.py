@@ -153,6 +153,41 @@ def cleanup_media(items, done_item):
         os.remove(path)
 
 
+_OYLAR = ["yanvar", "fevral", "mart", "aprel", "may", "iyun", "iyul", "avgust",
+          "sentabr", "oktabr", "noyabr", "dekabr"]
+
+
+def post_title(item):
+    """Hisobot uchun: izohning birinchi qatori (HTML, emoji va ortiqcha belgilarsiz)."""
+    import re
+    cap = item.get("caption") or ""
+    for line in cap.split("\n"):
+        t = re.sub(r"<[^>]+>", "", line)
+        t = re.sub(r"[^\w\s'ʻʼ‘’\"“”«»?!.,:;()\-–—/%+]", "", t).strip()
+        if t and not t.startswith("@") and "Устоз Муҳаммад" not in t:
+            return t[:120]
+    return item["id"]
+
+
+def human_time(iso=None):
+    """'23-dekabr, soat 16:00' (Istanbul vaqti)."""
+    from zoneinfo import ZoneInfo
+    d = dt.datetime.fromisoformat(iso) if iso else dt.datetime.now(dt.timezone.utc)
+    d = d.astimezone(ZoneInfo("Europe/Istanbul"))
+    return f"{d.day}-{_OYLAR[d.month - 1]}, soat {d:%H:%M}"
+
+
+def report(item, acc, ok=True, extra=""):
+    where = acc.get("name", item["account"]) if acc else item["account"]
+    head = "✅ Joylandi" if ok else extra
+    lines = [f"{head}: «{post_title(item)}»", f"Qayerga: {where}",
+             f"Qachon: {human_time(item.get('published_at') if ok else None)}"]
+    link = item.get("link")
+    if ok and link and str(link).startswith("http"):
+        lines.append(link)
+    return "\n".join(lines)
+
+
 def channel_link(acc, message_id):
     chat = str(acc.get("chat_id", ""))
     return f"https://t.me/{chat.lstrip('@')}/{message_id}" if chat.startswith("@") else str(message_id)
@@ -233,17 +268,14 @@ def publish_due(items, accounts, now, dry_run):
                       published_at=dt.datetime.now(dt.timezone.utc).isoformat())
             cleanup_media(items, it)
             if acc.get("channel"):
-                link = channel_link(acc, media_id)
-                it["link"] = link
-                notify(f"✅ {acc.get('name', it['account'])} kanaliga chiqdi:\n{link}")
-            else:
-                notify(f"✅ Joylandi: {label}\n{link or ''}")
+                it["link"] = channel_link(acc, media_id)
+            notify(report(it, acc))
         except Exception as e:  # noqa: BLE001
             from channel_rules import RuleError
             if isinstance(e, RuleError):  # qoida buzilsa qayta urinmaymiz
                 it["status"] = "blocked"
                 it["last_error"] = str(e)
-                notify(f"⛔ Kanalga chiqarilmadi: {label}\nSabab: {e}")
+                notify(report(it, acc, False, "⛔ Kanalga chiqarilmadi") + f"\nSabab: {e}")
                 save_queue(items)
                 continue
             traceback.print_exc()
@@ -251,7 +283,8 @@ def publish_due(items, accounts, now, dry_run):
             it["last_error"] = str(e)[:500]
             if it["retries"] >= MAX_RETRIES:
                 it["status"] = "error"
-                notify(f"❌ Joylanmadi ({MAX_RETRIES} urinish): {label}\n{e}")
+                notify(report(it, accounts.get(it["platform"], {}).get(it["account"]), False,
+                              f"❌ Joylanmadi ({MAX_RETRIES} urinish)") + f"\nSabab: {e}")
         save_queue(items)
     return len(todo)
 

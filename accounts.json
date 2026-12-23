@@ -2,28 +2,32 @@
   "instagram": {
     "ilm_chashmalari": {
       "user_id": "17841446535963366",
-      "token_secret": "IG_ILM_CHASHMALARI_TOKEN"
+      "token_secret": "IG_ILM_CHASHMALARI_TOKEN",
+      "name": "Ilm Chashmalari (Instagram)"
     },
     "registon": {
       "user_id": "17841455727640593",
-      "token_secret": "IG_REGISTON_TOKEN"
+      "token_secret": "IG_REGISTON_TOKEN",
+      "name": "Registon TV (Instagram)"
     },
     "mezana": {
       "user_id": "17841450241093692",
       "username": "mezanaakademiyasi",
-      "token_secret": "IG_MEZANA_TOKEN"
+      "token_secret": "IG_MEZANA_TOKEN",
+      "name": "Mezana Akademiyasi (Instagram)"
     }
   },
   "telegram": {
     "tohirbek": {
       "chat_id": "1157950632",
-      "token_secret": "TG_BOT_TOKEN"
+      "token_secret": "TG_BOT_TOKEN",
+      "name": "sizga, bot chatiga"
     },
     "moliya_kanal": {
       "chat_id": "@islommoliyasi_iqtisodi",
       "token_secret": "TG_BOT_TOKEN",
       "channel": true,
-      "name": "Ислом молияси",
+      "name": "Islom moliyasi kanali (Telegram)",
       "rules": {
         "script": "cyrillic",
         "footer": "t.me/islommoliyasi_iqtisodi",
@@ -37,7 +41,7 @@
       "chat_id": "@arabtili_qurontili",
       "token_secret": "TG_BOT_TOKEN",
       "channel": true,
-      "name": "Араб тили ва Қуръон",
+      "name": "Arab tili va Qur'on kanali (Telegram)",
       "rules": {
         "script": "cyrillic",
         "footer": "t.me/arabtili_qurontili",
