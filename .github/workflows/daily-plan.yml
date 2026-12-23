@@ -1,0 +1,22 @@
+name: daily-plan
+on:
+  schedule:
+    - cron: "27 5 * * *"   # 08:27 Istanbul; skript 09:00 gacha kutadi
+  workflow_dispatch: {}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: Send daily plan
+        env:
+          TG_NOTIFY_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_NOTIFY_CHAT: ${{ vars.TG_NOTIFY_CHAT }}
+        run: python -u tools/daily_plan.py
