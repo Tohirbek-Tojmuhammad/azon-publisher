@@ -204,7 +204,7 @@ def mark_bot_copies(items, accounts, dry_run=False):
         src = by_id.get(it.get("bot_copy_of"), {})
         base = src.get("caption") or it.get("caption", "")
         head = "\n".join([f"✅ Joylandi: «{html.escape(post_title(it), quote=False)}»",
-                          f"Qayerga: {html.escape(acc.get("name", it["account"]), quote=False)}",
+                          f"Qayerga: {html.escape(acc.get('name', it['account']), quote=False)}",
                           f"Qachon: {human_time(it['at'])}"])
         if dry_run:
             print(f"[dry-run] belgilanardi {it['bot_msg']}:\n{head}")
