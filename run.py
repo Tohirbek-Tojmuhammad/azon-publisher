@@ -188,6 +188,39 @@ def report(item, acc, ok=True, extra=""):
     return "\n".join(lines)
 
 
+def mark_bot_copies(items, accounts, dry_run=False):
+    """Kanalga rejalashtirilgan videoning bot chatidagi nusxasi izohi boshiga
+    "✅ Joylandi: «sarlavha» / Qayerga / Qachon" yoziladi (bir marta)."""
+    import html
+    tg_acc = accounts["telegram"]["tohirbek"]
+    tg = None
+    by_id = {i["id"]: i for i in items}
+    for it in items:
+        if it.get("platform") != "telegram" or it.get("bot_marked") or not it.get("bot_msg"):
+            continue
+        acc = accounts["telegram"].get(it["account"], {})
+        if not acc.get("channel") or it.get("status") == "blocked":
+            continue
+        src = by_id.get(it.get("bot_copy_of"), {})
+        base = src.get("caption") or it.get("caption", "")
+        head = "\n".join([f"✅ Joylandi: «{html.escape(post_title(it), quote=False)}»",
+                          f"Qayerga: {html.escape(acc.get("name", it["account"]), quote=False)}",
+                          f"Qachon: {human_time(it['at'])}"])
+        if dry_run:
+            print(f"[dry-run] belgilanardi {it['bot_msg']}:\n{head}")
+            continue
+        try:
+            tg = tg or Telegram(secret(tg_acc["token_secret"]), tg_acc["chat_id"])
+            tg.edit_caption(it["bot_msg"], head + "\n\n" + base, parse_mode="HTML")
+            it["bot_marked"] = True
+            print(f"Bot nusxasi belgilandi: {it['id']}")
+        except Exception as e:  # noqa: BLE001
+            if "message is not modified" in str(e):
+                it["bot_marked"] = True
+            else:
+                print(f"Bot nusxasini belgilab bo'lmadi ({it['id']}): {e}")
+
+
 def channel_link(acc, message_id):
     chat = str(acc.get("chat_id", ""))
     return f"https://t.me/{chat.lstrip('@')}/{message_id}" if chat.startswith("@") else str(message_id)
@@ -301,6 +334,7 @@ def main():
         else (lambda: dt.datetime.now(dt.timezone.utc))
     items, accounts = load(QUEUE), load(ACCOUNTS)
     started = clock()
+    mark_bot_copies(items, accounts, args.dry_run or bool(args.now))
     done_any = publish_due(items, accounts, started, args.dry_run)
     saved_upto = 0
 

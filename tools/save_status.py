@@ -8,7 +8,7 @@ import json
 import subprocess
 import sys
 
-FIELDS = ["status", "media_id", "link", "published_at", "retries", "last_error"]
+FIELDS = ["status", "media_id", "link", "published_at", "retries", "last_error", "bot_marked"]
 
 
 def sh(*a, check=True, **k):
@@ -17,7 +17,7 @@ def sh(*a, check=True, **k):
 
 def main():
     local = json.load(open("queue.json", encoding="utf-8"))
-    changed = {i["id"]: i for i in local if i.get("status", "pending") != "pending" or i.get("retries")}
+    changed = {i["id"]: i for i in local if i.get("status", "pending") != "pending" or i.get("retries") or i.get("bot_marked")}
     deleted = [p for p in sh("git", "ls-files", "-d").stdout.split("\n") if p]
     if not changed and not deleted:
         print("O'zgarish yo'q.")
