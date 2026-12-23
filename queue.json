@@ -5662,5 +5662,27 @@
     "cover": "media/mezana-lavha/horun.jpg",
     "caption": "Xalifadan ham sharafli inson\n\nShayx Suhayb Saqqor darslaridan\n\n#lavha\n\n@mezanaakademiyasi",
     "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-mezana-lavha-abuloliya",
+    "at": "2026-12-23T18:31:41+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/mezana-lavha/abuloliya.mp4",
+    "cover": "media/mezana-lavha/abuloliya.jpg",
+    "caption": "Ilm qulni podshohlar taxtiga ko‘taradi\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-mezana-lavha-horun",
+    "at": "2026-12-23T18:31:41+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/mezana-lavha/horun.mp4",
+    "cover": "media/mezana-lavha/horun.jpg",
+    "caption": "Xalifadan ham sharafli inson\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
+    "status": "pending"
   }
 ]
