@@ -5454,9 +5454,12 @@
     "id": "2026-12-23-tg-tolib1-ibodat-v2",
     "at": "2026-12-23T12:04:01+00:00",
     "media": "media/domla-tg/tolib1-ibodat-v2.mp4",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+    "media_id": "388",
+    "link": "bot chatiga yuborildi (20.1 MB)",
+    "published_at": "2026-12-23T12:20:53.578048+00:00"
   },
   {
     "platform": "telegram",
