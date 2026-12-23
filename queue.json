@@ -5615,15 +5615,13 @@
   },
   {
     "id": "2026-12-23-ig-mezana-lavha-kallas",
-    "at": "2026-12-23T18:00:00+03:00",
+    "at": "2026-12-23T15:24:37+00:00",
     "platform": "instagram",
     "account": "mezana",
     "type": "reel",
     "media": "media/mezana-lavha/kallas.mp4",
     "cover": "media/mezana-lavha/kallas.jpg",
     "caption": "Yo mehrob, yo kitob\n\nShayx G‘asson Horun darslaridan\n\n#lavha\n\n@mezanaakademiyasi",
-    "status": "pending",
-    "retries": 1,
-    "last_error": "post 20 daqiqada tugamadi, keyingisiga o'tildi"
+    "status": "pending"
   }
 ]

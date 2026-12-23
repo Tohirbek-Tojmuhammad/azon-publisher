@@ -21,6 +21,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
+      - name: Install ffmpeg
+        timeout-minutes: 6
+        continue-on-error: true
+        run: |
+          which ffmpeg || (sudo apt-get install -y -qq --no-install-recommends ffmpeg || (sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq --no-install-recommends ffmpeg))
       - name: Publish due posts
         env:
           IG_ILM_CHASHMALARI_TOKEN: ${{ secrets.IG_ILM_CHASHMALARI_TOKEN }}

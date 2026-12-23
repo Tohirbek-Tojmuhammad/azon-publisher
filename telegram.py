@@ -29,8 +29,16 @@ def _check(r):
 def _ensure_ffmpeg():
     if shutil.which("ffmpeg"):
         return
-    subprocess.run("sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg",
-                   shell=True, check=True)
+    # apt ba'zan osilib qoladi: vaqt chegarasi bilan, bir necha urinish
+    for cmd in ("sudo apt-get install -y -qq --no-install-recommends ffmpeg",
+                "sudo apt-get update -qq -o Acquire::Retries=3 && sudo apt-get install -y -qq --no-install-recommends ffmpeg"):
+        try:
+            subprocess.run(cmd, shell=True, check=True, timeout=240)
+            if shutil.which("ffmpeg"):
+                return
+        except Exception as e:
+            print("ffmpeg o'rnatishda xato:", e)
+    raise RuntimeError("ffmpeg o'rnatilmadi")
 
 
 def _probe(path):
