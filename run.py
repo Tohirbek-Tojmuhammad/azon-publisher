@@ -335,6 +335,8 @@ def main():
     items, accounts = load(QUEUE), load(ACCOUNTS)
     started = clock()
     mark_bot_copies(items, accounts, args.dry_run or bool(args.now))
+    if not (args.dry_run or args.now) and any(i.get("bot_marked") for i in items):
+        save_queue(items)
     done_any = publish_due(items, accounts, started, args.dry_run)
     saved_upto = 0
 
