@@ -18,35 +18,65 @@ def day_label(d, base):
     return f"{name}, {d.day}-{run._OYLAR[d.month - 1]}"
 
 
+TG_CHANNELS = [  # hisobotda doim birinchi, shu tartibda
+    ("moliya_kanal", "Islom moliyasi"),
+    ("arab_kanal", "Arab tili va Qur'on"),
+]
+IG_ORDER = ["ilm_chashmalari", "registon", "mezana"]
+
+
+def load_manual():
+    path = os.path.join(ROOT, "manual_schedule.json")
+    if not os.path.exists(path):
+        return []
+    out = []
+    for m in run.load(path).get("items", []):
+        t = dt.datetime.fromisoformat(m["at"])
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=TZ)
+        out.append((t.astimezone(TZ), "telegram", m["account"], m["title"], False))
+    return out
+
+
+def collect():
+    rows = load_manual()
+    for it in run.load(run.QUEUE):
+        if it.get("status", "pending") != "pending":
+            continue
+        if it["platform"] == "telegram" and it["account"] == "tohirbek":
+            continue  # sizga yuboriladigan nusxalar rejaga kirmaydi
+        t = dt.datetime.fromisoformat(it["at"]).astimezone(TZ)
+        rows.append((t, it["platform"], it["account"], run.post_title(it), True))
+    return rows
+
+
+def line(t, title, bot):
+    return f"  • {t:%H:%M} — «{title}»" + (" 🤖" if bot else "")
+
+
 def build(now=None):
     now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(TZ)
     today = now.date()
-    days = [today, today + dt.timedelta(days=1)]
-    q = run.load(run.QUEUE)
     acc = run.load(run.ACCOUNTS)
-    out = ["🗓 Publisher rejasi"]
-    for d in days:
-        items = []
-        for it in q:
-            if it.get("status", "pending") != "pending":
-                continue
-            if it["platform"] == "telegram" and it["account"] == "tohirbek":
-                continue  # sizga yuboriladigan nusxalar rejaga kirmaydi
-            t = dt.datetime.fromisoformat(it["at"]).astimezone(TZ)
-            if t.date() == d:
-                items.append((t, it))
-        out.append("")
-        out.append(f"📌 {day_label(d, today)}")
-        if not items:
-            out.append("— reja yo'q")
-            continue
-        groups = {}
-        for t, it in sorted(items, key=lambda x: x[0]):
-            name = acc.get(it["platform"], {}).get(it["account"], {}).get("name", it["account"])
-            groups.setdefault(name, []).append(f"soat {t:%H:%M} — «{run.post_title(it)}»")
-        for name, rows in groups.items():
+    rows = collect()
+    out = ["🗓 Kunlik reja"]
+    for d in (today, today + dt.timedelta(days=1)):
+        day = sorted((r for r in rows if r[0].date() == d), key=lambda r: r[0])
+        out += ["", f"📌 {day_label(d, today)}", "", "📢 TELEGRAM KANALLAR"]
+        for key, label in TG_CHANNELS:
+            items = [r for r in day if r[1] == "telegram" and r[2] == key]
+            out.append(f"{label}:")
+            out += [line(r[0], r[3], r[4]) for r in items] or ["  — post yo'q"]
+        ig = [r for r in day if r[1] == "instagram"]
+        out += ["", "📸 INSTAGRAM"]
+        if not ig:
+            out.append("  — post yo'q")
+        keys = sorted({r[2] for r in ig}, key=lambda k: IG_ORDER.index(k) if k in IG_ORDER else 99)
+        for k in keys:
+            name = acc["instagram"].get(k, {}).get("name", k).replace(" (Instagram)", "")
             out.append(f"{name}:")
-            out.extend(f"  • {r}" for r in rows)
+            out += [line(r[0], r[3], r[4]) for r in ig if r[2] == k]
+    out += ["", "🤖 — bot o'zi joylaydi; belgisizlarini siz kanalga qo'lda rejalagansiz."]
     return "\n".join(out)
 
 
