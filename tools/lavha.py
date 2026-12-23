@@ -12,8 +12,11 @@ ap=cv2.approxPolyDP(c,0.02*cv2.arcLength(c,True),True).reshape(-1,2).astype(np.f
 # tartib: TL,TR,BR,BL
 ss=ap.sum(1); d=np.diff(ap,axis=1).ravel()
 q=np.array([ap[ss.argmin()],ap[d.argmin()],ap[ss.argmax()],ap[d.argmax()]],np.float32)
-cen=q.mean(0); q=cen+(q-cen)*1.012
-green=cv2.dilate(m,np.ones((5,5),np.uint8))
+cen=q.mean(0); q=cen+(q-cen)*cfg.get('grow',1.012)
+b_,g_,r_=[bg[...,i].astype(np.int16) for i in range(3)]
+spill=(g_>r_+25)&(g_>b_+25)
+gray=((b_+r_)//2).clip(0,255).astype(np.uint8)
+for i in range(3): bg[...,i]=np.where(spill,gray,bg[...,i])
 # yuqori qismni o'qilishi uchun xiralashtirish
 yy,xx=np.mgrid[0:H,0:W]; r=np.sqrt(((xx-W/2)/(W*0.75))**2+((yy-H*0.55)/(H*0.7))**2)
 vig=np.clip(1-0.55*r**2,0.35,1)*cfg.get('dark',0.5)
@@ -52,7 +55,7 @@ segs=cfg['segs'];offs=[];o=0
 for a,b in segs: offs.append(o);o+=b-a
 TOTAL=o
 def chunks(t0,t1,txt,mx=cfg.get('chunk',22)):
-    ws=txt.split();out=[];cur=''
+    ws=[w for w in txt.replace(' – ','\u00a0– ').split(' ') if w];out=[];cur=''
     for w in ws:
         n=(cur+' '+w).strip()
         if len(n)<=mx or not cur: cur=n

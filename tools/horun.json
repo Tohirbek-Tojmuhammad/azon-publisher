@@ -1,0 +1,97 @@
+{
+"src": "suhayb_horun.mp4",
+"bg": "/mnt/user-data/uploads/4854ba4f-image.png",
+"scale": 0.85,
+"crop": [
+443,
+0
+],
+"logo": "logo_w.png",
+"out": "lavha_horun.mp4",
+"hook": "",
+"hook_y": 300,
+"credit": "",
+"credit_y": 1530,
+"sub_y": 700,
+"segs": [
+[
+20.2,
+91.6
+]
+],
+"subs": [
+[
+20.2,
+26.31,
+"Yahyo ibn Aksam rivoyat qiladi: Xalifa Horun ar-Rashid menga dedi:"
+],
+[
+27.6,
+33.48,
+"U vaziri Yahyodan so‘radi: \"Eng ulug‘ martaba qaysi?"
+],
+[
+33.87,
+37.85,
+"Ey Yahyo, eng ulug‘, eng sharafli daraja qaysi?\""
+],
+[
+38.64,
+40.67,
+"Men: \"Siz turgan shu martaba, ey mo‘minlar amiri\", dedim."
+],
+[
+41.58,
+45.74,
+"U: \"Mendan ham ulug‘roq kishini bilasanmi?\" dedi. \"Yo‘q\", dedim."
+],
+[
+46.61,
+49.91,
+"Horun dedi: \"Lekin men bilaman. Mendan ham sharafliroq bir kishi bor."
+],
+[
+50.37,
+54.7,
+"U ilm halqasida o‘tirib: \"Bizga falonchi falonchidan rivoyat qildi,"
+],
+[
+55.0,
+62.44,
+"Rasululloh sollallohu alayhi vasallam aytdilar\" deydi. U men – Horun ar-Rashiddan sharafliroq!\""
+],
+[
+63.24,
+72.06,
+"Vaziri Yahyo dedi: \"Ey mo‘minlar amiri, siz Rasululloh sollallohu alayhi vasallamning amakivachchalari"
+],
+[
+72.41,
+74.12,
+"va musulmonlar xalifasisiz-ku?\""
+],
+[
+74.62,
+78.71,
+"Horun dedi: \"Ha, bilib qo‘y, u mendan yaxshiroq!"
+],
+[
+79.2,
+85.5,
+"Chunki uning ismi Rasulullohning ismlari bilan birga yuradi, shuning uchun hech qachon o‘lmaydi."
+],
+[
+86.43,
+88.62,
+"Ey Yahyo, biz o‘lib, yo‘q bo‘lib ketamiz."
+],
+[
+88.93,
+91.5,
+"Olimlar esa dunyo turguncha boqiy qoladilar!\"",
+"y"
+]
+],
+"dark": 0.8,
+"grow": 1.02
+}

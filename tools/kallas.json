@@ -1,0 +1,86 @@
+{
+"src": "gasson_kallas.mp4",
+"bg": "/mnt/user-data/uploads/fada6a84-image.png",
+"scale": 1.15,
+"crop": [
+519,
+283
+],
+"logo": "logo_w.png",
+"out": "lavha_kallas.mp4",
+"hook": "",
+"hook_y": 300,
+"credit": "",
+"credit_y": 1530,
+"sub_y": 870,
+"segs": [
+[
+9.4,
+28.5
+],
+[
+31.45,
+76.6
+]
+],
+"subs": [
+[
+9.49,
+14.58,
+"Shuning uchun Hasan Basriy rahimahulloh shunday deganlar:"
+],
+[
+18.62,
+23.51,
+"\"Ilmni ibodatga zarar bermaydigan darajada izlang,"
+],
+[
+24.78,
+28.42,
+"ibodatni esa ilmga zarar bermaydigan darajada qiling.\""
+],
+[
+31.51,
+36.18,
+"Shu bois Shom allomasi Shayx Adib Kallos rahimahullohdan"
+],
+[
+37.14,
+45.56,
+"ayrim shogirdlari so‘rashibdi: \"Bu darajaga qanday erishgansiz?\""
+],
+[
+46.83,
+51.64,
+"U zot javob beribdilar: \"Nahv o‘qiyman, o‘qiyveraman, charchasam,"
+],
+[
+52.62,
+57.0,
+"fiqhga o‘taman. Uni ham o‘qiyveraman, malol kelsa,"
+],
+[
+57.0,
+62.0,
+"tafsirga o‘taman. O‘qiyveraman, zeriksam,"
+],
+[
+62.0,
+66.81,
+"aqida ilmiga o‘taman. Undan keyin esa namozga turaman.\""
+],
+[
+68.46,
+72.22,
+"Shuning uchun aytilgan: \"Yo mehrob, yo kitob.",
+"y"
+],
+[
+74.25,
+76.5,
+"Biri ikkinchisisiz bo‘lmaydi.\"",
+"y"
+]
+],
+"dark": 0.55
+}
