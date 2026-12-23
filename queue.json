@@ -5595,5 +5595,27 @@
     "media_id": "387",
     "link": "bot chatiga yuborildi (24.2 MB)",
     "published_at": "2026-12-23T12:19:36.997086+00:00"
+  },
+  {
+    "id": "2026-12-23-tg-mezana-lavha-kallas",
+    "at": "2026-12-23T13:28:02+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/mezana-lavha/kallas.mp4",
+    "cover": "media/mezana-lavha/kallas.jpg",
+    "caption": "Yo mehrob, yo kitob\n\nShayx G‘asson Horun darslaridan\n\n@mezanauz",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-ig-mezana-lavha-kallas",
+    "at": "2026-12-23T18:00:00+03:00",
+    "platform": "instagram",
+    "account": "mezana",
+    "type": "reel",
+    "media": "media/mezana-lavha/kallas.mp4",
+    "cover": "media/mezana-lavha/kallas.jpg",
+    "caption": "Yo mehrob, yo kitob\n\nShayx G‘asson Horun darslaridan\n\n#lavha\n\n@mezanaakademiyasi",
+    "status": "pending"
   }
 ]
