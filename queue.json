@@ -5143,5 +5143,77 @@
     "cover": "media/registon-reels/m3_ayol_haq.jpg",
     "caption": "Ayol kishi heç qaçon yutqizmaydi\n\n@registon.tv",
     "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-savol-afzal",
+    "at": "2026-12-23T06:00:18+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-afzal.mp4",
+    "cover": "media/domla-tg/savol-afzal.jpg",
+    "parse_mode": "HTML",
+    "caption": "Энг афзал ибодат қайси?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-savol-manip",
+    "at": "2026-12-23T06:00:18+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-manip.mp4",
+    "cover": "media/domla-tg/savol-manip.jpg",
+    "parse_mode": "HTML",
+    "caption": "Мижозни манипуляция билан сотса бўладими?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-savol-kitob",
+    "at": "2026-12-23T06:00:18+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-kitob.mp4",
+    "cover": "media/domla-tg/savol-kitob.jpg",
+    "parse_mode": "HTML",
+    "caption": "Китоб ўқисам уйқум келади, нима қилай?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-savol-iymon",
+    "at": "2026-12-23T06:00:18+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-iymon.mp4",
+    "cover": "media/domla-tg/savol-iymon.jpg",
+    "parse_mode": "HTML",
+    "caption": "Иймон заифлигини қандай даволаймиз?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-savol-bola",
+    "at": "2026-12-23T06:00:18+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-bola.mp4",
+    "cover": "media/domla-tg/savol-bola.jpg",
+    "parse_mode": "HTML",
+    "caption": "Болалар қулоқ солмаса нима қилиш керак?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
+  },
+  {
+    "id": "2026-12-23-tg-savol-psix",
+    "at": "2026-12-23T06:00:18+00:00",
+    "platform": "telegram",
+    "account": "tohirbek",
+    "type": "video",
+    "media": "media/domla-tg/savol-psix.mp4",
+    "cover": "media/domla-tg/savol-psix.jpg",
+    "parse_mode": "HTML",
+    "caption": "Психолог бўлиш динда ҳароми?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/muhammadodiluzofficial\">Dr. Muhammad Odil Hamid</a>",
+    "status": "pending"
   }
 ]
