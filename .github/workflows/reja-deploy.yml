@@ -1,0 +1,31 @@
+name: reja-deploy
+on:
+  push:
+    branches: [main]
+    paths: ["reja/**", ".github/workflows/reja-deploy.yml"]
+  workflow_dispatch: {}
+concurrency:
+  group: reja-deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Cloudflare'ga joylash
+        working-directory: reja
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx -y wrangler@4 deploy | tee deploy.log
+      - name: Bot chatiga "Reja" tugmasi
+        env:
+          TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        run: |
+          URL=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' reja/deploy.log | head -1)
+          echo "URL=$URL"
+          curl -sS "https://api.telegram.org/bot$TOKEN/setChatMenuButton" \
+            -H 'Content-Type: application/json' \
+            -d "{\"chat_id\":1157950632,\"menu_button\":{\"type\":\"web_app\",\"text\":\"Reja\",\"web_app\":{\"url\":\"$URL\"}}}"
