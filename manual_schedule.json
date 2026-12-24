@@ -11,7 +11,8 @@
    "at": "2026-12-24T16:15",
    "account": "moliya_kanal",
    "title": "Дўконда йўқ товарни сотса бўладими?",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-24T18:30",
@@ -29,7 +30,8 @@
    "at": "2026-12-25T16:15",
    "account": "moliya_kanal",
    "title": "Қарз бериб, устига фоиз сўраса...?",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-25T18:30",
@@ -47,7 +49,8 @@
    "at": "2026-12-26T16:15",
    "account": "moliya_kanal",
    "title": "Молни сотиб, ўзим ишлатиб тураман дейиш мумкинми?",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-26T18:30",
@@ -65,7 +68,8 @@
    "at": "2026-12-27T16:15",
    "account": "moliya_kanal",
    "title": "Савдо қилинаётган мажлисдан туриб кетса, савдо боғланадими?",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-27T18:30",
@@ -83,13 +87,15 @@
    "at": "2026-12-24T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 6-дарс. Иқлоб",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-24T17:15",
    "account": "arab_kanal",
    "title": "Инсон оилани ташлаб ибодатга берилса...",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-24T19:33",
@@ -107,13 +113,15 @@
    "at": "2026-12-25T16:00",
    "account": "arab_kanal",
    "title": "Руҳий тарбия, 6-дарс | Дуонинг ижобати кечикиши",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-25T17:15",
    "account": "arab_kanal",
    "title": "Эрим ишини ташлаб девоналарга қўшилди",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2026-12-25T19:34",
@@ -161,79 +169,92 @@
    "at": "2026-12-31T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 7-дарс. Идғом",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-01T16:00",
    "account": "arab_kanal",
    "title": "Руҳий тарбия, 7-дарс",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-07T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 8-дарс. Ғунналик ва ғуннасиз идғом",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-08T16:00",
    "account": "arab_kanal",
    "title": "Руҳий тарбия, 8-дарс | Аллоҳ таолони таниш йўлининг очилиши қандоқ бўлади",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-14T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 9-дарс. Ихфо",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-15T16:00",
    "account": "arab_kanal",
    "title": "Руҳий тарбия, 9-дарс | Амал ҳолга боғлиқдир",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-21T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 10-дарс. Мад",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-22T16:00",
    "account": "arab_kanal",
    "title": "Руҳий тарбия, 10-дарс",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-28T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 11-дарс. Қалқала",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-01-29T16:00",
    "account": "arab_kanal",
    "title": "Руҳий тарбия, 11-дарс | Ўзини ҳумулга кўмишдан мурод нима?",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-02-04T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-02-25T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 15-дарс. Мад муттасил",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   },
   {
    "at": "2027-03-04T16:00",
    "account": "arab_kanal",
    "title": "Қуръон алифбоси ва Тажвид дарси, 16-дарс. Мад мунфасил",
-   "kind": "video"
+   "kind": "video",
+   "type": "video"
   }
  ]
 }

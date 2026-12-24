@@ -8,13 +8,13 @@
 <style>
   :root{
     --bg:#f4f5f7; --card:#ffffff; --text:#16181d; --muted:#8a8f98; --line:#eceef1;
-    --accent:#2f6fde; --ok:#1f9d55; --err:#d93a3a;
+    --accent:#2f6fde; --vid:#e0612f; --ok:#1f9d55; --err:#d93a3a;
   }
   @media (prefers-color-scheme: dark){
-    :root{ --bg:#0f1115; --card:#1a1d23; --text:#eef0f3; --muted:#8b919b; --line:#262a31; }
+    :root{ --vid:#ff8a57; --bg:#0f1115; --card:#1a1d23; --text:#eef0f3; --muted:#8b919b; --line:#262a31; }
   }
-  html.dark{--bg:#0f1115;--card:#1a1d23;--text:#eef0f3;--muted:#8b919b;--line:#262a31}
-  html.light{--bg:#f4f5f7;--card:#ffffff;--text:#16181d;--muted:#8a8f98;--line:#eceef1}
+  html.dark{--vid:#ff8a57;--bg:#0f1115;--card:#1a1d23;--text:#eef0f3;--muted:#8b919b;--line:#262a31}
+  html.light{--vid:#e0612f;--bg:#f4f5f7;--card:#ffffff;--text:#16181d;--muted:#8a8f98;--line:#eceef1}
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:var(--bg);color:var(--text);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
        -webkit-font-smoothing:antialiased;padding-bottom:40px}
@@ -43,6 +43,10 @@
   .time{width:42px;flex:none;font-weight:600;font-variant-numeric:tabular-nums;padding-top:1px}
   .body{flex:1;min-width:0}
   .title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .title.vid{color:var(--vid);font-weight:600}
+  .play{font-size:10px;margin-right:6px;vertical-align:2px}
+  .legend{padding:6px 18px 0;font-size:12px;color:var(--muted)}
+  .legend b{color:var(--vid);font-weight:600}
   .ch{margin-top:3px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
   .dot{width:8px;height:8px;border-radius:50%;flex:none}
   .st{flex:none;font-size:13px;font-weight:600;padding-top:2px}
@@ -61,6 +65,7 @@
   <div class="upd"><span id="upd">Yuklanmoqda…</span><button id="ref" aria-label="Yangilash">↻</button></div>
 </header>
 <div class="chips" id="chips"></div>
+<div class="legend"><b>▶ To'q sariq</b> — video, oddiy rangda — matn yoki rasmli post</div>
 <main id="list"><div class="msg">Yuklanmoqda…</div></main>
 
 <script>
@@ -121,14 +126,14 @@ async function load(){
     for (const it of q){
       const k = it.platform + "/" + it.account;
       if (!CH[k] || it.status === "paused") continue;
-      out.push({at:new Date(it.at), k, title:title(it.caption, it.id), status:it.status||"pending",
+      out.push({at:new Date(it.at), k, title:title(it.caption, it.id), status:it.status||"pending", video:["video","reel"].includes(it.type),
                 link:(it.link||"").startsWith("http") ? it.link : null});
     }
     for (const m of (manual.items||[])){
       const k = "telegram/" + m.account;
       if (!CH[k]) continue;
       const at = new Date(/[+Z]/.test(m.at.slice(10)) ? m.at : m.at + "+03:00");
-      out.push({at, k, title:m.title, status:"manual", link:null});
+      out.push({at, k, title:m.title, status:"manual", link:null, video:m.type==="video"});
     }
     posts = out; loadedAt = new Date();
     render();
@@ -162,7 +167,7 @@ function rowHTML(p, now){
   const past = p.at <= now && cls !== "err";
   return `<div class="row${past?" past":""}${p.link?" link":""}" ${p.link?`data-link="${esc(p.link)}"`:""}>
     <div class="time">${hm(p.at)}</div>
-    <div class="body"><div class="title">${esc(p.title)}</div></div>
+    <div class="body"><div class="title${p.video?" vid":""}">${p.video?'<span class="play">▶</span>':""}${esc(p.title)}</div></div>
     <div class="st ${cls}">${txt}</div></div>`;
 }
 
