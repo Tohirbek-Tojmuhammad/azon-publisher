@@ -196,8 +196,14 @@ def mark_bot_copies(items, accounts, dry_run=False):
     tg = None
     by_id = {i["id"]: i for i in items}
     for it in items:
-        if it.get("platform") != "telegram" or it.get("bot_marked") or not it.get("bot_msg"):
+        if it.get("platform") != "telegram" or it.get("bot_marked"):
             continue
+        if not it.get("bot_msg"):  # nusxa keyinroq yuborilgan bo'lsa, uning id'sini olamiz
+            src = by_id.get(it.get("bot_copy_of"), {})
+            if src.get("status") == "done" and src.get("media_id"):
+                it["bot_msg"] = src["media_id"]
+            else:
+                continue
         acc = accounts["telegram"].get(it["account"], {})
         if not acc.get("channel") or it.get("status") == "blocked":
             continue

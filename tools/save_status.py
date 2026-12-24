@@ -8,7 +8,7 @@ import json
 import subprocess
 import sys
 
-FIELDS = ["status", "media_id", "link", "published_at", "retries", "last_error", "bot_marked"]
+FIELDS = ["status", "media_id", "link", "published_at", "retries", "last_error", "bot_marked", "bot_msg"]
 
 
 def sh(*a, check=True, **k):
