@@ -126,10 +126,12 @@ def main():
         target = now.replace(hour=9, minute=0, second=0, microsecond=0)
         if dt.timedelta(0) < target - now < dt.timedelta(minutes=40):
             time.sleep((target - now).total_seconds())
-    text = build()
+    # Reja endi mini ilovada; bot faqat ulanish muddati yaqinlashganda yozadi
     warn = token_warnings()
-    if warn:
-        text += "\n\n" + "\n".join(warn)
+    if not warn:
+        print("Ogohlantirish yo'q, xabar yuborilmadi.")
+        return
+    text = "\n".join(warn)
     print(text)
     if "--dry-run" not in sys.argv:
         run.notify(text)

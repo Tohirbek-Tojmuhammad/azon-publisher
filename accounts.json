@@ -15,6 +15,11 @@
       "username": "mezanaakademiyasi",
       "token_secret": "IG_MEZANA_TOKEN",
       "name": "Mezana Akademiyasi (Instagram)"
+    },
+    "registon_savol": {
+      "username": "registontv_savol",
+      "token_secret": "IG_REGISTON_SAVOL_TOKEN",
+      "name": "Registon TV Savol (Instagram)"
     }
   },
   "telegram": {
