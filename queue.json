@@ -5152,7 +5152,7 @@
     "collaborators": [
       "registontv_savol"
     ],
-    "retries": 1,
+    "retries": 2,
     "last_error": "Command '['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', '/home/runner/work/azon-publisher/azon-publisher/media/registon-reels/m3_ayol_haq.mp4']' returned non-zero exit status 1."
   },
   {
@@ -5658,7 +5658,10 @@
     "media": "media/mezana-lavha/abuloliya.mp4",
     "cover": "media/mezana-lavha/abuloliya.jpg",
     "caption": "Ilm qulni podshohlar taxtiga ko‘taradi\n\nShayx Suhayb Saqqor darslaridan\n\n#lavha\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18113223500365429",
+    "link": "https://www.instagram.com/reel/DhVeYOiziP3/",
+    "published_at": "2026-12-24T15:01:20.321814+00:00"
   },
   {
     "id": "2026-12-25-ig-mezana-lavha-horun",
