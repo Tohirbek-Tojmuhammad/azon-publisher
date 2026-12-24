@@ -253,7 +253,9 @@ def due(items, now):
 # GitHub jadvali (cron) ishlarni ko'pincha 30-90 daqiqa kechiktiradi yoki tashlab ketadi.
 # Shuning uchun ishga tushgan run yaqin WAIT_MAX daqiqa ichida vaqti keladigan post
 # bo'lsa, o'sha vaqtgacha kutib, postni aniq vaqtida chiqaradi.
-WAIT_MAX_MIN = 50
+# Kutish GitHub daqiqalarini yeydi: rejali (cron) ishga tushishda deyarli kutmaydi,
+# aniq vaqtdagi (16:22, 17:52, 18:52) qo'lda ishga tushirishda esa ozgina kutadi.
+WAIT_MAX_MIN = 3 if os.environ.get('GITHUB_EVENT_NAME') == 'schedule' else 12
 
 
 def next_upcoming(items, now):
