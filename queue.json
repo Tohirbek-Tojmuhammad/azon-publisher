@@ -5151,9 +5151,7 @@
     "status": "pending",
     "collaborators": [
       "registontv_savol"
-    ],
-    "retries": 2,
-    "last_error": "Command '['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', '/home/runner/work/azon-publisher/azon-publisher/media/registon-reels/m3_ayol_haq.mp4']' returned non-zero exit status 1."
+    ]
   },
   {
     "id": "2026-12-23-tg-savol-afzal",
