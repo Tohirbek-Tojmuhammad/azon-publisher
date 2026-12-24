@@ -1,0 +1,15 @@
+name: ig-audit
+on: workflow_dispatch
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          IG_ILM_CHASHMALARI_TOKEN: ${{ secrets.IG_ILM_CHASHMALARI_TOKEN }}
+        run: python tools/ig_audit.py
