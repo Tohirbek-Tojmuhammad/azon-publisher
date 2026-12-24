@@ -1,0 +1,13 @@
+name: tg-menu
+on: workflow_dispatch
+jobs:
+  menu:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Bot chatiga "Reja" tugmasini qo'yish
+        env:
+          TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+        run: |
+          curl -sS "https://api.telegram.org/bot$TOKEN/setChatMenuButton" \
+            -H 'Content-Type: application/json' \
+            -d '{"chat_id":1157950632,"menu_button":{"type":"web_app","text":"Reja","web_app":{"url":"https://tohirbek-tojmuhammad.github.io/azon-publisher/"}}}'

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reja</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root{
+    --bg:#f4f5f7; --card:#ffffff; --text:#16181d; --muted:#8a8f98; --line:#eceef1;
+    --accent:#2f6fde; --ok:#1f9d55; --err:#d93a3a;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0f1115; --card:#1a1d23; --text:#eef0f3; --muted:#8b919b; --line:#262a31; }
+  }
+  html.dark{--bg:#0f1115;--card:#1a1d23;--text:#eef0f3;--muted:#8b919b;--line:#262a31}
+  html.light{--bg:#f4f5f7;--card:#ffffff;--text:#16181d;--muted:#8a8f98;--line:#eceef1}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+       -webkit-font-smoothing:antialiased;padding-bottom:40px}
+  header{padding:18px 18px 6px;display:flex;align-items:flex-end;justify-content:space-between}
+  h1{font-size:26px;font-weight:700;letter-spacing:-.3px}
+  .upd{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:6px}
+  .upd button{border:0;background:none;color:var(--accent);font-size:18px;cursor:pointer;line-height:1}
+  .chips{display:flex;gap:8px;padding:10px 18px 4px;overflow-x:auto;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:none;border:0;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:500;
+        background:var(--card);color:var(--text);cursor:pointer}
+  .chip.on{background:var(--text);color:var(--bg)}
+  .day{margin:18px 12px 0}
+  .dayhead{display:flex;align-items:baseline;justify-content:space-between;padding:0 6px 8px}
+  .dayhead b{font-size:17px;font-weight:700}
+  .dayhead span{font-size:13px;color:var(--muted)}
+  .card{background:var(--card);border-radius:16px;overflow:hidden}
+  .sec{display:flex;align-items:center;gap:8px;padding:14px 16px 4px;font-size:13px;font-weight:700}
+  .sec + .row::before{display:none}
+  .row + .sec{border-top:1px solid var(--line);margin-top:4px}
+  .sec i{font-style:normal;font-weight:500;color:var(--muted);font-size:12px;margin-left:auto}
+  .row{display:flex;gap:14px;padding:11px 16px;align-items:flex-start;position:relative}
+  .row + .row::before{content:"";position:absolute;top:0;left:72px;right:0;border-top:1px solid var(--line)}
+  .row.link{cursor:pointer}
+  .row.past{opacity:.5}
+  .time{width:42px;flex:none;font-weight:600;font-variant-numeric:tabular-nums;padding-top:1px}
+  .body{flex:1;min-width:0}
+  .title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ch{margin-top:3px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+  .dot{width:8px;height:8px;border-radius:50%;flex:none}
+  .st{flex:none;font-size:13px;font-weight:600;padding-top:2px}
+  .st.ok{color:var(--ok)} .st.err{color:var(--err)} .st.wait{color:var(--accent)}
+  .now{display:flex;align-items:center;gap:8px;padding:2px 16px;color:var(--err);font-size:12px;font-weight:600}
+  .now::after{content:"";flex:1;border-top:1.5px solid var(--err)}
+  .empty{padding:14px 16px;color:var(--muted);font-size:14px}
+  .more{display:block;margin:18px auto 0;border:0;background:var(--card);color:var(--accent);
+        font-size:15px;font-weight:600;padding:12px 22px;border-radius:12px;cursor:pointer}
+  .msg{padding:60px 24px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Reja</h1>
+  <div class="upd"><span id="upd">Yuklanmoqda…</span><button id="ref" aria-label="Yangilash">↻</button></div>
+</header>
+<div class="chips" id="chips"></div>
+<main id="list"><div class="msg">Yuklanmoqda…</div></main>
+
+<script>
+const RAW = "https://raw.githubusercontent.com/Tohirbek-Tojmuhammad/azon-publisher/main/";
+const TZ = "Europe/Istanbul";
+const OYLAR = ["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"];
+const HAFTA = ["Yakshanba","Dushanba","Seshanba","Chorshanba","Payshanba","Juma","Shanba"];
+
+// Kanallar: tartib, nom, rang
+const CH = {
+  "telegram/moliya_kanal": {name:"Islom moliyasi", color:"#2f6fde", group:"tg", ord:1, f:"moliya"},
+  "telegram/arab_kanal":   {name:"Arab tili",      color:"#1f9d55", group:"tg", ord:2, f:"arab"},
+  "instagram/ilm_chashmalari": {name:"Ilm Chashmalari", color:"#0ea5a5", group:"ig", ord:3, f:"ig"},
+  "instagram/registon":    {name:"Registon TV",    color:"#d49a12", group:"ig", ord:4, f:"ig"},
+  "instagram/mezana":      {name:"Mezana",         color:"#8e5bd9", group:"ig", ord:5, f:"ig"},
+};
+const FILTERS = [["all","Hammasi"],["moliya","Moliya"],["arab","Arab tili"],["ig","Instagram"]];
+
+const tg = window.Telegram && Telegram.WebApp;
+if (tg && tg.initData) { try {
+  tg.ready(); tg.expand();
+  document.documentElement.className = tg.colorScheme === "dark" ? "dark" : "light";
+  const bg = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+  tg.setHeaderColor(bg); tg.setBackgroundColor(bg);
+} catch(e){} }
+
+let filter = "all", daysShown = 7, posts = [], loadedAt = null;
+
+function parts(d){
+  const p = {};
+  new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit",
+    hour:"2-digit",minute:"2-digit",hourCycle:"h23",weekday:"short"}).formatToParts(d)
+    .forEach(x => p[x.type] = x.value);
+  return p;
+}
+const dayKey = d => { const p = parts(d); return `${p.year}-${p.month}-${p.day}`; };
+const hm = d => { const p = parts(d); return `${p.hour}:${p.minute}`; };
+
+function title(cap, fallback){
+  for (const line of (cap||"").split("\n")){
+    let t = line.replace(/<[^>]+>/g,"").replace(/[^\p{L}\p{N}\s'ʻʼ‘’"“”«»?!.,:;()\-–—\/%+]/gu,"").trim();
+    if (t && !t.startsWith("@") && !t.includes("Устоз Муҳаммад")) return t;
+  }
+  return fallback;
+}
+
+async function getJSON(name){
+  const r = await fetch(RAW + name + "?t=" + Date.now(), {cache:"no-store"});
+  if (!r.ok) throw new Error(name);
+  return r.json();
+}
+
+async function load(){
+  document.getElementById("upd").textContent = "Yangilanmoqda…";
+  try{
+    const [q, manual] = await Promise.all([getJSON("queue.json"), getJSON("manual_schedule.json").catch(()=>({items:[]}))]);
+    const out = [];
+    for (const it of q){
+      const k = it.platform + "/" + it.account;
+      if (!CH[k] || it.status === "paused") continue;
+      out.push({at:new Date(it.at), k, title:title(it.caption, it.id), status:it.status||"pending",
+                link:(it.link||"").startsWith("http") ? it.link : null});
+    }
+    for (const m of (manual.items||[])){
+      const k = "telegram/" + m.account;
+      if (!CH[k]) continue;
+      const at = new Date(/[+Z]/.test(m.at.slice(10)) ? m.at : m.at + "+03:00");
+      out.push({at, k, title:m.title, status:"manual", link:null});
+    }
+    posts = out; loadedAt = new Date();
+    render();
+  }catch(e){
+    document.getElementById("upd").textContent = "Internet yo'q";
+    if (!posts.length) document.getElementById("list").innerHTML = '<div class="msg">Ma\'lumotni yuklab bo\'lmadi. ↻ ni bosing.</div>';
+  }
+}
+
+function chips(){
+  const el = document.getElementById("chips"); el.innerHTML = "";
+  for (const [id,label] of FILTERS){
+    const b = document.createElement("button");
+    b.className = "chip" + (filter===id ? " on" : ""); b.textContent = label;
+    b.onclick = () => { filter = id; render(); };
+    el.appendChild(b);
+  }
+}
+
+function statusOf(p, now){
+  if (p.status === "error" || p.status === "blocked") return ["err","Xato"];
+  if (p.status === "done") return ["ok","✓"];
+  if (p.at <= now) return p.status === "manual" ? ["ok","✓"] : ["wait","Chiqyapti"];
+  return ["",""];
+}
+
+function esc(s){ return s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function rowHTML(p, now){
+  const c = CH[p.k], [cls, txt] = statusOf(p, now);
+  const past = p.at <= now && cls !== "err";
+  return `<div class="row${past?" past":""}${p.link?" link":""}" ${p.link?`data-link="${esc(p.link)}"`:""}>
+    <div class="time">${hm(p.at)}</div>
+    <div class="body"><div class="title">${esc(p.title)}</div></div>
+    <div class="st ${cls}">${txt}</div></div>`;
+}
+
+function render(){
+  chips();
+  const now = new Date();
+  document.getElementById("upd").textContent = "Yangilandi " + hm(loadedAt);
+  const todayKey = dayKey(now);
+  const startOfToday = new Date(now.getTime() - 26*3600e3);
+  const vis = posts.filter(p => p.at >= startOfToday && dayKey(p.at) >= todayKey &&
+                                (filter==="all" || CH[p.k].f===filter));
+  const byDay = {};
+  vis.forEach(p => (byDay[dayKey(p.at)] ||= []).push(p));
+
+  let html = "", n = 0, more = false;
+  for (let i = 0; i < 120; i++){
+    const d = new Date(now.getTime() + i*86400e3), key = dayKey(d);
+    const items = (byDay[key]||[]).sort((a,b) => CH[a.k].group.localeCompare(CH[b.k].group)==0
+        ? (CH[a.k].ord - CH[b.k].ord) || (a.at - b.at)
+        : (CH[a.k].group === "tg" ? -1 : 1));
+    if (n >= daysShown){ if (Object.keys(byDay).some(k => k >= key)) more = true; break; }
+    n++;
+    if (!items.length && i > 1) continue;            // bo'sh kunlarni yashiramiz (bugun/ertadan tashqari)
+    const p = parts(d), wd = HAFTA[new Date(Date.UTC(+p.year, +p.month-1, +p.day)).getUTCDay()];
+    const name = i===0 ? "Bugun" : i===1 ? "Ertaga" : wd;
+    html += `<section class="day"><div class="dayhead"><b>${name}</b><span>${+p.day}-${OYLAR[+p.month-1]}${items.length?` · ${items.length} ta post`:""}</span></div><div class="card">`;
+    if (!items.length) html += `<div class="empty">Post rejalanmagan</div>`;
+    const keys = [...new Set(items.map(x => x.k))].sort((a,b) => CH[a].ord - CH[b].ord);
+    for (const k of keys){
+      const c = CH[k], plat = c.group === "tg" ? "Telegram" : "Instagram";
+      html += `<div class="sec"><span class="dot" style="background:${c.color}"></span>${c.name}<i>${plat}</i></div>`;
+      items.filter(x => x.k === k).sort((a,b) => a.at - b.at).forEach(x => html += rowHTML(x, now));
+    }
+    html += `</div></section>`;
+  }
+  if (more) html += `<button class="more" id="more">Keyingi kunlar</button>`;
+  const list = document.getElementById("list");
+  list.innerHTML = html || '<div class="msg">Reja bo\'sh</div>';
+  const m = document.getElementById("more");
+  if (m) m.onclick = () => { daysShown += 7; render(); };
+  list.querySelectorAll(".row.link").forEach(r => r.onclick = () => {
+    const u = r.dataset.link;
+    if (tg && tg.openTelegramLink && u.startsWith("https://t.me/")) tg.openTelegramLink(u);
+    else if (tg && tg.openLink) tg.openLink(u); else window.open(u, "_blank");
+  });
+}
+
+document.getElementById("ref").onclick = load;
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+setInterval(load, 60000);
+load();
+</script>
+</body>
+</html>
