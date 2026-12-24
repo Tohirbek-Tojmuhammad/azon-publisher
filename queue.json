@@ -5148,10 +5148,13 @@
     "media": "media/registon-reels/m3_ayol_haq.mp4",
     "cover": "media/registon-reels/m3_ayol_haq.jpg",
     "caption": "Ayol kishi heç qaçon yutqizmaydi\n\n@registon.tv",
-    "status": "pending",
+    "status": "done",
     "collaborators": [
       "registontv_savol"
-    ]
+    ],
+    "media_id": "18133915159633251",
+    "link": "https://www.instagram.com/reel/DhVgFYLOgvk/",
+    "published_at": "2026-12-24T15:16:28.834819+00:00"
   },
   {
     "id": "2026-12-23-tg-savol-afzal",
