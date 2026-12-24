@@ -114,7 +114,10 @@ def publish_telegram(item, acc):
     kind = item.get("type", "video")
     caption = item.get("caption", "")
     if kind == "edit":
-        tg.edit_caption(item["message_id"], caption, item.get("parse_mode"))
+        if item.get("text"):
+            tg.edit_text(item["message_id"], caption, item.get("parse_mode"))
+        else:
+            tg.edit_caption(item["message_id"], caption, item.get("parse_mode"))
         return str(item["message_id"]), "izoh yangilandi"
     if kind in ("video", "reel"):
         cover = item.get("cover")
@@ -189,8 +192,8 @@ def report(item, acc, ok=True, extra=""):
 
 
 def mark_bot_copies(items, accounts, dry_run=False):
-    """Kanalga rejalashtirilgan videoning bot chatidagi nusxasi izohi boshiga
-    "✅ Joylandi: «sarlavha» / Qayerga / Qachon" yoziladi (bir marta)."""
+    """Kanalga rejalashtirilgan postning bot chatidagi nusxasidan keyin (javob sifatida)
+    "✅ Joylandi: «sarlavha» / Qayerga / Qachon" xabari yuboriladi (bir marta)."""
     import html
     tg_acc = accounts["telegram"]["tohirbek"]
     tg = None
@@ -207,27 +210,15 @@ def mark_bot_copies(items, accounts, dry_run=False):
         acc = accounts["telegram"].get(it["account"], {})
         if not acc.get("channel") or it.get("status") == "blocked":
             continue
-        src = by_id.get(it.get("bot_copy_of"), {})
-        base = src.get("caption") or it.get("caption", "")
-        head = "\n".join([f"✅ Joylandi: «{html.escape(post_title(it), quote=False)}»",
-                          f"Qayerga: {html.escape(acc.get('name', it['account']), quote=False)}",
+        head = "\n".join([f"✅ Joylandi: «{post_title(it)}»",
+                          f"Qayerga: {acc.get('name', it['account'])}",
                           f"Qachon: {human_time(it['at'])}"])
         if dry_run:
             print(f"[dry-run] belgilanardi {it['bot_msg']}:\n{head}")
             continue
-        try:
-            tg = tg or Telegram(secret(tg_acc["token_secret"]), tg_acc["chat_id"])
-            if src.get("type") == "text":
-                tg.edit_text(it["bot_msg"], head + "\n\n" + base, parse_mode="HTML")
-            else:
-                tg.edit_caption(it["bot_msg"], head + "\n\n" + base, parse_mode="HTML")
-            it["bot_marked"] = True
-            print(f"Bot nusxasi belgilandi: {it['id']}")
-        except Exception as e:  # noqa: BLE001
-            if "message is not modified" in str(e):
-                it["bot_marked"] = True
-            else:
-                print(f"Bot nusxasini belgilab bo'lmadi ({it['id']}): {e}")
+        notify(head, reply_to=it["bot_msg"])
+        it["bot_marked"] = True
+        print(f"Bot nusxasi belgilandi: {it['id']}")
 
 
 def channel_link(acc, message_id):
@@ -235,7 +226,7 @@ def channel_link(acc, message_id):
     return f"https://t.me/{chat.lstrip('@')}/{message_id}" if chat.startswith("@") else str(message_id)
 
 
-def notify(text):
+def notify(text, reply_to=None):
     """Telegram orqali xabar (TG_NOTIFY_TOKEN va TG_NOTIFY_CHAT bo'lsa)."""
     token = os.environ.get("TG_NOTIFY_TOKEN")
     chat = os.environ.get("TG_NOTIFY_CHAT") or "1157950632"
@@ -244,8 +235,9 @@ def notify(text):
         return
     import requests
     requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                  data={"chat_id": chat, "text": text,
-                        "disable_web_page_preview": "true"}, timeout=30)
+                  data={"chat_id": chat, "text": text, "disable_web_page_preview": "true",
+                        **({"reply_to_message_id": int(reply_to),
+                            "allow_sending_without_reply": "true"} if reply_to else {})}, timeout=30)
 
 
 def due(items, now):
@@ -311,7 +303,19 @@ def publish_due(items, accounts, now, dry_run):
             cleanup_media(items, it)
             if acc.get("channel"):
                 it["link"] = channel_link(acc, media_id)
-            notify(report(it, acc))
+            twins = [x for x in items if x.get("bot_copy_of") == it["id"]
+                     and x.get("status", "pending") == "pending" and not x.get("bot_marked")]
+            if it.get("type") == "edit":
+                pass  # izohni tuzatish: alohida xabar shart emas
+            elif twins:
+                for tw in twins:
+                    tacc = accounts["telegram"].get(tw["account"], {})
+                    notify("\n".join([f"✅ Joylandi: «{post_title(tw)}»",
+                                      f"Qayerga: {tacc.get('name', tw['account'])}",
+                                      f"Qachon: {human_time(tw['at'])}"]), reply_to=media_id)
+                    tw.update(bot_msg=media_id, bot_marked=True)
+            else:
+                notify(report(it, acc))
         except Exception as e:  # noqa: BLE001
             from channel_rules import RuleError
             if isinstance(e, RuleError):  # qoida buzilsa qayta urinmaymiz
