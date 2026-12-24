@@ -154,9 +154,17 @@ class Instagram:
         params["access_token"] = self.token
         return _check(requests.get(f"{self.graph}/{path}", params=params, timeout=60))
 
+    @staticmethod
+    def _collab(params, collaborators):
+        """Hammualliflar (soavtor): 3 tagacha Instagram username, @ belgisisiz."""
+        names = [c.strip().lstrip("@") for c in (collaborators or []) if c and c.strip()]
+        if names:
+            params["collaborators"] = json.dumps(names[:3])
+        return params
+
     # --- video (Reels / Story) -------------------------------------------
     def _video_container(self, media_type, caption=None, share_to_feed=True,
-                         cover_url=None, thumb_offset_ms=None, trial=None):
+                         cover_url=None, thumb_offset_ms=None, trial=None, collaborators=None):
         params = {"media_type": media_type, "upload_type": "resumable"}
         if caption and media_type == "REELS":
             params["caption"] = caption
@@ -171,6 +179,7 @@ class Instagram:
                 # MANUAL — profilga o'zi qo'lda o'tkazadi; SS_PERFORMANCE — Instagram natijaga qarab o'tkazadi
                 strategy = trial if isinstance(trial, str) else "MANUAL"
                 params["trial_params"] = json.dumps({"graduation_strategy": strategy})
+            self._collab(params, collaborators)
         res = self._post(f"{self.user_id}/media", **params)
         return res["id"], res.get("uri") or f"{RUPLOAD}/{res['id']}"
 
@@ -218,7 +227,7 @@ class Instagram:
         return media_id, link
 
     def publish_reel(self, video_path, caption="", share_to_feed=True,
-                     cover_url=None, thumb_offset_ms=None, trial=None):
+                     cover_url=None, thumb_offset_ms=None, trial=None, collaborators=None):
         if not self.token.startswith("IG"):
             # Unified Login tokeni: video_url orqali
             params = {"media_type": "REELS", "video_url": host_public_video(video_path),
@@ -232,11 +241,12 @@ class Instagram:
             if trial:
                 params["trial_params"] = json.dumps(
                     {"graduation_strategy": trial if isinstance(trial, str) else "MANUAL"})
+            self._collab(params, collaborators)
             cid = self._post(f"{self.user_id}/media", **params)["id"]
             self._wait_ready(cid)
             return self._publish(cid)
         cid, uri = self._video_container("REELS", caption, share_to_feed,
-                                         cover_url, thumb_offset_ms, trial)
+                                         cover_url, thumb_offset_ms, trial, collaborators)
         self._upload_file(uri, video_path)
         self._wait_ready(cid)
         return self._publish(cid)
@@ -256,13 +266,13 @@ class Instagram:
         self._wait_ready(cid, timeout_s=120)
         return self._publish(cid)
 
-    def publish_image(self, image_url, caption=""):
-        cid = self._post(f"{self.user_id}/media", image_url=image_url,
-                         caption=caption)["id"]
+    def publish_image(self, image_url, caption="", collaborators=None):
+        cid = self._post(f"{self.user_id}/media", **self._collab(
+            {"image_url": image_url, "caption": caption}, collaborators))["id"]
         self._wait_ready(cid, timeout_s=120)
         return self._publish(cid)
 
-    def publish_carousel(self, image_urls, caption=""):
+    def publish_carousel(self, image_urls, caption="", collaborators=None):
         """image_urls: ochiq URL'lar yoki repodagi fayl yo'llari (tartib saqlanadi)."""
         image_urls = [u if u.startswith("http") else host_public(u) for u in image_urls]
         children = [
@@ -272,8 +282,9 @@ class Instagram:
         ]
         for c in children:
             self._wait_ready(c, timeout_s=120)
-        cid = self._post(f"{self.user_id}/media", media_type="CAROUSEL",
-                         children=",".join(children), caption=caption)["id"]
+        cid = self._post(f"{self.user_id}/media", **self._collab(
+            {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption},
+            collaborators))["id"]
         self._wait_ready(cid, timeout_s=180)
         return self._publish(cid)
 

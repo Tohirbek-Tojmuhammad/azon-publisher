@@ -69,6 +69,8 @@ def publish_instagram(item, acc):
     kind = item.get("type", "reel")
     media = item["media"]
     caption = item.get("caption", "")
+    # soavtor: post o'zida berilsa o'shani, bo'lmasa sahifaning doimiy hammuallifini oladi
+    collab = item.get("collaborators", acc.get("collaborators"))
     if kind == "reel":
         cover = item.get("cover")  # muqova rasmi: repodagi fayl yoki ochiq URL
         if cover and not cover.startswith("http"):
@@ -79,7 +81,7 @@ def publish_instagram(item, acc):
                                cover_url=cover,
                                # muqova berilmasa ham qora/tasodifiy kadr chiqmasin
                                thumb_offset_ms=None if cover else item.get("cover_ms", 1500),
-                               trial=item.get("trial"))
+                               trial=item.get("trial"), collaborators=collab)
     if kind == "story":
         if media.lower().endswith((".jpg", ".jpeg", ".png")):
             return ig.publish_image_story(media if media.startswith("http") else os.path.join(ROOT, media))
@@ -88,18 +90,18 @@ def publish_instagram(item, acc):
         if not media.startswith("http"):  # repodagi fayl -> vaqtinchalik ochiq URL
             from instagram import host_public
             media = host_public(os.path.join(ROOT, media))
-        return ig.publish_image(media, caption)
+        return ig.publish_image(media, caption, collaborators=collab)
     if kind == "carousel":
         paths = [m if m.startswith("http") else os.path.join(ROOT, m) for m in media]
         try:
-            return ig.publish_carousel(paths, caption)
+            return ig.publish_carousel(paths, caption, collaborators=collab)
         except Exception as e:  # noqa: BLE001
             # 3:4 qabul qilinmasa, tayyor 4:5 (1080x1350) nusxalari bilan qayta urinadi
             fb = item.get("media_45")
             if not fb or "aspect" not in str(e).lower() and "36003" not in str(e):
                 raise
             print("3:4 qabul qilinmadi, 4:5 nusxasi bilan qayta urinilmoqda:", e)
-            return ig.publish_carousel([os.path.join(ROOT, m) for m in fb], caption)
+            return ig.publish_carousel([os.path.join(ROOT, m) for m in fb], caption, collaborators=collab)
     raise ValueError(f"Noma'lum tur: {kind}")
 
 
