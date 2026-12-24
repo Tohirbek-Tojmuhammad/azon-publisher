@@ -1,0 +1,95 @@
+{
+"src": "gasson_nigoh.mp4",
+"bg": "/mnt/user-data/uploads/fada6a84-image.png",
+"scale": 1.15,
+"crop": [
+519,
+283
+],
+"logo": "logo_w.png",
+"out": "lavha_nigoh.mp4",
+"hook": "",
+"hook_y": 300,
+"credit": "",
+"credit_y": 1530,
+"sub_y": 870,
+"segs": [
+[
+178.43,
+209.51
+],
+[
+212.64,
+227.32
+],
+[
+254.75,
+283.6
+]
+],
+"subs": [
+[
+178.43,
+182.74,
+"Olimlar bilan o‘tirishga buyurilganmisan? Albatta."
+],
+[
+183.81,
+188.29,
+"Ularning yuziga qarashga buyurilganmisan? Albatta."
+],
+[
+192.09,
+196.73,
+"Yuzga qarash ta’sir qiladimi? Kofirlar Payg‘ambar sollallohu alayhi vasallamni ko‘rganlarida:"
+],
+[
+197.01,
+199.9,
+"\"Allohga qasam, bu yolg‘onchining yuzi emas\", deyishgan."
+],
+[
+199.97,
+206.86,
+"Demak, nigoh ta’sir qilar ekan. Shayximiz Shayx Mahmuddan eshitganmiz: toshbaqa"
+],
+[
+206.9,
+209.51,
+"bolalarini nigohi bilan tarbiya qilar ekan."
+],
+[
+212.64,
+221.83,
+"Rivoyatlarda kelishicha, tobeinlar janglarda sahobai kiromlar haqqi g‘alaba so‘rardilar."
+],
+[
+222.54,
+227.32,
+"Nega? Chunki ular Rasululloh sollallohu alayhi vasallamning yuzlariga qarashgan."
+],
+[
+254.75,
+263.12,
+"Shubhasiz, sizning shayxlaringiz o‘z shayxlariga qarashgan,"
+],
+[
+263.37,
+271.23,
+"ularning shayxlari ham o‘z shayxlariga. Shu tariqa uzluksiz nurli zanjir davom etadi:"
+],
+[
+271.62,
+279.2,
+"tobeinlargacha, Rasululloh sollallohu alayhi vasallamning yuziga qaragan sahobalargacha.",
+"y"
+],
+[
+279.69,
+283.6,
+"U zot esa Isro kechasida Robbilariga nazar solganlar.",
+"y"
+]
+],
+"dark": 0.55
+}

@@ -1,0 +1,72 @@
+{
+"src": "suhayb_mamun.mp4",
+"bg": "/mnt/user-data/uploads/4854ba4f-image.png",
+"scale": 0.85,
+"crop": [
+443,
+0
+],
+"logo": "logo_w.png",
+"out": "lavha_mamun.mp4",
+"hook": "",
+"hook_y": 300,
+"credit": "",
+"credit_y": 1530,
+"sub_y": 700,
+"segs": [
+[
+13.44,
+73.7
+]
+],
+"subs": [
+[
+13.44,
+16.94,
+"So‘ngra Xatib o‘z isnodi bilan Yahyo ibn Aksamdan rivoyat qildi:"
+],
+[
+17.22,
+21.59,
+"Qozi Yahyo aytadi: \"Bir kuni Ma’mun menga: \"Ey Yahyo, hadis aytmoqchiman\", dedi."
+],
+[
+22.52,
+29.78,
+"Men: \"Hadis aytishga mo‘minlar amiridan loyiqroq kim bor?\" dedim. U: \"Saroy tashqarisidagi maydonga minbar qo‘yinglar\", dedi."
+],
+[
+30.5,
+42.6,
+"Minbarga chiqib hadis aytdi. Ilk hadisni isnodi bilan Abu Hurayradan rivoyat qildi:"
+],
+[
+42.94,
+52.64,
+"Payg‘ambar sollallohu alayhi vasallam: \"Imruul Qays do‘zaxga boruvchi shoirlarning bayroqdoridir\", deganlar."
+],
+[
+53.23,
+59.98,
+"So‘ng o‘ttizga yaqin hadis aytib, tushdi. \"Ey Yahyo, majlisimiz qanday bo‘ldi?\" deb so‘radi."
+],
+[
+60.36,
+64.56,
+"Men: \"Eng ulug‘ majlis bo‘ldi, ey mo‘minlar amiri. Undan xos-u om foyda oldi\", dedim."
+],
+[
+64.95,
+67.97,
+"Ma’mun dedi: \"Yo‘q, rostini aytsam,"
+],
+[
+68.62,
+73.7,
+"bu majlisda men lazzat ko‘rmadim. Haqiqiy majlis eski kiyimli, siyohdon ko‘targan olimlarnikidir!\"",
+"y"
+]
+],
+"dark": 0.8,
+"grow": 1.02
+}

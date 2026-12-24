@@ -1,0 +1,91 @@
+{
+"src": "gasson_nigoh.mp4",
+"bg": "/mnt/user-data/uploads/4854ba4f-image.png",
+"scale": 0.85,
+"crop": [
+443,
+0
+],
+"logo": "logo_w.png",
+"out": "lavha_ilm.mp4",
+"hook": "",
+"hook_y": 300,
+"credit": "",
+"credit_y": 1530,
+"sub_y": 700,
+"segs": [
+[
+7.36,
+47.36
+],
+[
+70.15,
+96.55
+],
+[
+110.19,
+123.5
+]
+],
+"subs": [
+[
+7.36,
+13.45,
+"Imom G‘azzoliy aytadi: \"Bilib qo‘y, ilm ikki gavharning eng sharaflisi, eng afzalidir.\""
+],
+[
+14.41,
+19.24,
+"Nima uchun? Masalan, senga tanlov berildi:"
+],
+[
+20.77,
+26.55,
+"ilmiy masalalarni chuqur o‘rganib yodlash yoki yuz rakat namoz o‘qish."
+],
+[
+28.67,
+38.13,
+"O‘rganishga vaqt ketadi, ehtimol tunning ikki-uch soati. Namoz o‘qigan ham ikki-uch soat sarflaydi."
+],
+[
+38.79,
+47.36,
+"Qaysi biri afzal? O‘rganish ikkisining eng sharaflisidir, chunki u ikki fazilatni jamlagan."
+],
+[
+70.15,
+74.85,
+"Bu bir jihati. Boshqa jihati shuki, ilmning foydasi o‘zingdan boshqalarga ham o‘tadi."
+],
+[
+75.53,
+82.13,
+"Sen gapirasan, sendan minglab odam foyda oladi."
+],
+[
+83.26,
+88.79,
+"Butun bir yurt, millionlab insonlar manfaat ko‘radi."
+],
+[
+89.86,
+96.55,
+"Ammo tun bo‘yi ibodat qilsang, sendan kim foyda oladi? Faqat o‘zing."
+],
+[
+110.19,
+117.77,
+"Shuning uchun Payg‘ambar sollallohu alayhi vasallam: \"Olimning obiddan afzalligi",
+"y"
+],
+[
+118.33,
+123.5,
+"mening ummatimdagi eng oddiy kishidan afzalligim kabidir\", deganlar.",
+"y"
+]
+],
+"dark": 0.8,
+"grow": 1.02
+}

@@ -1,0 +1,75 @@
+{
+"src": "suhayb_mamun.mp4",
+"bg": "/mnt/user-data/uploads/fada6a84-image.png",
+"scale": 1.15,
+"crop": [
+519,
+283
+],
+"logo": "logo_w.png",
+"out": "lavha_sulaymon.mp4",
+"hook": "",
+"hook_y": 300,
+"credit": "",
+"credit_y": 1530,
+"sub_y": 870,
+"segs": [
+[
+178.22,
+198.41
+],
+[
+230.44,
+275.79
+]
+],
+"subs": [
+[
+178.22,
+184.74,
+"Muso ibn Dovud rivoyat qiladi: Muhammad ibn Sulaymon Masjidul Haromga kirdi."
+],
+[
+185.3,
+190.11,
+"Hadis toliblari bir muhaddisning ortidan ajralmay ergashib yurganini ko‘rdi."
+],
+[
+190.87,
+198.41,
+"Yonidagilarga o‘girilib: \"Mana shularning ortimdan yurishi men uchun xalifalikdan ham suyukliroq\", dedi."
+],
+[
+230.44,
+237.09,
+"Chunki amir yursa, ortidan qo‘riqchilar bilan amirlar ergashadi."
+],
+[
+238.3,
+244.34,
+"Lekin u biladi: shu qo‘riqchilar orasida uni o‘ldirmoqchi bo‘lganlar, mulkiga ko‘z tikkanlar bor."
+],
+[
+245.13,
+251.26,
+"Yana amirni yomon ko‘rsa ham, molidan foyda olish uchun o‘zini yaxshi ko‘rgandek tutadiganlar bor."
+],
+[
+251.58,
+258.86,
+"Ortidan yurganlar uni toliblar shayxini sevgandek sevmasligini biladi."
+],
+[
+259.14,
+266.74,
+"Muhammad ibn Sulaymon shogirdlarning shayx ortidan ergashib yurganini ko‘rgach,"
+],
+[
+268.05,
+275.79,
+"\"Bularning ortimdan yurishi men uchun xalifalikdan suyukliroq, chunki haqiqiy muhabbat mana shu\", dedi.",
+"y"
+]
+],
+"dark": 0.55
+}
