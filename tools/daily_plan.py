@@ -92,6 +92,33 @@ def build(now=None):
     return "\n".join(out)
 
 
+def token_warnings(days=10):
+    """Instagram tokeni muddati yaqin yoki ishlamay qolgan bo'lsa ogohlantirish qatorlari."""
+    secret = (os.environ.get("META_APP_SECRET") or "").strip()
+    if not secret:
+        return []
+    import requests
+    import tokenstore
+    out = []
+    for key, a in run.load(run.ACCOUNTS).get("instagram", {}).items():
+        name = a.get("name", key).replace(" (Instagram)", "")
+        try:
+            tok = tokenstore.load(a["token_secret"])
+            d = requests.get("https://graph.facebook.com/v25.0/debug_token", params={
+                "input_token": tok, "access_token": f"1591508138964629|{secret}"}, timeout=60).json().get("data", {})
+        except Exception:  # noqa: BLE001
+            continue
+        exp = d.get("expires_at") or 0
+        if not d.get("is_valid"):
+            out.append(f"⚠️ {name}: Publisher ulanishi ishlamayapti — qayta ulash kerak")
+        elif exp:
+            left = (dt.datetime.fromtimestamp(exp, TZ).date() - dt.datetime.now(TZ).date()).days
+            if left <= days:
+                e = dt.datetime.fromtimestamp(exp, TZ)
+                out.append(f"⚠️ {name}: Publisher ulanishi {e.day}-{run._OYLAR[e.month - 1]} kuni tugaydi ({left} kun qoldi) — qayta ulash kerak")
+    return out
+
+
 def main():
     # GitHub jadvali kechikishi mumkin: biroz oldin ishga tushib, 09:00 gacha kutamiz
     if "--now" not in sys.argv:
@@ -100,6 +127,9 @@ def main():
         if dt.timedelta(0) < target - now < dt.timedelta(minutes=40):
             time.sleep((target - now).total_seconds())
     text = build()
+    warn = token_warnings()
+    if warn:
+        text += "\n\n" + "\n".join(warn)
     print(text)
     if "--dry-run" not in sys.argv:
         run.notify(text)

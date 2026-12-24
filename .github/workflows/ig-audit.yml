@@ -12,4 +12,6 @@ jobs:
       - env:
           META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
           IG_ILM_CHASHMALARI_TOKEN: ${{ secrets.IG_ILM_CHASHMALARI_TOKEN }}
-        run: python tools/ig_audit.py
+        run: |
+          python tools/ig_audit.py
+          cd tools && python -c "import daily_plan as d; print(d.token_warnings(30))"
