@@ -4105,7 +4105,10 @@
       "media/mezana-abu-gudda/6.jpg"
     ],
     "caption": "Olimning bir kuni qanday o‘tardi?\n\n@mezanaakademiyasi",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18119685272188192",
+    "link": "https://www.instagram.com/p/DhVdgDejOlN/",
+    "published_at": "2026-12-24T14:52:39.575191+00:00"
   },
   {
     "id": "2026-12-15-tg-arab-short01",
@@ -5148,7 +5151,9 @@
     "status": "pending",
     "collaborators": [
       "registontv_savol"
-    ]
+    ],
+    "retries": 1,
+    "last_error": "Command '['ffprobe', '-v', 'error', '-show_streams', '-of', 'json', '/home/runner/work/azon-publisher/azon-publisher/media/registon-reels/m3_ayol_haq.mp4']' returned non-zero exit status 1."
   },
   {
     "id": "2026-12-23-tg-savol-afzal",
