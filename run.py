@@ -109,7 +109,7 @@ def publish_telegram(item, acc):
     if acc.get("channel"):
         # kanalga ketadigan post: avval kanal qoidalari tekshiriladi
         from channel_rules import check
-        check(item.get("caption", ""), acc.get("rules"))
+        check(item.get("caption", ""), acc.get("rules"), item.get("type", "video"))
     tg.parse_mode = item.get("parse_mode")
     kind = item.get("type", "video")
     caption = item.get("caption", "")
@@ -217,7 +217,10 @@ def mark_bot_copies(items, accounts, dry_run=False):
             continue
         try:
             tg = tg or Telegram(secret(tg_acc["token_secret"]), tg_acc["chat_id"])
-            tg.edit_caption(it["bot_msg"], head + "\n\n" + base, parse_mode="HTML")
+            if src.get("type") == "text":
+                tg.edit_text(it["bot_msg"], head + "\n\n" + base, parse_mode="HTML")
+            else:
+                tg.edit_caption(it["bot_msg"], head + "\n\n" + base, parse_mode="HTML")
             it["bot_marked"] = True
             print(f"Bot nusxasi belgilandi: {it['id']}")
         except Exception as e:  # noqa: BLE001

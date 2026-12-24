@@ -90,7 +90,8 @@ class Telegram:
         for part in _chunks(text, TEXT_LIMIT):
             last = _check(requests.post(f"{self.api}/sendMessage", data={
                 "chat_id": self.chat_id, "text": part,
-                "disable_web_page_preview": "true"}, timeout=60))
+                "disable_web_page_preview": "true",
+                **({"parse_mode": self.parse_mode} if self.parse_mode else {})}, timeout=60))
         return last
 
     parse_mode = None  # "HTML" bo'lsa izohdagi <a href> havolalar ishlaydi
@@ -132,6 +133,14 @@ class Telegram:
         if video != path:
             os.remove(video)
         return msg["message_id"], round(size_mb, 1)
+
+    def edit_text(self, message_id, text, parse_mode=None):
+        data = {"chat_id": self.chat_id, "message_id": int(message_id), "text": text,
+                "disable_web_page_preview": "true"}
+        if parse_mode:
+            data["parse_mode"] = parse_mode
+        _check(requests.post(f"{self.api}/editMessageText", data=data, timeout=60))
+        return message_id
 
     def edit_caption(self, message_id, caption, parse_mode=None):
         data = {"chat_id": self.chat_id, "message_id": int(message_id),

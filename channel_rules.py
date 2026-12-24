@@ -22,7 +22,7 @@ def _plain(text):
     return text
 
 
-def check(caption, rules):
+def check(caption, rules, kind="video"):
     if not rules:
         return
     problems = []
@@ -38,7 +38,7 @@ def check(caption, rules):
         first = (caption or "").strip().split("\n", 1)[0]
         if _EMOJI.search(first):
             problems.append("sarlavhada emoji bor")
-    if rules.get("required"):
+    if rules.get("required") and kind in ("video", "reel"):  # ustoz nomi faqat videolarda shart
         for need in rules["required"]:
             if need not in (caption or ""):
                 problems.append(f"\"{need}\" qatori yo'q")
