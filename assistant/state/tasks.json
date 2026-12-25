@@ -502,5 +502,17 @@
   "note": "Instagram navbatidagi oxirgi Mezana posti 26-dekabr 16:30 (Istanbul) da chiqadi. Grafik: bir kun rasmli post, bir kun reels.",
   "claudeCan": false,
   "claudeDraft": null
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-25T06:43:33.076Z",
+  "id": "runway-registon-2026-12-27",
+  "title": "Registon uchun yangi postlar tayyorlash",
+  "due": "2026-12-27",
+  "from": "Claude",
+  "project": "Registon",
+  "note": "Navbatdagi oxirgi Registon posti 27-dekabr 19:00 (Toshkent) da chiqadi.",
+  "claudeCan": false,
+  "claudeDraft": null
  }
 ]
