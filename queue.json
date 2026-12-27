@@ -7465,9 +7465,12 @@
     "cover": "media/registon-reels/f3_ajralish.jpg",
     "parse_mode": "HTML",
     "caption": "Şoşilib ajraliş bankrot degani\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
+    "media_id": "533",
+    "link": "bot chatiga yuborildi (24.0 MB)",
+    "published_at": "2026-12-27T11:25:04.575948+00:00"
   },
   {
     "id": "2027-01-06-ig-registon-f3_ajralish",
@@ -7490,7 +7493,10 @@
     "cover": "media/registon-reels/e8_dengiz.jpg",
     "parse_mode": "HTML",
     "caption": "Dengiz körmagan Istanbul\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "535",
+    "link": "bot chatiga yuborildi (22.2 MB)",
+    "published_at": "2026-12-27T11:25:10.776045+00:00"
   },
   {
     "id": "2027-01-07-ig-registon-e8_dengiz",
