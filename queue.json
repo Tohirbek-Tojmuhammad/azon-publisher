@@ -5758,10 +5758,13 @@
     "cover": "media/domla-tg/tolib2-uyqu.jpg",
     "parse_mode": "HTML",
     "caption": "Уйқу ҳам савобли бўлиши мумкинми?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending",
+    "status": "done",
     "bot_copy_of": "2026-12-24-tg-tolib2-uyqu-v2",
     "bot_marked": true,
-    "bot_msg": "400"
+    "bot_msg": "400",
+    "media_id": "0",
+    "link": "https://t.me/arabtili_qurontili/0",
+    "published_at": "2026-12-27T14:30:28.434297+00:00"
   },
   {
     "id": "2026-12-28-ch-moliya4-ustiga",
@@ -7241,7 +7244,10 @@
     "media": "media/registon-reels/e1_ketmoqchiman.mp4",
     "cover": "media/registon-reels/e1_ketmoqchiman.jpg",
     "caption": "Nega Özbekistonga köçmoqçiman?\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18153295840569560",
+    "link": "https://www.instagram.com/reel/DhdJO_mhFMk/",
+    "published_at": "2026-12-27T14:30:24.550334+00:00"
   },
   {
     "id": "2026-12-27-tg-registon-f1_kofe",
