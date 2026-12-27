@@ -7119,8 +7119,8 @@
     "cover": "media/mezana-lavha/mamun.jpg",
     "caption": "Xalifa minbarga chiqqan kun\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
     "status": "pending",
-    "retries": 1,
-    "last_error": "ffmpeg o'rnatilmadi"
+    "retries": 2,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2026-12-27-ig-mezana-lavha-mamun",
@@ -7142,9 +7142,12 @@
     "media": "media/mezana-lavha/sulaymon.mp4",
     "cover": "media/mezana-lavha/sulaymon.jpg",
     "caption": "Xalifalikdan ham suyukliroq\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "ffmpeg o'rnatilmadi"
+    "last_error": "ffmpeg o'rnatilmadi",
+    "media_id": "505",
+    "link": "bot chatiga yuborildi (7.4 MB)",
+    "published_at": "2026-12-27T10:02:09.450873+00:00"
   },
   {
     "id": "2026-12-29-ig-mezana-lavha-sulaymon",
@@ -7167,8 +7170,8 @@
     "cover": "media/mezana-lavha/ilm.jpg",
     "caption": "Ilmmi yoki yuz rakat namoz?\n\nShayx G‘asson Horun darslaridan\n\n@mezanauz",
     "status": "pending",
-    "retries": 1,
-    "last_error": "ffmpeg o'rnatilmadi"
+    "retries": 2,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2026-12-31-ig-mezana-lavha-ilm",
@@ -7190,9 +7193,12 @@
     "media": "media/mezana-lavha/nigoh.mp4",
     "cover": "media/mezana-lavha/nigoh.jpg",
     "caption": "Nurli nigohlar zanjiri\n\nShayx G‘asson Horun darslaridan\n\n@mezanauz",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "ffmpeg o'rnatilmadi"
+    "last_error": "ffmpeg o'rnatilmadi",
+    "media_id": "507",
+    "link": "bot chatiga yuborildi (8.5 MB)",
+    "published_at": "2026-12-27T10:02:44.157336+00:00"
   },
   {
     "id": "2027-01-02-ig-mezana-lavha-nigoh",
