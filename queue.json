@@ -7412,7 +7412,7 @@
     "parse_mode": "HTML",
     "caption": "Dunyoni aylandim, Bodrumga bormadim\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
     "status": "pending",
-    "retries": 1,
+    "retries": 2,
     "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
@@ -7436,7 +7436,10 @@
     "cover": "media/registon-reels/e7_seriallar.jpg",
     "parse_mode": "HTML",
     "caption": "Turk seriallari: asl yuzi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "529",
+    "link": "bot chatiga yuborildi (24.3 MB)",
+    "published_at": "2026-12-27T11:23:37.813826+00:00"
   },
   {
     "id": "2027-01-05-ig-registon-e7_seriallar",
