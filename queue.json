@@ -7411,7 +7411,9 @@
     "cover": "media/registon-reels/f5_bodrum.jpg",
     "parse_mode": "HTML",
     "caption": "Dunyoni aylandim, Bodrumga bormadim\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2027-01-04-ig-registon-f5_bodrum",
