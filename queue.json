@@ -7253,9 +7253,12 @@
     "cover": "media/registon-reels/f1_kofe.jpg",
     "parse_mode": "HTML",
     "caption": "Turk erkagi kofe pulini ham hisoblaydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
+    "media_id": "523",
+    "link": "bot chatiga yuborildi (24.3 MB)",
+    "published_at": "2026-12-27T11:21:06.364721+00:00"
   },
   {
     "id": "2026-12-29-ig-registon-f1_kofe",
@@ -7356,7 +7359,10 @@
     "cover": "media/registon-reels/f2_toy_tilla.jpg",
     "parse_mode": "HTML",
     "caption": "Turk töyi: tilla kimniki?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "525",
+    "link": "bot chatiga yuborildi (24.3 MB)",
+    "published_at": "2026-12-27T11:21:13.729051+00:00"
   },
   {
     "id": "2027-01-02-ig-registon-f2_toy_tilla",
@@ -7379,7 +7385,10 @@
     "cover": "media/registon-reels/e5_qashqir.jpg",
     "parse_mode": "HTML",
     "caption": "Sodda ayol qaşqirlar makonida\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "527",
+    "link": "bot chatiga yuborildi (24.0 MB)",
+    "published_at": "2026-12-27T11:21:20.097711+00:00"
   },
   {
     "id": "2027-01-03-ig-registon-e5_qashqir",
