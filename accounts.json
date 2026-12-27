@@ -8,7 +8,10 @@
     "registon": {
       "user_id": "17841455727640593",
       "token_secret": "IG_REGISTON_TOKEN",
-      "name": "Registon TV (Instagram)"
+      "name": "Registon TV (Instagram)",
+      "collaborators": [
+        "registontv_savol"
+      ]
     },
     "mezana": {
       "user_id": "17841450241093692",
