@@ -7519,7 +7519,9 @@
     "cover": "media/registon-reels/e9_kapitalizm.jpg",
     "parse_mode": "HTML",
     "caption": "Kapitalizmning ayollarga yolğoni\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2027-01-08-ig-registon-e9_kapitalizm",
