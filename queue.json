@@ -7227,7 +7227,10 @@
     "cover": "media/registon-reels/e1_ketmoqchiman.jpg",
     "parse_mode": "HTML",
     "caption": "Nega Özbekistonga köçmoqçiman?\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "515",
+    "link": "bot chatiga yuborildi (21.0 MB)",
+    "published_at": "2026-12-27T11:19:46.477199+00:00"
   },
   {
     "id": "2026-12-28-ig-registon-e1_ketmoqchiman",
@@ -7250,7 +7253,9 @@
     "cover": "media/registon-reels/f1_kofe.jpg",
     "parse_mode": "HTML",
     "caption": "Turk erkagi kofe pulini ham hisoblaydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "pending",
+    "retries": 1,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2026-12-29-ig-registon-f1_kofe",
@@ -7273,7 +7278,10 @@
     "cover": "media/registon-reels/e2_jannat.jpg",
     "parse_mode": "HTML",
     "caption": "Jannatda dözaxni yaşayapmiz\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "517",
+    "link": "bot chatiga yuborildi (24.4 MB)",
+    "published_at": "2026-12-27T11:20:27.634649+00:00"
   },
   {
     "id": "2026-12-30-ig-registon-e2_jannat",
@@ -7296,7 +7304,10 @@
     "cover": "media/registon-reels/f4_maosh.jpg",
     "parse_mode": "HTML",
     "caption": "Turkiyada 2000 dollar ham yetmaydi\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "519",
+    "link": "bot chatiga yuborildi (16.2 MB)",
+    "published_at": "2026-12-27T11:20:33.576997+00:00"
   },
   {
     "id": "2026-12-31-ig-registon-f4_maosh",
@@ -7319,7 +7330,10 @@
     "cover": "media/registon-reels/e3_instagram.jpg",
     "parse_mode": "HTML",
     "caption": "Instagramdagi soxta baxt\n\n👉 <a href=\"https://t.me/tvregiston\">@Registon TV</a> - Dinimizni birgalikda örganamiz!",
-    "status": "pending"
+    "status": "done",
+    "media_id": "521",
+    "link": "bot chatiga yuborildi (24.1 MB)",
+    "published_at": "2026-12-27T11:20:40.570259+00:00"
   },
   {
     "id": "2027-01-01-ig-registon-e3_instagram",
