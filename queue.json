@@ -7118,8 +7118,8 @@
     "media": "media/mezana-lavha/mamun.mp4",
     "cover": "media/mezana-lavha/mamun.jpg",
     "caption": "Xalifa minbarga chiqqan kun\n\nShayx Suhayb Saqqor darslaridan\n\n@mezanauz",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
@@ -7169,8 +7169,8 @@
     "media": "media/mezana-lavha/ilm.mp4",
     "cover": "media/mezana-lavha/ilm.jpg",
     "caption": "Ilmmi yoki yuz rakat namoz?\n\nShayx G‘asson Horun darslaridan\n\n@mezanauz",
-    "status": "pending",
-    "retries": 2,
+    "status": "error",
+    "retries": 3,
     "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
