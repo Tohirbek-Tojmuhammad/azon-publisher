@@ -5776,10 +5776,15 @@
     "cover": "media/domla-tg/moliya4-ustiga.jpg",
     "parse_mode": "HTML",
     "caption": "Бировнинг савдоси устига савдо қилиш\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending",
+    "status": "done",
     "bot_msg": "369",
     "bot_copy_of": "2026-12-23-tg-moliya4-ustiga",
-    "bot_marked": true
+    "bot_marked": true,
+    "media_id": "0",
+    "link": "https://t.me/islommoliyasi_iqtisodi/0",
+    "published_at": "2026-12-28T13:25:54.397730+00:00",
+    "retries": 1,
+    "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "id": "2026-12-28-ch-tolib2-riyo",
