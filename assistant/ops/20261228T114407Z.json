@@ -1,0 +1,33 @@
+{
+ "upsert": [
+  {
+   "status": "done",
+   "createdAt": "2026-12-24T06:44:55.485Z",
+   "id": "runway-mezana-2026-12-26",
+   "title": "Mezana uchun yangi postlar tayyorlash",
+   "due": "2026-12-26",
+   "from": "Claude",
+   "project": "Mezana",
+   "note": "Instagram navbatidagi oxirgi Mezana posti 26-dekabr 16:30 (Istanbul) da chiqadi. Grafik: bir kun rasmli post, bir kun reels. 28-dekabr: navbatga yangi postlar qo'shilgan, endi 2-yanvargacha yetadi.",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "doneAt": "2026-12-28T11:45:00Z"
+  },
+  {
+   "status": "done",
+   "createdAt": "2026-12-25T06:43:33.076Z",
+   "id": "runway-registon-2026-12-27",
+   "title": "Registon uchun yangi postlar tayyorlash",
+   "due": "2026-12-27",
+   "from": "Claude",
+   "project": "Registon",
+   "note": "Navbatdagi oxirgi Registon posti 27-dekabr 19:00 (Toshkent) da chiqadi. 28-dekabr: navbatga yangi postlar qo'shilgan, endi 8-yanvargacha yetadi.",
+   "claudeCan": false,
+   "claudeDraft": null,
+   "doneAt": "2026-12-28T11:45:00Z"
+  }
+ ],
+ "remove": [],
+ "inbox_done": [],
+ "send": []
+}
