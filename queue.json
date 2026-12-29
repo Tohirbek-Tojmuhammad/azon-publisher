@@ -5817,10 +5817,13 @@
     "cover": "media/domla-tg/tolib2-vodiy.jpg",
     "parse_mode": "HTML",
     "caption": "Жаҳаннам ҳам паноҳ сўрайдиган водий\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending",
+    "status": "done",
     "bot_msg": "357",
     "bot_copy_of": "2026-12-21-tg-tolib2-vodiy",
-    "bot_marked": true
+    "bot_marked": true,
+    "media_id": "0",
+    "link": "https://t.me/arabtili_qurontili/0",
+    "published_at": "2026-12-29T14:57:27.652601+00:00"
   },
   {
     "id": "2026-12-30-ch-tolib2-haybat",
@@ -7307,7 +7310,10 @@
     "media": "media/registon-reels/f1_kofe.mp4",
     "cover": "media/registon-reels/f1_kofe.jpg",
     "caption": "Turk erkagi kofe pulini ham hisoblaydi\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18112124159138213",
+    "link": "https://www.instagram.com/reel/DhiV43cOX1m/",
+    "published_at": "2026-12-29T14:57:22.860461+00:00"
   },
   {
     "id": "2026-12-27-tg-registon-e2_jannat",
