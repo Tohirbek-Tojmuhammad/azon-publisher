@@ -5835,10 +5835,13 @@
     "cover": "media/domla-tg/tolib2-haybat.jpg",
     "parse_mode": "HTML",
     "caption": "Олимнинг ҳайбати қандай бўлади?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending",
+    "status": "done",
     "bot_msg": "358",
     "bot_copy_of": "2026-12-21-tg-tolib2-haybat",
-    "bot_marked": true
+    "bot_marked": true,
+    "media_id": "0",
+    "link": "https://t.me/arabtili_qurontili/0",
+    "published_at": "2026-12-30T14:56:05.313026+00:00"
   },
   {
     "id": "2026-12-29-ch-moliya4-brend",
@@ -7354,7 +7357,10 @@
     "media": "media/registon-reels/e2_jannat.mp4",
     "cover": "media/registon-reels/e2_jannat.jpg",
     "caption": "Jannatda dözaxni yaşayapmiz\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18113643740631982",
+    "link": "https://www.instagram.com/reel/Dhk6iw6AVBu/",
+    "published_at": "2026-12-30T14:55:59.083266+00:00"
   },
   {
     "id": "2026-12-27-tg-registon-f4_maosh",
