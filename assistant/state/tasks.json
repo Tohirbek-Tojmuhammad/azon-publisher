@@ -518,5 +518,17 @@
   "claudeDraft": null,
   "doneAt": "2026-12-28T11:45:00Z",
   "updatedAt": "2026-12-28T11:45:45.743Z"
+ },
+ {
+  "status": "pending",
+  "createdAt": "2026-12-30T17:43:22.176Z",
+  "id": "runway-mezana-2026-12-31",
+  "title": "Mezana uchun yangi postlar tayyorlash",
+  "due": "2026-12-31",
+  "from": "Claude",
+  "project": "Mezana",
+  "note": "Mezana navbatidagi oxirgi post 31-dekabr 18:00 da chiqadi.",
+  "claudeCan": true,
+  "claudeDraft": null
  }
 ]
