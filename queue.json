@@ -7509,9 +7509,12 @@
     "cover": "media/domla-tg/arab-quron-78ming-soz.jpg",
     "parse_mode": "HTML",
     "caption": "Қуръондаги 78 минг сўз аслида 1850 та\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending",
+    "status": "done",
     "retries": 1,
-    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
+    "media_id": "583",
+    "link": "bot chatiga yuborildi (6.4 MB)",
+    "published_at": "2026-12-30T18:50:24.741901+00:00"
   },
   {
     "id": "2026-12-31-ch-arab-quron-78ming-soz",
@@ -7524,7 +7527,9 @@
     "parse_mode": "HTML",
     "caption": "Қуръондаги 78 минг сўз аслида 1850 та\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
     "status": "pending",
-    "bot_copy_of": "2026-12-30-tg-arab-quron-78ming-soz"
+    "bot_copy_of": "2026-12-30-tg-arab-quron-78ming-soz",
+    "bot_marked": true,
+    "bot_msg": "583"
   },
   {
     "id": "2026-12-30-tg-arab-namoz-quron-yarmi",
