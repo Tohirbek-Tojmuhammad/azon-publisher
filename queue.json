@@ -5889,12 +5889,15 @@
     "cover": "media/domla-tg/moliya4-garantiya.jpg",
     "parse_mode": "HTML",
     "caption": "Гарантия шарти билан сотиш жоизми?\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/islommoliyasi_iqtisodi\">Ислом молиясини ўрганамиз</a>",
-    "status": "pending",
+    "status": "done",
     "bot_msg": "383",
     "bot_copy_of": "2026-12-23-tg-moliya4-garantiya-v2",
     "bot_marked": true,
     "retries": 1,
-    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))",
+    "media_id": "0",
+    "link": "https://t.me/islommoliyasi_iqtisodi/0",
+    "published_at": "2026-12-31T14:54:12.001124+00:00"
   },
   {
     "id": "2027-01-01-ch-moliya4-domla",
@@ -7228,7 +7231,10 @@
     "media": "media/registon-reels/f4_maosh.mp4",
     "cover": "media/registon-reels/f4_maosh.jpg",
     "caption": "Turkiyada 2000 dollar ham yetmaydi\n\n@registon.tv",
-    "status": "pending"
+    "status": "done",
+    "media_id": "18099688241495941",
+    "link": "https://www.instagram.com/reel/DhnfREIu0XO/",
+    "published_at": "2026-12-31T14:55:10.252042+00:00"
   },
   {
     "id": "2026-12-27-tg-registon-e3_instagram",
@@ -7636,10 +7642,13 @@
     "cover": "media/domla-tg/tolib1-asos.jpg",
     "parse_mode": "HTML",
     "caption": "Руҳий тарбиянинг икки асоси\n\n©️ Устоз Муҳаммад Одил Ҳамид\n\n👉 <a href=\"http://t.me/arabtili_qurontili\">Бепул араб тили ва Қуръон дарслари</a>",
-    "status": "pending",
+    "status": "done",
     "bot_msg": "376",
     "bot_copy_of": "2026-12-23-tg-tolib1-asos-v2",
-    "bot_marked": true
+    "bot_marked": true,
+    "media_id": "0",
+    "link": "https://t.me/arabtili_qurontili/0",
+    "published_at": "2026-12-31T14:55:13.254372+00:00"
   },
   {
     "id": "2027-01-01-ch-tolib1-dost",
