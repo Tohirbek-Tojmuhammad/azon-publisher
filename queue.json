@@ -5892,7 +5892,9 @@
     "status": "pending",
     "bot_msg": "383",
     "bot_copy_of": "2026-12-23-tg-moliya4-garantiya-v2",
-    "bot_marked": true
+    "bot_marked": true,
+    "retries": 1,
+    "last_error": "('Connection aborted.', TimeoutError('The write operation timed out'))"
   },
   {
     "id": "2027-01-01-ch-moliya4-domla",
