@@ -7266,11 +7266,14 @@
     "media": "media/registon-reels/e3_instagram.mp4",
     "cover": "media/registon-reels/e3_instagram.jpg",
     "caption": "Instagramdagi soxta baxt\n\n@registon.tv",
-    "status": "pending",
+    "status": "done",
     "collaborators": [
       "registontv_savol",
       "avci.erkan.89"
-    ]
+    ],
+    "media_id": "18142612990641116",
+    "link": "https://www.instagram.com/reel/DhqEKMquixf/",
+    "published_at": "2027-01-01T14:56:23.429441+00:00"
   },
   {
     "id": "2026-12-27-tg-registon-f2_toy_tilla",
