@@ -78,6 +78,9 @@ const HAFTA = ["Yakshanba","Dushanba","Seshanba","Chorshanba","Payshanba","Juma"
 const CH = {
   "telegram/moliya_kanal": {name:"Islom moliyasi", color:"#2f6fde", group:"tg", ord:1, f:"moliya"},
   "telegram/arab_kanal":   {name:"Arab tili",      color:"#1f9d55", group:"tg", ord:2, f:"arab"},
+  "instagram/domla_shaxsiy": {name:"Dr. Muhammad Odil Hamid (IG)", color:"#5b6270", group:"ig", ord:2.2, f:["ig"]},
+  "instagram/domla_moliya":  {name:"Islom moliyasi (IG)", color:"#2f6fde", group:"ig", ord:2.4, f:["moliya","ig"]},
+  "instagram/domla_arab":    {name:"Arab tili (IG)",      color:"#1f9d55", group:"ig", ord:2.6, f:["arab","ig"]},
   "instagram/ilm_chashmalari": {name:"Ilm Chashmalari", color:"#0ea5a5", group:"ig", ord:3, f:"ig"},
   "instagram/registon":    {name:"Registon TV",    color:"#d49a12", group:"ig", ord:4, f:"ig"},
   "instagram/mezana":      {name:"Mezana",         color:"#8e5bd9", group:"ig", ord:5, f:"ig"},
@@ -125,12 +128,12 @@ async function load(){
     const out = [];
     for (const it of q){
       const k = it.platform + "/" + it.account;
-      if (!CH[k] || it.status === "paused") continue;
-      out.push({at:new Date(it.at), k, title:title(it.caption, it.id), status:it.status||"pending", video:["video","reel"].includes(it.type),
+      if (!CH[k]) continue;
+      out.push({at:new Date(it.at), k, title:title(it.caption, it.id), status:it.status==="paused" ? "manual" : (it.status||"pending"), video:["video","reel"].includes(it.type),
                 link:(it.link||"").startsWith("http") ? it.link : null});
     }
     for (const m of (manual.items||[])){
-      const k = "telegram/" + m.account;
+      const k = (m.platform||"telegram") + "/" + m.account;
       if (!CH[k]) continue;
       const at = new Date(/[+Z]/.test(m.at.slice(10)) ? m.at : m.at + "+03:00");
       out.push({at, k, title:m.title, status:"manual", link:null, video:m.type==="video"});
@@ -178,7 +181,7 @@ function render(){
   const todayKey = dayKey(now);
   const startOfToday = new Date(now.getTime() - 26*3600e3);
   const vis = posts.filter(p => p.at >= startOfToday && dayKey(p.at) >= todayKey &&
-                                (filter==="all" || CH[p.k].f===filter));
+                                (filter==="all" || [].concat(CH[p.k].f).includes(filter)));
   const byDay = {};
   vis.forEach(p => (byDay[dayKey(p.at)] ||= []).push(p));
 
